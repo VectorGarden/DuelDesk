@@ -278,10 +278,12 @@
     {"e":"2024-team-ycs-santiago-chile","cut":"Top 16"},
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Sebastian Marcel Gonzalez Arriagada": [
-    {"e":"2019-south-america-wcq"}
+    {"e":"2019-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Zachary Ryan Diermyer": [
     {"e":"2019-ycs-chicago"},
@@ -372,6 +374,7 @@
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
     {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"}
   ],
@@ -559,7 +562,8 @@
     {"e":"2026-02-300th-na"}
   ],
   "Jorge Hernan Vivanco": [
-    {"e":"2026-south-america-wcq"}
+    {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Brian Aaron Mollo Limachi": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
@@ -574,6 +578,12 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
+  "Leon Ignacio Barrientos": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+  ],
+  "Sebastian Enrique Soto Saavedra": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+  ],
   "Abraham Adolfo Alejandro Milla Reyes": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
@@ -583,10 +593,10 @@
   "Kei Murakoshi": [
     {"e":"yu-gi-oh-world-championship-2013","cut":"Top 8"}
   ],
-  "Bill Y.": {
-    "as": "Bill Yu"
-  },
   "Mark C.": {
     "as": "Mark Nicholas Conley"
+  },
+  "Bill Y.": {
+    "as": "Bill Yu"
   }
 }

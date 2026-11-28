@@ -101,6 +101,7 @@
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Julio Sebastian Sifuentes Salvatierra": [
@@ -318,6 +319,7 @@
     {"e":"2023-south-america-wcq"},
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 32"}
   ],
   "Ricardo Leaffar Gonzales Alvarez": [
@@ -565,6 +567,9 @@
   ],
   "John Jairo Zambrano Burgos": [
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
+  ],
+  "Exequiel Ignacio Addaro Garcia Olivares": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Bastian Eduardo Alvarado Ardizzoni": [
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}

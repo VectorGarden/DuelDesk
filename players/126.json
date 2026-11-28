@@ -329,6 +329,7 @@
     {"e":"2025-south-america-wcq"},
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022","won":true,"cut":"Final"}
   ],
   "Elvis CA Vu": [
@@ -398,7 +399,8 @@
     {"e":"2022-latin-america-remote-duel-ycs"}
   ],
   "Raul Alberto Alday Sepulveda": [
-    {"e":"2022-latin-america-remote-duel-ycs"}
+    {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Clarents Diego Sutta Loayza": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -513,7 +515,8 @@
     {"e":"2024-undisputed-uds-championship"}
   ],
   "Joaquin Ignacio Kimura Yurisch": [
-    {"e":"2024-team-ycs-santiago-chile"}
+    {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Cristian David Fredes jofre": [
     {"e":"2024-team-ycs-santiago-chile"}
@@ -610,10 +613,10 @@
   "Jesse V.": {
     "as": "Jesse Ray Valle"
   },
-  "Luan D.": {
-    "as": "Luan Kinh Duong"
-  },
   "Nicholas M.": {
     "as": "Nicholas Aksel Massinen"
+  },
+  "Luan D.": {
+    "as": "Luan Kinh Duong"
   }
 }

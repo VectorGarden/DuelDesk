@@ -481,7 +481,8 @@
     {"e":"2023-ycs-indianapolis"}
   ],
   "Javier Enrique Salgado Ramirez": [
-    {"e":"2023-ycs-santiago-chile"}
+    {"e":"2023-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Adonis Ruben Rosabal": [
     {"e":"2023-ycs-vancouver"}
@@ -609,11 +610,11 @@
   "Bridger M.": {
     "as": "Bridger Coleman Martin"
   },
-  "Shane A.": {
-    "as": "Shane William Andrews"
-  },
   "Taylor O.": {
     "as": "Taylor Anthony Oakes"
+  },
+  "Shane A.": {
+    "as": "Shane William Andrews"
   },
   "Brian F.": {
     "as": "Brian James Fain"

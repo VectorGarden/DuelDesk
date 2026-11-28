@@ -60,6 +60,7 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 64"}
   ],
@@ -202,6 +203,7 @@
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2025-ycs-lima-peru"},
     {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"ycs-lima-peru-2023"}
   ],
@@ -637,10 +639,10 @@
   "Zhen Pei Teoh": [
     {"e":"yu-gi-oh-world-championship-2013"}
   ],
-  "Samuel B.": {
-    "as": "Samuel Scott Blair"
-  },
   "Derrick L.": {
     "as": "Derrick Khai Le"
+  },
+  "Samuel B.": {
+    "as": "Samuel Scott Blair"
   }
 }

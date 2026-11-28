@@ -236,6 +236,7 @@
     {"e":"201603-santiago-chile"},
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Sebastian Carballo": [
@@ -511,7 +512,8 @@
     {"e":"2024-team-ycs-san-jose-costa-rica"}
   ],
   "Alondra Belen Toro Lizana": [
-    {"e":"2024-team-ycs-santiago-chile"}
+    {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Jesus Ismael Fernandez Rizo": [
     {"e":"2024-ycs-guadalajara-mexico"}
@@ -600,6 +602,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Silvio Martin Leyria Policino": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Brandon Joseph Joestar": [

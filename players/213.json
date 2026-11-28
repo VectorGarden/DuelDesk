@@ -379,6 +379,7 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-south-america-wcq"},
     {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Aldo Fricks Tolino Capia": [
@@ -594,10 +595,10 @@
   "Erick Alberto Santander Pinones": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Ian T.": {
-    "as": "Ian Robert Tezer"
-  },
   "Royal G.": {
     "as": "Royal Maher Emile Ghazzawi"
+  },
+  "Ian T.": {
+    "as": "Ian Robert Tezer"
   }
 }

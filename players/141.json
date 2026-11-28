@@ -497,7 +497,8 @@
   ],
   "Alexis Antonio Soto Garate": [
     {"e":"2023-ycs-santiago-chile"},
-    {"e":"2024-team-ycs-santiago-chile"}
+    {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Adam Zachary Bennett": [
     {"e":"2023-ycs-vancouver"}
@@ -604,6 +605,9 @@
   "Matthew Dylan Massey": [
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
+  "Maximiliano Alejandro Proharam Cid": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+  ],
   "Christopher Michael Brozstek": [
     {"e":"na-ygoc-2022"}
   ],
@@ -613,10 +617,10 @@
   "David Tarazona": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Hongji Y.": {
-    "as": "Hongji Yang"
-  },
   "Traviis M.": {
     "as": "Traviis Terrell Massengale"
+  },
+  "Hongji Y.": {
+    "as": "Hongji Yang"
   }
 }

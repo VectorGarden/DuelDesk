@@ -301,6 +301,7 @@
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-team-ycs-la-paz-bolivia","cut":"Top 8"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"ycs-lima-peru-2023"}
   ],
@@ -646,11 +647,12 @@
   "Lorenzo Jermaine Huntley": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Jose Luis Angel Vargas Barrios": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"remote-duel-ycs-january-2026"}
+  ],
   "Layon Lineker De Lima": [
     {"e":"remote-duel-ycs-january-2024"}
-  ],
-  "Jose Luis Angel Vargas Barrios": [
-    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Mijail Flores": [
     {"e":"remote-duel-ycs-january-2026"}

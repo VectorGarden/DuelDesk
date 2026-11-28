@@ -199,6 +199,7 @@
     {"e":"2018-ycs-santiago-chile"},
     {"e":"2019-south-america-wcq"},
     {"e":"2023-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Diego Alejandro Pereira Ganga": [
@@ -552,16 +553,19 @@
   "Lucas Gray McCrory": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Valentin Pierre Cancino": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+  ],
   "Luiz Carlos Rocha Nascimento": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
   "Jayden C.": {
     "as": "Jayden Ray Carvalho"
   },
-  "Victor B.": {
-    "as": "Victor Manuel Barragan"
-  },
   "Azazel A.": {
     "as": "Azazel Valentino Anzaldo"
+  },
+  "Victor B.": {
+    "as": "Victor Manuel Barragan"
   }
 }

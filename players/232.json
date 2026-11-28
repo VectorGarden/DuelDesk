@@ -633,7 +633,8 @@
     {"e":"2026-ycs-cartagena-colombia"}
   ],
   "Eduardo Andres Castro Marcoleta": [
-    {"e":"2025-ycs-buenos-aires-argentina"}
+    {"e":"2025-ycs-buenos-aires-argentina"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Rodrigo Esteban Estrada Herrera": [
     {"e":"2025-ycs-merida-mexico"}
@@ -666,6 +667,9 @@
   ],
   "Garrett Rhodes Marple": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
+  ],
+  "Ian Eduardo Donoso Soriano": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Randy Dimas Ritchie": [
     {"e":"na-ygoc-2022"}

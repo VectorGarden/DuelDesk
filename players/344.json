@@ -325,6 +325,7 @@
     {"e":"2025-ycs-lima-peru"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-team-ycs-la-paz-bolivia"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-january-2024"},
     {"e":"ycs-lima-peru-2023"}
   ],
@@ -572,10 +573,10 @@
   "Donald M.": {
     "as": "Donald Eugene Miller"
   },
-  "Rafael J.": {
-    "as": "Rafael Ausberto Jacinto"
-  },
   "Pansheng L.": {
     "as": "Pansheng Li"
+  },
+  "Rafael J.": {
+    "as": "Rafael Ausberto Jacinto"
   }
 }

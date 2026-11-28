@@ -199,6 +199,7 @@
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
@@ -586,6 +587,9 @@
   ],
   "Rubner Josue Sanchez": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
+  ],
+  "Jordy Ariel Cifuentes Chamorro": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Bradley M.": {
     "as": "Bradley Wayne McLean"

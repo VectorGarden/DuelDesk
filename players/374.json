@@ -451,7 +451,8 @@
     {"e":"2023-ycs-richmond"}
   ],
   "Yossiel Ranny Pilco Calizaya": [
-    {"e":"2023-ycs-santiago-chile"}
+    {"e":"2023-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Nicolas Sebastian Ampuero Arias": [
     {"e":"2023-ycs-santiago-chile"}
@@ -567,6 +568,7 @@
   ],
   "Bill Boris Zerpa Matheus": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"}
   ],
@@ -579,16 +581,16 @@
   "Sebastian Catalan Munoz": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
-  "Edmond W.": {
-    "as": "Edmond Jinfeng Wu"
-  },
   "Jakob H.": {
     "as": "Jakob Donald Hardin"
   },
-  "Hao W.": {
-    "as": "Hao Yi Wang"
+  "Edmond W.": {
+    "as": "Edmond Jinfeng Wu"
   },
   "Philip W.": {
     "as": "Philip Weidinger"
+  },
+  "Hao W.": {
+    "as": "Hao Yi Wang"
   }
 }

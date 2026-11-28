@@ -375,6 +375,7 @@
     {"e":"2023-250th-ycs-in-bogota-colombia"},
     {"e":"2024-south-america-wcq"},
     {"e":"2025-ycs-lima-peru"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"ycs-lima-peru-2023","cut":"Top 32"}
   ],
@@ -658,11 +659,11 @@
   "Kevin Leo Hinostroza Munoz": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Caique F.": {
-    "as": "Caique Souza Ferreira"
-  },
   "Fabio S.": {
     "as": "Fabio Henrique Andrade Silva"
+  },
+  "Caique F.": {
+    "as": "Caique Souza Ferreira"
   },
   "Justin S.": {
     "as": "Justin Andrew Singh"
@@ -673,16 +674,16 @@
   "Evan B.": {
     "as": "Evan Matthew Burlaga"
   },
-  "Russell C.": {
-    "as": "Russell Foster Chizek"
-  },
   "Daniel P.": {
     "as": "Daniel Palacios"
   },
-  "Alan D.": {
-    "as": "Alan Evan Dale"
+  "Russell C.": {
+    "as": "Russell Foster Chizek"
   },
   "Jacob S.": {
     "as": "Jacob Douglas Selle"
+  },
+  "Alan D.": {
+    "as": "Alan Evan Dale"
   }
 }

@@ -581,6 +581,9 @@
   "Jean Simon Florent Provencher": [
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
+  "Esteban Eduardo Ramirez": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+  ],
   "Yajun Yan": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
@@ -593,16 +596,16 @@
   "Marcellus T.": {
     "as": "Marcellus James Thiry"
   },
-  "Chester H.": {
-    "as": "Chester Hawk Henson"
-  },
-  "Aaron F.": {
-    "as": "Aaron Chase Furman"
-  },
   "Thaddeus B.": {
     "as": "Thaddeus Thomas Bingham"
   },
   "Rick W.": {
     "as": "Rick William Winspear"
+  },
+  "Aaron F.": {
+    "as": "Aaron Chase Furman"
+  },
+  "Chester H.": {
+    "as": "Chester Hawk Henson"
   }
 }

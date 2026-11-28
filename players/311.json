@@ -268,6 +268,7 @@
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 32"},
     {"e":"ycs-lima-peru-2023"}
   ],
@@ -553,11 +554,11 @@
   "Roger V.": {
     "as": "Roger Ricardo Visentin"
   },
-  "Llewelyn S.": {
-    "as": "Llewelyn Richard Slone"
-  },
   "Fayzaan N.": {
     "as": "Fayzaan Mohammed Naeem"
+  },
+  "Llewelyn S.": {
+    "as": "Llewelyn Richard Slone"
   },
   "Anthony X.": {
     "as": "Anthony Xu"

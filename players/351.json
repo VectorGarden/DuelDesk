@@ -446,7 +446,8 @@
   "Demiam Isaac Gutierrez Salinas": [
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-team-ycs-santiago-chile"},
-    {"e":"2025-south-america-wcq"}
+    {"e":"2025-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Tristan Aric Franz": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
@@ -576,8 +577,8 @@
   "Yuuki Shibata": [
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Top 8","deck":"Sky Striker"}
   ],
-  "Brian L.": {
-    "as": "Brian Patrick Lentini"
+  "Allen T.": {
+    "as": "Allen Tong"
   },
   "Angel S.": {
     "as": "Angel Manuel Sixto"
@@ -588,7 +589,7 @@
   "Blake R.": {
     "as": "Blake Andrew Root"
   },
-  "Allen T.": {
-    "as": "Allen Tong"
+  "Brian L.": {
+    "as": "Brian Patrick Lentini"
   }
 }

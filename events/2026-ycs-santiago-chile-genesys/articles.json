@@ -1,4 +1,529 @@
 {
+  "https://yugiohblog.konami.com/2026/ycs/remote-duel-yu-gi-oh-championship-series-2026-main-event-information/": [
+    {
+      "t": "p",
+      "r": [{"b":"Q: Where is Remote Duel YCS ?"}]
+    },
+    {
+      "t": "p",
+      "r": ["A: The Remote Duel YCS 2026 will be hosted on Discord. You can join the server through this invite link:"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: What is the attendance capacity for this YCS?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," As the Remote Duel YCS 2026 is a Remote Duel event, there is no attendance capacity."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: How many Main Events will be at the Remote Duel YCS?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," The Remote Duel YCS 2026 will feature two Main Events. The Genesys Main Event Day 1 will be held on Friday, December 4",{"s":"th"}," and Day 2 on Sunday, December 6",{"s":"th"},". The Advanced Main Event Day 1 will be held on Saturday, December 5",{"s":"th"}," and Day 2 on Sunday, December 6",{"s":"th"},". If a Duelist makes Day 2 for both events, they will need to choose which Day 2 they want to compete in once the standings are posted at the end of Saturday, December 5",{"s":"th"},". After the tentative Advanced standings are confirmed on Saturday evening, an announcement will be made of the Duelists that made Day 2 for both tournaments in both the Genesys Main Event channel and the Advanced Main Event Channel. If a Duelist who has qualified for both the Day 2 tournaments does not tag the scorekeeper in their event channel through the @Scorekeeper role on Discord within 10 minutes after the announcement has been made, they will be dropped from the tournament in which they have the lowest relative standing."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: What are the Deck-building requirements for the Main Events?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," Duelists can find detailed information about Deck-building for Advanced and Genesys on the Deck construction page, https://www.yugioh-card.com/en/limited/"]
+    },
+    {
+      "t": "p",
+      "r": ["Here is the basic information:"]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Advanced"}]
+    },
+    {
+      "t": "p",
+      "r": ["Decks must follow the Forbidden & Limited List, which can be viewed at https://www.yugioh-card.com/en/limited/list_2026-10-19/"]
+    },
+    {
+      "t": "p",
+      "r": ["For information on how to submit your Advanced Deck List, please see ",{"b":"When do I turn in my Deck List for the Advanced Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Genesys"}]
+    },
+    {
+      "t": "p",
+      "r": ["Genesys rules are simple:"]
+    },
+    {
+      "t": "li",
+      "r": ["No Link Monsters or Pendulum Monsters are allowed. All other cards are allowed. The original field layout is used, with no Extra Monster Zones nor Pendulum Zones."]
+    },
+    {
+      "t": "li",
+      "r": ["The standard Forbidden & Limited Cards list is not used. All those cards can be used, except Link Monsters and Pendulum Monsters. Usual limit of 3 copies max of any card still applies."]
+    },
+    {
+      "t": "li",
+      "r": ["Deck construction uses a point system. Some cards are assigned a point value; most cards cost zero points. The total point cost of cards in your Main Deck, Extra Deck, and Side Deck (combined) cannot exceed the point cap for that event."]
+    },
+    {
+      "t": "li",
+      "r": ["For the Genesys Main Event, we will use the 100 Points cap for Deck-building. Click the link below for the current Genesys Points list."]
+    },
+    {
+      "t": "p",
+      "r": ["https://www.yugioh-card.com/en/genesys"]
+    },
+    {
+      "t": "p",
+      "r": ["For information on how to submit your Genesys Deck List, please see ",{"b":"How do I turn in my Deck List for the Genesys Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: How many Rounds will the Yu-Gi-Oh! Championship Series have?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," The total number of Duelists in each of the Main Events, Advanced and Genesys, will determine the number of Rounds that are played in that specific Main Event."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: How many Duelists will advance to Day 2?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," If there are 256 or fewer Duelists registered for one of the Main Events, Advanced or Genesys, then the Top 64 Duelists OR Duelists with a minimum of 15 Points, whichever number is larger, will advance to Day 2 for that specific Main Event."]
+    },
+    {
+      "t": "p",
+      "r": ["If there are 257 – 512 Duelists registered for the YCS, then the Top 64 Duelists OR Duelists with a minimum of 18 Points, whichever number is larger, will advance to Day 2."]
+    },
+    {
+      "t": "p",
+      "r": ["If there are 513 – 1024 Duelists registered for the YCS, then the Top 128 Duelists OR Duelists with a minimum of 18 Points, whichever number is larger, will advance to Day 2."]
+    },
+    {
+      "t": "p",
+      "r": ["If there are 1025 – 2048 Duelists registered for the YCS, then the Top 256 Duelists OR Duelists with a minimum of 21 Points, whichever number is larger, will advance to Day 2."]
+    },
+    {
+      "t": "p",
+      "r": ["If there are 2049 or more Duelists registered for the YCS, then the Top 256 Duelists OR Duelists with a minimum of 21 Points, whichever number is larger, will advance to Day 2."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: What cards are legal for play?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," Please check the “Products” page online at https://www.yugioh‐card.com/en/products/ for the most current legality dates of Yu-Gi-Oh! TRADING CARD GAME product releases, prior to preparing your Deck for the event."]
+    },
+    {
+      "t": "p",
+      "r": ["Cards that have been altered from their original appearance with surface decoration may be used for play"]
+    },
+    {
+      "t": "p",
+      "r": ["only if the alterations do not obscure any portion of the card text, make the illustration difficult to recognize, or make the card distinguishable from other cards in the Deck while it is face-down."]
+    },
+    {
+      "t": "p",
+      "r": ["If a card’s surface decoration renders the card unrecognizable at first glance, then the card is not allowed for tournament play."]
+    },
+    {
+      "t": "p",
+      "r": ["The Head Judge of the event has final arbitration on whether altered cards may be used at the tournament. Duelists are responsible for determining whether their altered cards are acceptable for use before the start of the tournament."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: Will there be meal breaks during the YCS?"}]
+    },
+    {
+      "t": "p",
+      "r": ["A: As Duelists are free to get food as needed after finishing a Round, there will not be any meal breaks scheduled into the tournaments."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: Who should I contact if I have questions about the YCS?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Tournament Organizer: The Side Deck"}]
+    },
+    {
+      "t": "p",
+      "r": ["Email: info@thesidedeck.com"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"YCS Registration"}]
+    },
+    {
+      "t": "p",
+      "r": ["Email: us-ygo-registration@kde-us.com"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"KDE-US Representative"}]
+    },
+    {
+      "t": "p",
+      "r": ["Email: us-opsupport@konami.com with the subject “Question for the Remote Duel YCS 2026”"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: Will there be coverage of the YCS?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," Yes! Pairings and standings for the YCS will be available on the blog site:"]
+    },
+    {
+      "t": "p",
+      "r": ["https://yugiohblog.konami.com"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Genesys Main Event Information"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: When is the Genesys Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: What is the Booster Pack purchase requirement to register for the Genesys Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," To register for the Genesys Main Event, Duelists will pay $25.00 USD to receive five (5) booster packs and registration in the event. This is the cost of five (5) booster packs in the local currency, including any taxes and fees.\n\nRegistration for this event, including payment, must be completed online at https://registration.yugioh-card.com. The Booster Packs purchased when registering will be shipped to Duelists after the event provided that a legal Deck List has been submitted."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: What is the registration schedule for the Genesys Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," The registration schedule for the Genesys Main Event is:"]
+    },
+    {
+      "t": "p",
+      "r": ["*** Schedules are subject to change and may be updated before the event begins. ***"]
+    },
+    {
+      "t": "p",
+      "r": ["*** Online registration is open till the End Time and Date listed above or until available seats sell out, whichever comes first. ***"]
+    },
+    {
+      "t": "p",
+      "r": ["*** Deck Lists MUST be submitted by the Deck List Due Date via the website where you registered. ***"]
+    },
+    {
+      "t": "p",
+      "r": ["See ",{"b":"How do I turn in my Deck List for the Genesys Main Event?"}," for more information"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: When can I register for the Genesys Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," For this YCS, Duelists will need to register online to secure a seat to compete in the Genesys Main Event."]
+    },
+    {
+      "t": "li",
+      "r": ["Duelists can register online here:"]
+    },
+    {
+      "t": "li",
+      "r": ["https://registration.yugioh-card.com/"]
+    },
+    {
+      "t": "li",
+      "r": ["If you have not used the site to register for a YCS or WCQ event, you will need to create an account to register. You can do this at any time; you do not need to wait for the event registration to open to register an account."]
+    },
+    {
+      "t": "li",
+      "r": ["Registration will remain open until Thursday, December 3, 2026, at 12:00 PM PT (whichever comes first)."]
+    },
+    {
+      "t": "li",
+      "r": ["As this YCS is a Remote Duel event, Duelists do not need to check in. All Duelists that preregister for the event and submit a Deck List on time will be included in Round 1 and have entry packs mailed to them after the conclusion of the Remote Duel YCS."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: How do I turn in my Deck List for the Genesys Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}]
+    },
+    {
+      "t": "li",
+      "r": ["Once you have registered for the Genesys Main Event you must go through https://registration.yugioh-card.com/ and submit your Genesys Deck List."]
+    },
+    {
+      "t": "li",
+      "r": [{"u":"Once a Deck List has been submitted, you can update and resubmit it up until the Deck List deadline of 2:00 PM "},{"b":"PT Thursday, December 3, 2026."}]
+    },
+    {
+      "t": "li",
+      "r": ["Deck Lists must be submitted through https://registration.yugioh-card.com/ . Other methods of submitting a Deck List will not be accepted for the YCS."]
+    },
+    {
+      "t": "p",
+      "r": ["Q: ",{"b":"What is the event schedule for the Genesys Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": ["A: The event schedule for the Genesys Main Event is:\n\n"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: How do I check in for the Genesys Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," As this YCS is a Remote Duel event, Duelists do not need to check in. All Duelists that preregister for the event and submit a Deck List on time will be included in Round 1 and have entry packs mailed to them after the conclusion of the Remote Duel YCS."]
+    },
+    {
+      "t": "p",
+      "r": ["Genesys Main Event Prizing"]
+    },
+    {
+      "t": "p",
+      "r": ["*In addition to the other prizes for 1st place, the winner will receive complimentary travel and accommodation to the next Genesys Championship in their territory (North and Latin America only)."]
+    },
+    {
+      "t": "p",
+      "r": ["** Not all Yu-Gi-Oh! Cards can be made into Giant Cards see https://www.yugioh-card.com/en/events/faq/event_prizing/ for details."]
+    },
+    {
+      "t": "p",
+      "r": ["*** The YCS Prize Card Pack will automatically be included in the shipments with the Booster Packs and any prizing (if applicable) that will be sent to eligible Duelists after the RDYCS."]
+    },
+    {
+      "t": "p",
+      "r": ["The Ultra Rare YCS Prize Card and Super Rare YCS Prize Card will be awarded after Final Swiss Standings are determined, prior to the Top 8 cut. Duelists must still be enrolled in the tournament at the end of the final Round of Swiss and ranked in the Top 16 or Top 32 respectively to receive these Prize Cards. Duelists that are awarded these Prize Cards will have them automatically included in the shipments with the Booster Packs and any prizing (if applicable) that will be sent after the RDYCS."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Link to Main Event Prizing Images"}]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"All prizes earned will be shipped out to the Duelists after the event."}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Advanced Main Event Information"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: When is the Advanced Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: What is the Booster Pack purchase requirement to register for the Advanced Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," To register for the Advanced Main Event, Duelists will pay $25.00 USD to receive five (5) booster packs and registration in the event. This is the cost of five (5) booster packs in the local currency, including any taxes and fees.\n\nRegistration for this event, including payment, must be completed online at https://registration.yugioh-card.com. The Booster Packs purchased when registering will be shipped to the Duelists after the event provided that a legal Deck List has been submitted."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: What is the registration schedule for the Advanced Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," The registration schedule for the Advanced Main Event is:"]
+    },
+    {
+      "t": "p",
+      "r": ["*** Schedules are subject to change and may be updated before the event begins. ***"]
+    },
+    {
+      "t": "p",
+      "r": ["*** Online registration is open till the End Time and Date listed above or until available seats sell out, whichever comes first. ***"]
+    },
+    {
+      "t": "p",
+      "r": ["*** Deck Lists MUST be submitted by the Deck List Due Date via the website where you registered. ***"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: When can I register for the Advanced Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," For this YCS, Duelists will need to register online to secure a seat to compete in the Advanced Main Event."]
+    },
+    {
+      "t": "li",
+      "r": ["Duelists can register online here:"]
+    },
+    {
+      "t": "li",
+      "r": ["https://registration.yugioh-card.com/"]
+    },
+    {
+      "t": "li",
+      "r": ["If you have not used the site to register for a YCS or WCQ event, you will need to create an account to register. You can do this at any time; you do not need to wait for the event registration to open to register an account."]
+    },
+    {
+      "t": "li",
+      "r": ["Registration will remain open until Friday, December 4, 2026, at 12:00 PM PT (whichever comes first)."]
+    },
+    {
+      "t": "li",
+      "r": ["As this YCS is a Remote Duel event, Duelists do not need to check in. All Duelists that preregister for the event and submit a Deck List on time will be included in Round 1 and have entry packs mailed to them after the conclusion of the Remote Duel YCS."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: When do I turn in my Deck List for the Advanced Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," Deck Lists are due online by 2:00 PM PT on Friday, December 4, 2026."]
+    },
+    {
+      "t": "li",
+      "r": ["Duelists who do not turn in their Deck Lists by this deadline will ",{"b":"automatically"}," forfeit their seat, and their entry will be refunded after the YCS. Any Duelist that does not attend a YCS they registered for and does not reach out to the registration website team at us-ygo-registration@kde-us.com beforehand will be blocked from registering online for future YCS/WCQ events."]
+    },
+    {
+      "t": "li",
+      "r": ["Deck Lists must be submitted through the online system. Other methods of submitting a Deck List will not be accepted for the YCS."]
+    },
+    {
+      "t": "li",
+      "r": ["Even if you are participating in the Genesys Main Event on Friday, this Deck submission deadline still applies."]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Once a Deck List has been submitted, you can update and resubmit it up until the registration deadline of 2:00 PM PT on Friday, December 4, 2026."}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: What is the event schedule for the Advanced Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": ["A: The event schedule for the Advanced Main Event is:\n\n"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Q: How do I check in for the Advanced Main Event?"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"A:"}," As this YCS is a Remote Duel event, Duelists do not need to check in. All Duelists that preregister for the event and submit a Deck List on time will be included in Round 1 and have entry packs mailed to them after the conclusion of the Remote Duel YCS."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Advanced Main Event Prizing"}]
+    },
+    {
+      "t": "p",
+      "r": ["*In addition to the other prizes for 1st place, the winner will receive complimentary travel and accommodation for the next WCQ in their territory (North and Latin America only)."]
+    },
+    {
+      "t": "p",
+      "r": ["** Not all Yu-Gi-Oh! Cards can be made into Giant Cards see https://www.yugioh-card.com/en/events/faq/event_prizing/ for details."]
+    },
+    {
+      "t": "p",
+      "r": ["*** The YCS Prize Card Pack will automatically be included in the shipments with the Booster Packs and any prizing (if applicable) that will be sent to eligible Duelists after the RDYCS."]
+    },
+    {
+      "t": "p",
+      "r": ["The Ultra Rare YCS Prize Card and Super Rare YCS Prize Card will be awarded after Final Swiss Standings are determined, prior to the Top 8 cut. Duelists must still be enrolled in the tournament at the end of the final Round of Swiss and ranked in the Top 16 or Top 32 respectively to receive these Prize Cards. Duelists that are awarded these Prize Cards will have them automatically included in the shipments with the Booster Packs and any prizing (if applicable) that will be sent after the RDYCS."]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"All prizes earned will be shipped out to the Duelists after the event."}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Main Event Prizing Images"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"YCS Trophy"}," (logo will be event type specific)"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"YCS Messenger Bag"}," (logo will be event type specific)"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"ROG Xbox Ally 16 GB RAM 512GB SSD"}," (color may vary)"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"YCS Sleeves"}," (logo will be event type specific)"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"YCS Metal Dice Set – 1"},{"s":"st "},{"b":"Place"}," (logo will be event type specific)"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"YCS Metal Dice Set"}," (color will vary, logo will be event type specific)"]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"YCS Game Mat"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"1"},{"s":"st "},{"b":"Place Prize Card and Envelope"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"2"},{"s":"nd "},{"b":"to 4"},{"s":"th "},{"b":"Place Prize Card and Envelope"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Top 16 Prize Card and Envelope"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Top 32 Prize Card and Envelope"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Day 2 Prize Card and Envelope"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"1"},{"s":"st "},{"b":"After Advanced Swiss Rounds Giant Card"}]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"1"},{"s":"st "},{"b":"After Genesys Swiss Rounds Giant Card"}]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
   "https://yugiohblog.konami.com/2026/event-information/ycs-santiago-chile-2026-main-event-information/": [
     {
       "t": "p",

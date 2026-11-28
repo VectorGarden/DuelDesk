@@ -492,7 +492,8 @@
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
-    {"e":"2026-south-america-wcq"}
+    {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Saul Ivan Lozano Martinez": [
     {"e":"2025-ycs-mexico-city-mexico"}
@@ -528,11 +529,11 @@
   "Ethan Garret Belcher": [
     {"e":"na-ygoc-2022"}
   ],
-  "Joseph N.": {
-    "as": "Joseph Hung Minh Nguyen"
-  },
   "Rohit K.": {
     "as": "Rohit Girish Kaushik"
+  },
+  "Joseph N.": {
+    "as": "Joseph Hung Minh Nguyen"
   },
   "Brian N.": {
     "as": "Brian Pasco Ng"

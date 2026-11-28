@@ -429,6 +429,7 @@
     {"e":"2022-ycs-rio-de-janeiro"},
     {"e":"2023-250th-ycs-in-bogota-colombia"},
     {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Marcelo Alves da Silva": [
@@ -654,10 +655,16 @@
   "Brandon Javier Villanueva": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Alejandro E.": {
-    "as": "Alejandro Valdez Estrada"
-  },
+  "Maximiliano Nicolas Burgoa Caimanque": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+  ],
+  "Pablo Ignacio Pizarro Peralta": [
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+  ],
   "Niravkumar T.": {
     "as": "Niravkumar Dharmesn Tandel"
+  },
+  "Alejandro E.": {
+    "as": "Alejandro Valdez Estrada"
   }
 }
