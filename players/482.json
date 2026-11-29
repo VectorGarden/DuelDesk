@@ -138,6 +138,7 @@
     {"e":"2023-250th-ycs-in-bogota-colombia"},
     {"e":"2024-south-america-wcq"},
     {"e":"2025-ycs-buenos-aires-argentina"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
@@ -491,16 +492,17 @@
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Richard Guillermo Lopez Hernandez": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Kenneth Leugim Sanchez Vega": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Tyler V.": {
-    "as": "Tyler James Vezina"
-  },
   "Liborio B.": {
     "as": "Liborio Bobby Barone"
+  },
+  "Tyler V.": {
+    "as": "Tyler James Vezina"
   },
   "Trent M.": {
     "as": "Trent Jamison Miller"

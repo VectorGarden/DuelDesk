@@ -530,16 +530,17 @@
     {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
   "Fernando Antonio Arriagada Vasquez": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Daiki Momiji": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"Japan","cut":"Top 8"}
   ],
-  "Logan T.": {
-    "as": "Logan Tomlin"
-  },
   "Anandeth S.": {
     "as": "Anandeth Sinhradsvong"
+  },
+  "Logan T.": {
+    "as": "Logan Tomlin"
   },
   "Sage D.": {
     "as": "Sage Forest Duke"

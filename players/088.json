@@ -480,12 +480,15 @@
     {"e":"2026-north-america-wcq"}
   ],
   "Rodrigo Antonio Penaliza Saldivia": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "David Alonso Ollisto Hernandez": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Keyli Yaretzi Cubas Rojas": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Nikolas Aren Igel": [
@@ -494,11 +497,11 @@
   "Fernando Alejandro Aquino Cruz": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Ricardo C.": {
-    "as": "Ricardo Lisboa da Cruz"
-  },
   "Bruno R.": {
     "as": "Bruno Marao Raposo"
+  },
+  "Ricardo C.": {
+    "as": "Ricardo Lisboa da Cruz"
   },
   "Ryan W.": {
     "as": "Ryan Allen Wheat"

@@ -502,15 +502,16 @@
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Salvador Nicolas Gutierrez Seguel": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Cristian Antony Naveros Chile": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Creighton P.": {
-    "as": "Creighton Jevon Pree"
-  },
   "Edward Q.": {
     "as": "Edward Alberto Quijano"
+  },
+  "Creighton P.": {
+    "as": "Creighton Jevon Pree"
   }
 }

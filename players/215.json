@@ -45,6 +45,7 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
@@ -573,11 +574,11 @@
   "Diego M.": {
     "as": "Diego Teodoro Medeiros"
   },
-  "Tyriq H.": {
-    "as": "Tyriq Marquis Dewonye Hayes"
-  },
   "Fernando L.": {
     "as": "Fernando Miguel Lucas"
+  },
+  "Tyriq H.": {
+    "as": "Tyriq Marquis Dewonye Hayes"
   },
   "Brian G.": {
     "as": "Brian Jesus Garcia"

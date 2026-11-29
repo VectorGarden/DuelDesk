@@ -366,6 +366,7 @@
   ],
   "Franco Eduardo Cabero Soto": [
     {"e":"2018-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Andrew Mei": [
@@ -426,6 +427,7 @@
   "Ian Jurgen Hennings Campos": [
     {"e":"2019-south-america-wcq"},
     {"e":"2023-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
@@ -549,6 +551,7 @@
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Felipe Santibanez Vargas": [
@@ -688,6 +691,7 @@
     {"e":"2026-08-quebec","f":"Genesys"}
   ],
   "Pablo Dario Centurion Gahona": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Noe Alberto Diaz Camacho": [
@@ -708,10 +712,10 @@
   "Poe J.": {
     "as": "Poe Jiang"
   },
-  "Samuel C.": {
-    "as": "Samuel Saegin Cheon"
-  },
   "David S.": {
     "as": "David Scott Stewart"
+  },
+  "Samuel C.": {
+    "as": "Samuel Saegin Cheon"
   }
 }

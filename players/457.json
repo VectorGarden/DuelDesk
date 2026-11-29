@@ -348,6 +348,8 @@
   "Mauricio Nicolas Acevedo Pincheira": [
     {"e":"2019-south-america-wcq"},
     {"e":"2023-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
@@ -402,6 +404,7 @@
     {"e":"2024-south-america-wcq"},
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],

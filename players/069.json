@@ -496,6 +496,7 @@
   "Oscar Marcelo Munoz Serrano": [
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "esteban enrique rojas gonzalez": [
@@ -619,10 +620,10 @@
   "Tomas D.": {
     "as": "Tomas Dughera"
   },
-  "Jesse A.": {
-    "as": "Jesse Amador"
-  },
   "Marco L.": {
     "as": "Marco Antonio Raul Lujano"
+  },
+  "Jesse A.": {
+    "as": "Jesse Amador"
   }
 }

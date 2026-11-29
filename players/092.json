@@ -316,6 +316,7 @@
     {"e":"2024-ycs-medellin-colombia"},
     {"e":"2024-ycs-rio-de-janeiro-brazil"},
     {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"ycs-lima-peru-2023"}
@@ -619,6 +620,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Miguel Angel Fabio Aguilera": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Thanin Siripojanakul": [

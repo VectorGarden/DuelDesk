@@ -564,6 +564,8 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Benjamin Mateo Figueroa Pereira": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
@@ -573,11 +575,11 @@
   "Artur S.": {
     "as": "Artur Silva Santos"
   },
-  "Miguel G.": {
-    "as": "Miguel Angel Gutierrez"
-  },
   "Wenbo G.": {
     "as": "Wenbo Gao"
+  },
+  "Miguel G.": {
+    "as": "Miguel Angel Gutierrez"
   },
   "Braedon H.": {
     "as": "Braedon Dale Hooker"

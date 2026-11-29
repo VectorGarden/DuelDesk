@@ -275,6 +275,8 @@
     {"e":"2024-south-america-wcq"},
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 64"}
@@ -553,6 +555,7 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
   ],
   "Angello Nicolas Merello": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Arturo Zamora Benigno": [
@@ -564,11 +567,11 @@
   "Tomas Ferreyros Sylvester": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Luciano G.": {
-    "as": "Luciano Frank Greco"
-  },
   "Darren N.": {
     "as": "Darren Vu Nguyen"
+  },
+  "Luciano G.": {
+    "as": "Luciano Frank Greco"
   },
   "Denny K.": {
     "as": "Denny Kim"

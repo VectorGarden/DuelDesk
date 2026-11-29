@@ -30,6 +30,7 @@
     {"e":"2013-south-american-wcq-championships"},
     {"e":"2018-ycs-santiago-chile"},
     {"e":"2023-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Nathan R. Petersen": [
@@ -483,14 +484,14 @@
   "Humberto Ricardo Ugarte Rodriguez": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Andres E.": {
-    "as": "Andres Felipe Espinosa"
-  },
   "Niko B.": {
     "as": "Niko Daniel Baca"
   },
   "Miguel V.": {
     "as": "Miguel Angel October Vasquez"
+  },
+  "Andres E.": {
+    "as": "Andres Felipe Espinosa"
   },
   "Samuel G.": {
     "as": "Samuel Nathan Garland"

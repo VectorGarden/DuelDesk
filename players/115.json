@@ -547,6 +547,8 @@
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Aquiles Uriel Bos": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
@@ -562,10 +564,10 @@
   "Joshua Joseph Distura": {
     "as": "Joshua Joseph Z. Distura"
   },
-  "Jadson S.": {
-    "as": "Jadson Dos Santos"
-  },
   "Gustavo C.": {
     "as": "Gustavo Vilella Maia do Carmo"
+  },
+  "Jadson S.": {
+    "as": "Jadson Dos Santos"
   }
 }

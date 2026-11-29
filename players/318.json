@@ -179,6 +179,7 @@
     {"e":"2019-team-ycs-lima-peru"},
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
@@ -263,6 +264,7 @@
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Angel Javier Alonzo Miranda": [
@@ -504,11 +506,11 @@
   "Christian Danilo Penagos Rojas": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Erick G.": {
-    "as": "Erick Serrano Gutierrez"
-  },
   "Philip D.": {
     "as": "Philip Win Duong"
+  },
+  "Erick G.": {
+    "as": "Erick Serrano Gutierrez"
   },
   "Darea Y.": {
     "as": "Darea Timmy You"

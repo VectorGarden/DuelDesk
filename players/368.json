@@ -386,6 +386,7 @@
     {"e":"2026-ycs-guatemala-city-guatemala"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-february-2025"}
   ],
@@ -638,16 +639,16 @@
   "João A.": {
     "as": "João Vitor Abrahão"
   },
-  "Joo A.": {
-    "as": "Joo Ho Ahn"
-  },
   "Luca C.": {
     "as": "Luca Mathew Jin Soo Choi"
   },
-  "Tyler M.": {
-    "as": "Tyler Mackenzie Mocklin"
-  },
   "Lyric B.": {
     "as": "Lyric Bruner"
+  },
+  "Joo A.": {
+    "as": "Joo Ho Ahn"
+  },
+  "Tyler M.": {
+    "as": "Tyler Mackenzie Mocklin"
   }
 }

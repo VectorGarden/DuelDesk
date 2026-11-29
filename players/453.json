@@ -538,6 +538,8 @@
   ],
   "Bruno Pasutti": [
     {"e":"2025-ycs-buenos-aires-argentina"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
@@ -567,6 +569,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Daniel Andres Guede Olivares": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Alvaro Yuzo Saldana Gutierrez": [

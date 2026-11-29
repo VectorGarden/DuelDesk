@@ -589,6 +589,7 @@
   ],
   "Mariano Fernando Castro Beltramini": [
     {"e":"2025-ycs-buenos-aires-argentina"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2026"}
@@ -600,6 +601,7 @@
     {"e":"2026-02-300th-na"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Luis Andres Vazquez Vizcarra": [
@@ -648,10 +650,10 @@
   "Jaime Alonso Tilleria Alvarez": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Leo H.": {
-    "as": "Leo Kuan Ching Hwang"
-  },
   "James Q.": {
     "as": "James Qian"
+  },
+  "Leo H.": {
+    "as": "Leo Kuan Ching Hwang"
   }
 }

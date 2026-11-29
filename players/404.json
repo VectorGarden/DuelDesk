@@ -139,6 +139,8 @@
     {"e":"2023-ycs-santiago-chile","cut":"Top 32"},
     {"e":"2024-south-america-wcq"},
     {"e":"2024-team-ycs-santiago-chile","cut":"Top 8"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
@@ -533,6 +535,7 @@
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Luis Janiere Chillogalli Uchuari": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Sebastian Rodriguez Falcon": [
@@ -544,11 +547,11 @@
   "Shin En Huang": [
     {"e":"yu-gi-oh-world-championship-2013","won":true,"cut":"Final","deck":"Dragon Rulers"}
   ],
-  "Duy N.": {
-    "as": "Duy Cong Nguyen"
-  },
   "Vincent G.": {
     "as": "Vincent Edward Gallo"
+  },
+  "Duy N.": {
+    "as": "Duy Cong Nguyen"
   },
   "Ethan A.": {
     "as": "Ethan Sebastian Alvarez"

@@ -549,6 +549,7 @@
   ],
   "Lucas Adriano Berrios": [
     {"e":"2025-ycs-buenos-aires-argentina"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Nicolas Ricardo Hidalgo": [
@@ -624,13 +625,13 @@
   "Jomar O.": {
     "as": "Jomar Octaviani"
   },
-  "Dallen H.": {
-    "as": "Dallen Dewayne Harrell"
-  },
   "Michael D.": {
     "as": "Michael James Dorn"
   },
   "Howard D.": {
     "as": "Howard Clayton Davis"
+  },
+  "Dallen H.": {
+    "as": "Dallen Dewayne Harrell"
   }
 }

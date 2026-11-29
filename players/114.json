@@ -461,6 +461,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Andy Fabian Yanez Jara": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Yuto Kondo": [
@@ -469,10 +470,10 @@
   "Kai K.": {
     "as": "Kai Samson Koester"
   },
-  "Thomas K.": {
-    "as": "Thomas Patrick Kelly"
-  },
   "Raymond J.": {
     "as": "Raymond B. James"
+  },
+  "Thomas K.": {
+    "as": "Thomas Patrick Kelly"
   }
 }

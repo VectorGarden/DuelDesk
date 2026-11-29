@@ -591,10 +591,13 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Juan Andres Zarate": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Alexis Alejandro Torres Diaz": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Josue Ottoniel Mazariegos Soto": [
@@ -609,10 +612,10 @@
   "Diego Raphael Bejarano Becerra": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Adam T.": {
-    "as": "Adam Tapia"
-  },
   "Alberto L.": {
     "as": "Alberto October Lopez"
+  },
+  "Adam T.": {
+    "as": "Adam Tapia"
   }
 }

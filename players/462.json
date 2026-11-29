@@ -317,6 +317,7 @@
     {"e":"2019-south-america-wcq"},
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2023-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Francisco Alfonso Arzave Espinoza": [
@@ -545,6 +546,7 @@
   ],
   "Julian Esteban Scarinci": [
     {"e":"2025-ycs-buenos-aires-argentina"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Augusto Sena": [
@@ -565,6 +567,7 @@
     {"e":"2026-ycs-cartagena-colombia"}
   ],
   "Mauro Leonardo Bazan": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Fabrizio Antonio Cabezas Castro": [

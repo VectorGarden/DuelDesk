@@ -216,6 +216,7 @@
     {"e":"2018-ycs-santiago-chile","cut":"Top 32","deck":"Invoked Mekk-Knights"},
     {"e":"2019-south-america-wcq"},
     {"e":"2023-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
@@ -458,6 +459,7 @@
     {"e":"2026-central-america-wcq"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Jaime Jose Sequeira Salazar": [
@@ -519,16 +521,18 @@
     {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
   "Joaquin Alejandro Nicolas Romero Lagos": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Diego Alonso Cam Romani": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
-  "Jingyang G.": {
-    "as": "Jingyang Guo"
-  },
   "Jiahao L.": {
     "as": "Jiahao Liu"
+  },
+  "Jingyang G.": {
+    "as": "Jingyang Guo"
   },
   "Mateo G.": {
     "as": "Mateo Edward Gulick"

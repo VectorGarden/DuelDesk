@@ -38,6 +38,8 @@
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"},
@@ -690,9 +692,11 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Matias Alberto Velasquez Ubilla": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Joseph Andres Cuello": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Joseph Octavius Ward Jr.": [
@@ -710,10 +714,10 @@
   "George S.": {
     "as": "George Lucas Sacco"
   },
-  "Dade R.": {
-    "as": "Dade Alexander Rynerson"
-  },
   "Isaiah B.": {
     "as": "Isaiah Jeffrey Burgess"
+  },
+  "Dade R.": {
+    "as": "Dade Alexander Rynerson"
   }
 }

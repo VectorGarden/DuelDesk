@@ -545,10 +545,13 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
   ],
   "Fernando Leon Molina Parra": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Javier Ignacio Bustamante Carilao": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Alan Dominique Morelos": [
@@ -557,13 +560,13 @@
   "Yoshiki Saito": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
-  "Siming Y.": {
-    "as": "Siming Yang"
+  "Daryl R.": {
+    "as": "Daryl Jimmy Reese"
   },
   "Reece B.": {
     "as": "Reece Joseph Bijou"
   },
-  "Daryl R.": {
-    "as": "Daryl Jimmy Reese"
+  "Siming Y.": {
+    "as": "Siming Yang"
   }
 }

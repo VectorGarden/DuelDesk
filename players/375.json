@@ -611,13 +611,17 @@
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Gino Valentino Scipioni Tonelli": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Ignacio Cabello": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Jhann Sebastian Soto Quispe": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Jakob Michael-John Mojeske": [
@@ -632,10 +636,10 @@
   "Savio Gutierrez Andia": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Ezrael G.": {
-    "as": "Ezrael Mario Gomez"
-  },
   "Parker N.": {
     "as": "Parker Logan Newbury"
+  },
+  "Ezrael G.": {
+    "as": "Ezrael Mario Gomez"
   }
 }

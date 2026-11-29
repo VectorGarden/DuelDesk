@@ -660,6 +660,7 @@
   ],
   "Zeno Augusto Neto": [
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Larry Paul Michael": [
@@ -671,20 +672,20 @@
   "Juan Carlos Jesus Jramillo Yupanqui": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Max C.": {
+    "as": "Max Cardenas"
+  },
   "Kyle N.": {
     "as": "Kyle Aidan Nance"
-  },
-  "Brandon F.": {
-    "as": "Brandon Bryan Ferrell"
-  },
-  "Vivek S.": {
-    "as": "Vivek Naresh Sreenivasan"
   },
   "Wyatt B.": {
     "as": "Wyatt Leland Brannock"
   },
-  "Max C.": {
-    "as": "Max Cardenas"
+  "Vivek S.": {
+    "as": "Vivek Naresh Sreenivasan"
+  },
+  "Brandon F.": {
+    "as": "Brandon Bryan Ferrell"
   },
   "Yucheng L.": {
     "as": "Yucheng Li"

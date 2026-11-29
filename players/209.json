@@ -764,9 +764,11 @@
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Felipe Alfonso Coronado Davinson": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Guillermo Antonio Alvear Diaz": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Icaro Do Nascimento Silva": [
@@ -775,16 +777,16 @@
   "Pedro B.": {
     "as": "Pedro Leonardo Rocha Braganca"
   },
-  "Kevin P.": {
-    "as": "Kevin Alexis Ponce"
-  },
   "Chloe C.": {
     "as": "Chloe Lorelai Ross Colella"
   },
-  "Tristan N.": {
-    "as": "Tristan Nguyen"
+  "Kevin P.": {
+    "as": "Kevin Alexis Ponce"
   },
   "Joel R.": {
     "as": "Joel Elias Ramirez"
+  },
+  "Tristan N.": {
+    "as": "Tristan Nguyen"
   }
 }

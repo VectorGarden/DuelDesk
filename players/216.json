@@ -651,6 +651,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Manuel Jose Undurraga Galaz": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Alex William Summers": [
@@ -671,13 +672,13 @@
   "Jonathan S.": {
     "as": "Jonathan Thomas Smith"
   },
+  "Hursh J.": {
+    "as": "Hursh Raj Jha"
+  },
   "Cameron B.": {
     "as": "Cameron Michael Bernard"
   },
   "Joseph O.": {
     "as": "Joseph Anthony Oblena"
-  },
-  "Hursh J.": {
-    "as": "Hursh Raj Jha"
   }
 }

@@ -175,6 +175,7 @@
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced","cut":"Top 4"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-team-ycs-la-paz-bolivia","cut":"Top 8"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024"},
@@ -543,6 +544,7 @@
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Tomas Andres Pozo Nunez": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Javius S.": {

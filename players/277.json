@@ -354,6 +354,8 @@
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
@@ -448,6 +450,7 @@
   ],
   "Jose Pedro Opazo Bustos": [
     {"e":"2023-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Evan Akira Joseph Onodera": [
@@ -588,6 +591,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Zahid Manuel Bravo Atto": [
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Diego Alberto Alagon Alvarez": [
@@ -605,10 +609,10 @@
   "Bo K.": {
     "as": "Bo De Kok"
   },
-  "Junhao D.": {
-    "as": "Junhao Dong"
-  },
   "Jonnatan L.": {
     "as": "Jonnatan Alexis Lopez"
+  },
+  "Junhao D.": {
+    "as": "Junhao Dong"
   }
 }

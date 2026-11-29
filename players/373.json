@@ -198,6 +198,7 @@
   "Joaquin Ismael Meneses Lillo": [
     {"e":"201603-santiago-chile"},
     {"e":"2018-ycs-santiago-chile"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Ryan James Gibbons": [
@@ -569,14 +570,14 @@
   "Micaela Alexa Suero Tagle": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Sai V.": {
-    "as": "Sai Vang"
-  },
   "Jesse H.": {
     "as": "Jesse William Horton"
   },
   "Everardo A.": {
     "as": "Everardo Alvarez"
+  },
+  "Sai V.": {
+    "as": "Sai Vang"
   },
   "William B.": {
     "as": "William Jordan Byrne"

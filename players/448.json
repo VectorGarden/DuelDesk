@@ -522,6 +522,7 @@
   ],
   "Carlos Manuel Ramallo": [
     {"e":"2025-ycs-buenos-aires-argentina"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Lautaro Leonardo Mendizabal": [
@@ -580,10 +581,10 @@
   "Ramon Antonio Arrasco Chavez": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Owen F.": {
-    "as": "Owen Samuel Ferrell"
-  },
   "Jesus D.": {
     "as": "Jesus Aron Davila"
+  },
+  "Owen F.": {
+    "as": "Owen Samuel Ferrell"
   }
 }

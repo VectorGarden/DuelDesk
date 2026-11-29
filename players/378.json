@@ -153,6 +153,7 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2025-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
@@ -504,10 +505,10 @@
   "Jose Leonardo Pinto": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Hayden B.": {
-    "as": "Hayden Jacob Baker"
-  },
   "Jay S.": {
     "as": "Jay Brandon Santiago"
+  },
+  "Hayden B.": {
+    "as": "Hayden Jacob Baker"
   }
 }
