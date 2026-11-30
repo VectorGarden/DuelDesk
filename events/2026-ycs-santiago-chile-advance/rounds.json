@@ -13,7 +13,7 @@
       "entrant": "Duelist",
       "swissRounds": 12,
       "duelists": 441,
-      "champion": null,
+      "champion": "Ramiro Julian Jimenez Guzzo",
       "rounds": [
         {
           "id": "1",
@@ -4000,7 +4000,7 @@
           "id": "12",
           "label": "R12",
           "phase": "Swiss",
-          "state": "live",
+          "state": "done",
           "order": 12,
           "tables": 32,
           "posted": "08:13",
@@ -4042,6 +4042,22 @@
           "standings": [],
           "features": [],
           "source": "https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-12-pairings/"
+        },
+        {
+          "id": "Final",
+          "label": "Final",
+          "phase": "Top cut",
+          "state": "live",
+          "order": 164,
+          "tables": 1,
+          "posted": "12:44",
+          "standingsAfter": 12,
+          "pairings": [
+            {"table":1,"a":"Ramiro Julian Jimenez Guzzo","b":"Ciro Rafael Lazo Mares"}
+          ],
+          "standings": [],
+          "features": [],
+          "source": "https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-final/"
         }
       ]
     },
@@ -5188,7 +5204,7 @@
           "id": "10",
           "label": "R10",
           "phase": "Swiss",
-          "state": "live",
+          "state": "done",
           "order": 10,
           "tables": 16,
           "posted": "07:15",
@@ -5214,6 +5230,22 @@
           "standings": [],
           "features": [],
           "source": "https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-10-pairings/"
+        },
+        {
+          "id": "Final",
+          "label": "Final",
+          "phase": "Top cut",
+          "state": "live",
+          "order": 164,
+          "tables": 1,
+          "posted": "11:22",
+          "standingsAfter": 10,
+          "pairings": [
+            {"table":1,"a":"Yu Hao Ye","b":"Jorge Luis Lengua Navarro"}
+          ],
+          "standings": [],
+          "features": [],
+          "source": "https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-final/"
         }
       ]
     }
