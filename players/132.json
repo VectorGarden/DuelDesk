@@ -251,7 +251,8 @@
     {"e":"201603-santiago-chile"},
     {"e":"2018-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Alejandro Quiroz": [
     {"e":"201611-anaheim-ca"}
@@ -624,19 +625,23 @@
   ],
   "Kevin Steve Quimper Ortiz": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Carlos Guillermo Fuentes Alarcon": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Sebastian Soto Rivera": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Jose David Arenaza Puma": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Alexis Chavez Chirinos": [
     {"e":"ycs-lima-peru-2023"}

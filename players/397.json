@@ -549,7 +549,9 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Heitor Augusto Ferreira Cavali": [
     {"e":"2023-team-ycs-sao-paulo"}
@@ -668,7 +670,8 @@
   ],
   "Bastian Gonzalo Jimenez Coronado": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Joshua H. DuWors": [
     {"e":"na-ygoc-2022"}
@@ -676,17 +679,17 @@
   "Carlos Andres Cruz del Aguila": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Gage H.": {
+    "as": "Gage Wilson Hopper"
+  },
   "Jonah C.": {
     "as": "Jonah Ryan Crader"
-  },
-  "Pablo M.": {
-    "as": "Pablo Maldonado"
   },
   "Markus J.": {
     "as": "Markus Aliu Levi John"
   },
-  "Gage H.": {
-    "as": "Gage Wilson Hopper"
+  "Pablo M.": {
+    "as": "Pablo Maldonado"
   },
   "Yacine S.": {
     "as": "Yacine Sahli"

@@ -550,7 +550,8 @@
   "Lucas Adriano Berrios": [
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Nicolas Ricardo Hidalgo": [
     {"e":"2025-ycs-buenos-aires-argentina"}
@@ -619,19 +620,19 @@
   "Lenon M.": {
     "as": "Lenon De Miranda"
   },
+  "Michael D.": {
+    "as": "Michael James Dorn"
+  },
   "Dallen H.": {
     "as": "Dallen Dewayne Harrell"
   },
-  "Michael D.": {
-    "as": "Michael James Dorn"
+  "Jomar O.": {
+    "as": "Jomar Octaviani"
   },
   "Sunny C.": {
     "as": "Sunny Hau Chau"
   },
   "Howard D.": {
     "as": "Howard Clayton Davis"
-  },
-  "Jomar O.": {
-    "as": "Jomar Octaviani"
   }
 }

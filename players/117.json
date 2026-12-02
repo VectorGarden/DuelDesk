@@ -721,7 +721,8 @@
   ],
   "Camilo Cardenas Vera": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Joao Carlos Carvalho": [
     {"e":"remote-duel-ycs-january-2026"}
@@ -735,13 +736,13 @@
   "Ronald Renato Salgado Cabada": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Alex S.": {
-    "as": "Alex Douglas Stoddard"
+  "Christopher A.": {
+    "as": "Christopher Bryan Avila"
   },
   "Jim L.": {
     "as": "Jim Cody Lott"
   },
-  "Christopher A.": {
-    "as": "Christopher Bryan Avila"
+  "Alex S.": {
+    "as": "Alex Douglas Stoddard"
   }
 }

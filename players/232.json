@@ -635,7 +635,8 @@
   "Eduardo Andres Castro Marcoleta": [
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Rodrigo Esteban Estrada Herrera": [
     {"e":"2025-ycs-merida-mexico"}
@@ -671,7 +672,8 @@
   ],
   "Ian Eduardo Donoso Soriano": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Randy Dimas Ritchie": [
     {"e":"na-ygoc-2022"}

@@ -586,7 +586,8 @@
   "Carlos Alberto Bermudez": [
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Fernando De Jesus Loria Horta": [
     {"e":"2025-ycs-merida-mexico"}
@@ -652,11 +653,11 @@
   "Juan Carlos Bustillos Bravo": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Hansel A.": {
-    "as": "Hansel Erik Aguero"
-  },
   "Alonso B.": {
     "as": "Alonso Capone Baca"
+  },
+  "Hansel A.": {
+    "as": "Hansel Erik Aguero"
   },
   "Dustin S.": {
     "as": "Dustin Ulrich Snow"

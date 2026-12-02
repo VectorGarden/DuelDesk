@@ -95,6 +95,8 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"wcq-2016-mexico"}
   ],
   "Morgan D. Dion": [
@@ -592,7 +594,8 @@
   ],
   "Alicia Cornejo Vergara": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Roman Enrrique Aguilar Campos": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
@@ -606,10 +609,10 @@
   "Aurelio R.": {
     "as": "Aurelio Issler de Azevedo Ribeiro"
   },
-  "Kamarun M.": {
-    "as": "Kamarun Albert Maraccini"
-  },
   "Ulises A.": {
     "as": "Ulises Remigio Aispuro"
+  },
+  "Kamarun M.": {
+    "as": "Kamarun Albert Maraccini"
   }
 }

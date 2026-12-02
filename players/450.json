@@ -593,7 +593,8 @@
   ],
   "Jean Carlo Vancamps": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Dallas Whitefield": [
     {"e":"na-ygoc-2022"}
@@ -601,11 +602,11 @@
   "Fabricio Santana Campodonio": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Pete N.": {
-    "as": "Pete Joseph Navarro"
-  },
   "Jacob N.": {
     "as": "Jacob Scott Nelson"
+  },
+  "Pete N.": {
+    "as": "Pete Joseph Navarro"
   },
   "Bradley P.": {
     "as": "Bradley Robert Peters"

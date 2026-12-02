@@ -540,11 +540,13 @@
   ],
   "Klaus Marcelo Aicher Riofrancos": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Nicolas Alexander Gajardo Tejo": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Bryant Brizuela": [
     {"e":"wcq-2016-mexico"}
@@ -552,10 +554,10 @@
   "Jean Paul Ocampo Ortega": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Vittorio G.": {
-    "as": "Vittorio Enrique Genovese"
-  },
   "Oscar O.": {
     "as": "Oscar David Ortiz"
+  },
+  "Vittorio G.": {
+    "as": "Vittorio Enrique Genovese"
   }
 }

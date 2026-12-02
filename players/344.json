@@ -328,6 +328,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-january-2024"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"ycs-lima-peru-2023"}
   ],
   "Jeremy Dakota Kreuscher": [
@@ -571,13 +572,13 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
-  "Pansheng L.": {
-    "as": "Pansheng Li"
-  },
   "Rafael J.": {
     "as": "Rafael Ausberto Jacinto"
   },
   "Donald M.": {
     "as": "Donald Eugene Miller"
+  },
+  "Pansheng L.": {
+    "as": "Pansheng Li"
   }
 }

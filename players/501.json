@@ -444,7 +444,8 @@
   "Jose Enrique Allende Dinamarca": [
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Dayne Henry": [
     {"e":"2023-ycs-vancouver"},
@@ -588,19 +589,19 @@
   "Christian Villaneda": [
     {"e":"na-ygoc-2022"}
   ],
+  "Aleksander R.": {
+    "as": "Aleksander Roytburd"
+  },
   "Jesus F.": {
     "as": "Jesus Reyes July Flores"
   },
-  "Aleksander R.": {
-    "as": "Aleksander Roytburd"
+  "Aiden S.": {
+    "as": "Aiden Christopher Springer"
   },
   "Alberto A.": {
     "as": "Alberto Juaquin Almanza"
   },
   "Cameron T.": {
     "as": "Cameron DeWayne Trice"
-  },
-  "Aiden S.": {
-    "as": "Aiden Christopher Springer"
   }
 }

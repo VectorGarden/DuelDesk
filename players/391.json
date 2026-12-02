@@ -579,15 +579,18 @@
   ],
   "Francisco Javier Cortes Cordova": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Kostiac Andres Armijo Riquelme": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Elias Jesus Yahuarcani Mejias": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Justin Saunders": [
     {"e":"na-ygoc-2022"}
@@ -595,11 +598,11 @@
   "Elvis Agoto": [
     {"e":"yu-gi-oh-world-championship-2013"}
   ],
-  "Adam S.": {
-    "as": "Adam Roberto Soares"
-  },
   "Key C.": {
     "as": "Key Andree Chavez Curioso"
+  },
+  "Adam S.": {
+    "as": "Adam Roberto Soares"
   },
   "Blair H.": {
     "as": "Blair Alexander Hunter"

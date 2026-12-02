@@ -459,7 +459,8 @@
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"remote-duel-ycs-january-2026"}
+    {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Parest Mingus Suniga Matthews": [
     {"e":"2026-02-300th-na","f":"Advanced"},
@@ -486,11 +487,11 @@
   "Muller S.": {
     "as": "Muller Matheus da Silva"
   },
-  "Dominick T.": {
-    "as": "Dominick Nelson Townsend"
-  },
   "Evan M.": {
     "as": "Evan Greyston McKay"
+  },
+  "Dominick T.": {
+    "as": "Dominick Nelson Townsend"
   },
   "Donovan B.": {
     "as": "Donovan Lemar Brown"

@@ -568,16 +568,17 @@
   ],
   "Javier Esteban Villegas Uribe": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Sara S.": {
     "as": "Sara Sarao"
   },
-  "Eric F.": {
-    "as": "Eric Jonathan Francis"
-  },
   "Alexis P.": {
     "as": "Alexis Augusto Pinedo"
+  },
+  "Eric F.": {
+    "as": "Eric Jonathan Francis"
   },
   "Connor W.": {
     "as": "Connor Bruce Walch"

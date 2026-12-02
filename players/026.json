@@ -545,7 +545,8 @@
   ],
   "Victor Ignacio Munoz Salinas": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Adrian Hernandez Mendieta": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
@@ -553,11 +554,11 @@
   "Jessica Debrodie": [
     {"e":"na-ygoc-2022"}
   ],
-  "Isaac H.": {
-    "as": "Isaac Hernandez"
-  },
   "Zakarie G.": {
     "as": "Zakarie Lanier Guivas"
+  },
+  "Isaac H.": {
+    "as": "Isaac Hernandez"
   },
   "Tim N.": {
     "as": "Tim Thien Nguyen"

@@ -531,19 +531,20 @@
   ],
   "Fernando Antonio Arriagada Vasquez": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Daiki Momiji": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"Japan","cut":"Top 8"}
   ],
-  "Kin H.": {
-    "as": "Kin C. Hang"
-  },
   "Sage D.": {
     "as": "Sage Forest Duke"
   },
   "Logan T.": {
     "as": "Logan Tomlin"
+  },
+  "Kin H.": {
+    "as": "Kin C. Hang"
   },
   "Anandeth S.": {
     "as": "Anandeth Sinhradsvong"

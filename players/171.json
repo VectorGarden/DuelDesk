@@ -419,7 +419,8 @@
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Santiago Malagon Trujillo": [
     {"e":"2022-ycs-bogota-colombia"},
@@ -618,7 +619,9 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jose Maria Quintanilla Gareca": [
     {"e":"remote-duel-ycs-january-2026"}

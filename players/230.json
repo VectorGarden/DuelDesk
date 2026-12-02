@@ -336,7 +336,8 @@
     {"e":"remote-duel-ycs-february-2025","cut":"Top 32"},
     {"e":"remote-duel-ycs-january-2024","cut":"Top 16"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 64"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 64"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Joao Paulo Meza Carbo": [
     {"e":"2019-team-ycs-lima-peru"}
@@ -516,7 +517,9 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "PANDA": [
     {"e":"2024-team-ycs-santiago-chile"}

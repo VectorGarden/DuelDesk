@@ -583,7 +583,8 @@
     {"e":"2025-ycs-lima-peru"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Benjamin Alexis Cortes Araya": [
     {"e":"2024-team-ycs-santiago-chile"}
@@ -682,7 +683,8 @@
   "Julian Ezequiel Allegretti": [
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Alexandre Baptista Da Silva": [
     {"e":"2025-ycs-sao-paulo-brazil"},

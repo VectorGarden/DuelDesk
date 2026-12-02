@@ -635,7 +635,8 @@
   ],
   "Harold Kevin Sarabia Ledesma": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Rodrigo Ibanez Cruz": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
@@ -649,11 +650,11 @@
   "Anthony Ruiz": {
     "as": "Anthony G. Ruiz"
   },
-  "Manan B.": {
-    "as": "Manan Bhandari"
-  },
   "Jonathan F.": {
     "as": "Jonathan Howard Free"
+  },
+  "Manan B.": {
+    "as": "Manan Bhandari"
   },
   "Conor F.": {
     "as": "Conor Denis Foley"

@@ -487,7 +487,8 @@
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Sergio De Jesus Gomez Daza": [
     {"e":"2025-ycs-merida-mexico"}
@@ -536,11 +537,11 @@
   "Ryan Charles Krueger": [
     {"e":"na-ygoc-2022"}
   ],
-  "Taylor S.": {
-    "as": "Taylor Justin Sager"
-  },
   "Johnathan L.": {
     "as": "Johnathan Van Luu"
+  },
+  "Taylor S.": {
+    "as": "Taylor Justin Sager"
   },
   "Herman H.": {
     "as": "Herman Hans Hansson"

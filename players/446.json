@@ -262,7 +262,8 @@
   "Jorge Sebastian Vera Andrade": [
     {"e":"2018-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Andy GA Du": [
     {"e":"2019-03-atlanta-ga"}
@@ -516,13 +517,16 @@
   "Sebastian Nicolas Alejandro Perez Nunez": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Claudio Alejandro Duarte Palma": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "wins She Wei Hao": [
     {"e":"wcs-2010","deck":"Frog Monarch"}
@@ -530,11 +534,11 @@
   "Dante Herson Arbildo Tafur": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Adam G.": {
-    "as": "Adam Randle Gilbert"
-  },
   "Justin T.": {
     "as": "Justin Anthony Thomas"
+  },
+  "Adam G.": {
+    "as": "Adam Randle Gilbert"
   },
   "Cyril M.": {
     "as": "Cyril Justin Mendoza"

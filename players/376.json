@@ -298,7 +298,9 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"remote-duel-ycs-january-2026"}
+    {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Andre Vincenzo Castro Bonelli": [
     {"e":"2019-team-ycs-lima-peru"}
@@ -563,16 +565,16 @@
   "Juan Pablo Vera": [
     {"e":"wcs-2010","deck":"Frog OTK"}
   ],
+  "Ethan M.": {
+    "as": "Ethan Douglass Mammen"
+  },
+  "Riley W.": {
+    "as": "Riley Michael Wilhelm"
+  },
   "Khoakevin V.": {
     "as": "Khoakevin Quoc Vo"
   },
   "Thomas P.": {
     "as": "Thomas Dang Pham"
-  },
-  "Riley W.": {
-    "as": "Riley Michael Wilhelm"
-  },
-  "Ethan M.": {
-    "as": "Ethan Douglass Mammen"
   }
 }

@@ -353,7 +353,9 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Garrett Michael Abboud": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -677,7 +679,8 @@
   "Juan ignacio Bojanich": [
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Alfredo Romero Hernandez": [
     {"e":"2025-ycs-merida-mexico"}
@@ -722,7 +725,8 @@
   ],
   "Luciano Valentin Garcia": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "David Aaron Mendoza Quintanilla": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
@@ -747,16 +751,16 @@
   "Leo F.": {
     "as": "Leo Feria"
   },
-  "Demario J.": {
-    "as": "Demario Montae Jester"
-  },
   "Aidan C.": {
     "as": "Aidan Alexander Clarke"
   },
-  "Rico E.": {
-    "as": "Rico Carlos Eichelberger"
+  "Demario J.": {
+    "as": "Demario Montae Jester"
   },
   "Brady S.": {
     "as": "Brady James Stockdale"
+  },
+  "Rico E.": {
+    "as": "Rico Carlos Eichelberger"
   }
 }

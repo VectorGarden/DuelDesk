@@ -400,7 +400,8 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Rene Antonio Lagos": [
     {"e":"2018-ycs-secaucus"}
@@ -633,7 +634,8 @@
   "Felipe Jimenez": [
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Inacap": [
     {"e":"2024-team-ycs-santiago-chile"}

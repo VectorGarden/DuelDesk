@@ -567,7 +567,8 @@
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"remote-duel-ycs-january-2026"}
+    {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Brandon Luis Loxley": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}

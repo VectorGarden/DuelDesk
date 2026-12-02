@@ -128,6 +128,7 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025","cut":"Top 32"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 64"},
+    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"ycs-lima-peru-2023","cut":"Top 16"}
   ],
   "Christian Eddington": [
@@ -335,7 +336,9 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 32"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 32"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Nicolas Jose Arturo Fernandez Rebolledo": [
     {"e":"201603-santiago-chile"}

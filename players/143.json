@@ -506,7 +506,8 @@
     {"e":"2024-team-ycs-santiago-chile","cut":"Top 8"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Ben Allen Ebig": [
     {"e":"2024-ycs-indianapolis"}
@@ -595,17 +596,17 @@
   "Caio S.": {
     "as": "Caio Martins Silva Sanches"
   },
-  "Edgar B.": {
-    "as": "Edgar Enrique Barajas"
-  },
-  "Andy M.": {
-    "as": "Andy November Morales"
-  },
   "Jorge T.": {
     "as": "Jorge Alejandro Torres"
   },
   "Mitchel N.": {
     "as": "Mitchel Adam Noto"
+  },
+  "Andy M.": {
+    "as": "Andy November Morales"
+  },
+  "Edgar B.": {
+    "as": "Edgar Enrique Barajas"
   },
   "Alexis L.": {
     "as": "Alexis Lemus"

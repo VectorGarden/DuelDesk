@@ -44,7 +44,9 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024"},
-    {"e":"remote-duel-ycs-january-2026"}
+    {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Dominic Eduardo Couch": [
     {"e":"2014-north-american-wcq","f":"Dragon Duel"},
@@ -693,11 +695,13 @@
   ],
   "Matias Alberto Velasquez Ubilla": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Joseph Andres Cuello": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Joseph Octavius Ward Jr.": [
     {"e":"na-ygoc-2022"}

@@ -679,7 +679,8 @@
   "Nicolas Morilla": [
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Sin Uyuni": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
@@ -699,16 +700,16 @@
   "Douglas P.": {
     "as": "Douglas Felix Pretto"
   },
-  "Anthony J.": {
-    "as": "Anthony Isaiah Jones"
-  },
   "Devon F.": {
     "as": "Devon Wayne Filos"
   },
-  "Taj A.": {
-    "as": "Taj Eugene Allen"
-  },
   "Connor M.": {
     "as": "Connor R. Maguire"
+  },
+  "Anthony J.": {
+    "as": "Anthony Isaiah Jones"
+  },
+  "Taj A.": {
+    "as": "Taj Eugene Allen"
   }
 }

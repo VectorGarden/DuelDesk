@@ -240,6 +240,8 @@
     {"e":"remote-duel-ycs-january-2026"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"uds-2016-elsalvador"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"ycs-lima-peru-2023"}
   ],
   "Jesus Alan Vera Morales": [
@@ -750,10 +752,10 @@
   "Michael C.": {
     "as": "Michael Angel Campos"
   },
-  "Elijah M.": {
-    "as": "Elijah Ray Maine"
-  },
   "Jashanpal M.": {
     "as": "Jashanpal Singh Mangat"
+  },
+  "Elijah M.": {
+    "as": "Elijah Ray Maine"
   }
 }

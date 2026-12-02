@@ -624,7 +624,8 @@
   ],
   "Vicente Patricio Campos Hormazabal": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Juan Jose Arevalo Cortez": [
     {"e":"uds-2016-elsalvador"}
@@ -632,11 +633,8 @@
   "Giuliano U.": {
     "as": "Giuliano Massuhiro Uehara"
   },
-  "Yi Z.": {
-    "as": "Yi Hui Zheng"
-  },
-  "Trung L.": {
-    "as": "Trung Minh Le"
+  "Tamir B.": {
+    "as": "Tamir Lawrence Brown"
   },
   "Vivek V.": {
     "as": "Vivek Mohan Vattyam"
@@ -644,8 +642,11 @@
   "Gavin J.": {
     "as": "Gavin Yiting Jiang"
   },
-  "Tamir B.": {
-    "as": "Tamir Lawrence Brown"
+  "Yi Z.": {
+    "as": "Yi Hui Zheng"
+  },
+  "Trung L.": {
+    "as": "Trung Minh Le"
   },
   "Tino A.": {
     "as": "Tino London Aguinaldo"

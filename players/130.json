@@ -355,7 +355,8 @@
   "Eduardo Alberto Ramirez Benavides": [
     {"e":"2019-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Christopher Daniels": [
     {"e":"2019-ycs-chicago"}
@@ -635,16 +636,16 @@
   "Pablo Alonso Rivera Luna": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Daniel E.": {
-    "as": "Daniel Christopher Evans"
-  },
   "Henry O.": {
     "as": "Henry Olivarez"
   },
-  "Anthony H.": {
-    "as": "Anthony Joseph Hubbs"
+  "Daniel E.": {
+    "as": "Daniel Christopher Evans"
   },
   "Shawn D.": {
     "as": "Shawn Hill Daley"
+  },
+  "Anthony H.": {
+    "as": "Anthony Joseph Hubbs"
   }
 }

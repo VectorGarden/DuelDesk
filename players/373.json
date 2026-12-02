@@ -199,7 +199,8 @@
     {"e":"201603-santiago-chile"},
     {"e":"2018-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Ryan James Gibbons": [
     {"e":"201611-anaheim-ca"}
@@ -570,16 +571,16 @@
   "Micaela Alexa Suero Tagle": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Sai V.": {
-    "as": "Sai Vang"
+  "Everardo A.": {
+    "as": "Everardo Alvarez"
   },
   "Jesse H.": {
     "as": "Jesse William Horton"
   },
-  "Everardo A.": {
-    "as": "Everardo Alvarez"
-  },
   "William B.": {
     "as": "William Jordan Byrne"
+  },
+  "Sai V.": {
+    "as": "Sai Vang"
   }
 }

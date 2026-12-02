@@ -441,7 +441,8 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-february-2025","cut":"Top 4"},
-    {"e":"remote-duel-ycs-january-2026"}
+    {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Ivan Iturbide Escalante Euan": [
     {"e":"2023-ycs-cancun-mexico"}
@@ -562,7 +563,8 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys","cut":"Final"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Genesys","cut":"Final"}
   ],
   "Delta-Force": [
     {"e":"2026-team-ycs-la-paz-bolivia"}

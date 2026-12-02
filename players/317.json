@@ -538,12 +538,13 @@
   ],
   "Diego Ezequiel Lagos": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
-  "Chris B.": {
-    "as": "Chris Blower"
-  },
   "Cyle G.": {
     "as": "Cyle Timothy Garcia"
+  },
+  "Chris B.": {
+    "as": "Chris Blower"
   }
 }

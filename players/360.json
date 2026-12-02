@@ -548,16 +548,20 @@
   ],
   "Adrian Gomez Rodriguez": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Raul Ortega": [
     {"e":"na-ygoc-2022"}
   ],
-  "Evan O.": {
-    "as": "Evan Akira Joseph Onodera"
-  },
+  "Ale Reyen Catriao Nieto": [
+    {"e":"vip-qualifier","f":"Genesys"}
+  ],
   "Mark V.": {
     "as": "Mark Anthony Vianello"
+  },
+  "Evan O.": {
+    "as": "Evan Akira Joseph Onodera"
   },
   "Rudy R.": {
     "as": "Rudy Albert Riley"

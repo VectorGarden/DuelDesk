@@ -280,12 +280,14 @@
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Sebastian Marcel Gonzalez Arriagada": [
     {"e":"2019-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Zachary Ryan Diermyer": [
     {"e":"2019-ycs-chicago"},
@@ -380,7 +382,9 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"remote-duel-ycs-february-2025"}
+    {"e":"remote-duel-ycs-february-2025"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Alec Luke Moran": [
     {"e":"2022-ycs-charlotte"},
@@ -568,7 +572,8 @@
   "Jorge Hernan Vivanco": [
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Brian Aaron Mollo Limachi": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
@@ -585,11 +590,13 @@
   ],
   "Leon Ignacio Barrientos": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Sebastian Enrique Soto Saavedra": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Abraham Adolfo Alejandro Milla Reyes": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
@@ -600,10 +607,10 @@
   "Kei Murakoshi": [
     {"e":"yu-gi-oh-world-championship-2013","cut":"Top 8"}
   ],
-  "Mark C.": {
-    "as": "Mark Nicholas Conley"
-  },
   "Bill Y.": {
     "as": "Bill Yu"
+  },
+  "Mark C.": {
+    "as": "Mark Nicholas Conley"
   }
 }

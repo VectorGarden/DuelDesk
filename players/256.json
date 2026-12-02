@@ -664,7 +664,8 @@
   ],
   "Francisco Jesus Lopez Vergara": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Joaquin Roberto Cardenas Tassano": [
     {"e":"ycs-lima-peru-2023"}
@@ -672,16 +673,16 @@
   "Cielo Alban Merino": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Nicolas C.": {
-    "as": "Nicolas Fiore Colella"
-  },
   "Raymond G.": {
     "as": "Raymond Ignacio Gonzales"
   },
-  "Yandi R.": {
-    "as": "Yandi Sebastian Rodriguez Rios"
+  "Nicolas C.": {
+    "as": "Nicolas Fiore Colella"
   },
   "Xavier R.": {
     "as": "Xavier James Robinson"
+  },
+  "Yandi R.": {
+    "as": "Yandi Sebastian Rodriguez Rios"
   }
 }

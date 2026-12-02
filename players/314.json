@@ -565,7 +565,8 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Luis Joel Alfonso Burgos Hernandez": [
     {"e":"2023-ycs-santiago-chile"},
@@ -631,7 +632,8 @@
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Luis Octavio Chavez Velazquez": [
     {"e":"2024-ycs-guadalajara-mexico"},
@@ -729,13 +731,13 @@
   "Quang H.": {
     "as": "Quang Nhat Hoang"
   },
+  "Derrick F.": {
+    "as": "Derrick Lee Fox"
+  },
   "Johnathon T.": {
     "as": "Johnathon Keith Taylor"
   },
   "Gonzalo L.": {
     "as": "Gonzalo Magallon Lopez"
-  },
-  "Derrick F.": {
-    "as": "Derrick Lee Fox"
   }
 }

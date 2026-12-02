@@ -150,7 +150,8 @@
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Ittipat Arunnaveesiri": [
     {"e":"2017-north-american-wcq"},
@@ -551,14 +552,14 @@
   "Marlon M.": {
     "as": "Marlon Aguiar de Melo"
   },
+  "Josh G.": {
+    "as": "Josh Makana Gala"
+  },
   "Camaran S.": {
     "as": "Camaran Jack Stout"
   },
   "Andrew E.": {
     "as": "Andrew Michael Edwards"
-  },
-  "Josh G.": {
-    "as": "Josh Makana Gala"
   },
   "Jovanny C.": {
     "as": "Jovanny Velsain Castillo"

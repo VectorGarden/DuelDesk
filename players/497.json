@@ -601,7 +601,8 @@
   ],
   "Marco Nicolas Tonto": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Victor Leonardo Da Silva Santos": [
     {"e":"remote-duel-ycs-february-2025"},
@@ -617,10 +618,10 @@
   "2 and half men": {
     "as": "2 And A Half Men"
   },
-  "Anthony A.": {
-    "as": "Anthony Nicholas Accettura"
-  },
   "Jared D.": {
     "as": "Jared Michael Dorman"
+  },
+  "Anthony A.": {
+    "as": "Anthony Nicholas Accettura"
   }
 }

@@ -6,9 +6,41 @@
     <atom:link href="https://dueldesk.reizu.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Round-by-round coverage of Yu-Gi-Oh! TCG events, indexed from Konami&#x27;s official event coverage. Every item links to the original post. Not affiliated with or endorsed by Konami.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:01:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:01:49 +0000</lastBuildDate>
     <generator>Duel Desk</generator>
     <copyright>Coverage is Konami&#x27;s. This feed indexes and links to it and claims no rights in it.</copyright>
+    <item>
+      <title>YCS Santiago: , Chile – Advance Winner</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-winner/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-winner/</guid>
+      <category>Results</category>
+      <category domain="kind">result</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Wed, 02 Dec 2026 01:01:49 +0000</pubDate>
+      <description>Results from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys Winner</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-winner/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-winner/</guid>
+      <category>Results</category>
+      <category domain="kind">result</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Wed, 02 Dec 2026 00:58:28 +0000</pubDate>
+      <description>Results from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: YCS Santo Domingo – VIP Qualifier Location List</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/vip-qualifier/ycs-santo-domingo-vip-qualifier-location-list/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/vip-qualifier/ycs-santo-domingo-vip-qualifier-location-list/</guid>
+      <category>News</category>
+      <category domain="kind">news</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Wed, 02 Dec 2026 00:41:07 +0000</pubDate>
+      <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
     <item>
       <title>YCS Santiago: , Chile – Advance Winner</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-winner/</link>
@@ -38,8 +70,30 @@
       <category>News</category>
       <category domain="kind">news</category>
       <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 20:44:33 +0000</pubDate>
+      <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance Final</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-final/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-final/</guid>
+      <category>News</category>
+      <category domain="kind">news</category>
+      <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 20:44:33 +0000</pubDate>
+      <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys Final</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-final/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-final/</guid>
+      <category>News</category>
+      <category domain="kind">news</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 19:22:16 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
@@ -60,8 +114,30 @@
       <category>News</category>
       <category domain="kind">news</category>
       <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 19:21:08 +0000</pubDate>
+      <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Top 4</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-top-4/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-top-4/</guid>
+      <category>News</category>
+      <category domain="kind">news</category>
+      <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 19:21:08 +0000</pubDate>
+      <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Top 4</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-top-4/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-top-4/</guid>
+      <category>News</category>
+      <category domain="kind">news</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 18:45:22 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
@@ -82,8 +158,30 @@
       <category>News</category>
       <category domain="kind">news</category>
       <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 17:26:11 +0000</pubDate>
+      <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Top 8</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-top-8/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-top-8/</guid>
+      <category>News</category>
+      <category domain="kind">news</category>
+      <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 17:26:11 +0000</pubDate>
+      <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Top 8</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-top-8/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-top-8/</guid>
+      <category>News</category>
+      <category domain="kind">news</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 16:16:45 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
@@ -104,9 +202,31 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 16:13:29 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Round 12 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-12-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-12-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 16:13:29 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Standings after Round 11</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-11/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-11/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 16:10:41 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
       <title>YCS Santiago: , Chile – Advance: Standings after Round 11</title>
@@ -126,9 +246,31 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 15:15:13 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Round 10 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-10-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-10-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Genesys</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 15:15:13 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Standings after Round 9</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-9/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-9/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 15:12:45 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
       <title>YCS Santiago: , Chile – Genesys: Standings after Round 9</title>
@@ -148,9 +290,31 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 15:09:28 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Round 11 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-11-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-11-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 15:09:28 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Standings after Round 10</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-10/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-10/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 15:06:05 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
       <title>YCS Santiago: , Chile – Advance: Standings after Round 10</title>
@@ -170,9 +334,31 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 14:15:49 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Round 10 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-10-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-10-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 14:15:49 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Standings after Round 9</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-9/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-9/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 14:10:51 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
       <title>YCS Santiago: , Chile – Advance: Standings after Round 9</title>
@@ -192,9 +378,31 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 14:05:44 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Round 9 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-9-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-9-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Genesys</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 14:05:44 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Standings after Round 8</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-8/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-8/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 14:03:54 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
       <title>YCS Santiago: , Chile – Genesys: Standings after Round 8</title>
@@ -214,9 +422,31 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 13:59:05 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Round 8 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-8-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-8-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Genesys</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 13:59:05 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Standings after Round 7</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-7/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-7/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 13:56:42 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
       <title>YCS Santiago: , Chile – Genesys: Standings after Round 7</title>
@@ -236,9 +466,31 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 13:44:10 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Round 9 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-9-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-9-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 13:44:10 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Standings after Round 8</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-8/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-8/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 13:42:22 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
       <title>YCS Santiago: , Chile – Advance: Standings after Round 8</title>
@@ -258,9 +510,31 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 29 Nov 2026 13:36:27 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Round 8 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-8-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-8-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sun, 29 Nov 2026 13:36:27 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Standings after Round 7</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-7/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-7/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sat, 28 Nov 2026 21:21:10 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
       <title>YCS Santiago: , Chile – Advance: Standings after Round 7</title>
@@ -280,7 +554,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 20:34:41 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -296,13 +570,24 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Advance: Round 7 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-7-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-7-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Sat, 28 Nov 2026 20:34:41 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Advance: Standings after Round 6</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-6/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-6/</guid>
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 20:32:55 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -318,13 +603,24 @@
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Advance: Standings after Round 6</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-6/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-6/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Sat, 28 Nov 2026 20:32:55 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Advance: Round 6 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-6-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-6-pairings/</guid>
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 20:29:56 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -336,6 +632,17 @@
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <pubDate>Sat, 28 Nov 2026 20:29:56 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Round 6 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-6-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-6-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 20:29:56 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -346,7 +653,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 20:28:22 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -358,6 +665,17 @@
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <pubDate>Sat, 28 Nov 2026 20:28:22 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Standings after Round 5</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-5/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-5/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 20:28:22 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -368,7 +686,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 18:23:01 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -380,6 +698,17 @@
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <pubDate>Sat, 28 Nov 2026 18:23:01 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Round 5 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-5-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-5-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 18:23:01 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -390,7 +719,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 18:21:12 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -402,6 +731,17 @@
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <pubDate>Sat, 28 Nov 2026 18:21:12 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Advance: Standings after Round 4</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-4/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-4/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 18:21:12 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -422,7 +762,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 17:13:12 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -438,13 +778,24 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Advance: Round 4 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-4-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-4-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Sat, 28 Nov 2026 17:13:12 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Advance: Standings after Round 3</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-3/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-3/</guid>
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 17:08:54 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -460,13 +811,24 @@
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Advance: Standings after Round 3</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-3/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-standings-after-round-3/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Sat, 28 Nov 2026 17:08:54 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Advance: Round 3 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-3-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-3-pairings/</guid>
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 16:13:10 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -482,13 +844,24 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Advance: Round 3 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-3-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-3-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Sat, 28 Nov 2026 16:13:10 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Advance: Round 2 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-2-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-2-pairings/</guid>
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 15:24:15 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -504,13 +877,24 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Advance: Round 2 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-2-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-2-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Sat, 28 Nov 2026 15:24:15 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Advance: Round 1 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-1-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-1-pairings/</guid>
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 28 Nov 2026 14:30:26 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -526,12 +910,23 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Advance: Round 1 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-1-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-advance-round-1-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Sat, 28 Nov 2026 14:30:26 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile 2026 – Main Event Information</title>
       <link>https://yugiohblog.konami.com/2026/event-information/ycs-santiago-chile-2026-main-event-information/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/event-information/ycs-santiago-chile-2026-main-event-information/</guid>
       <category>News</category>
       <category domain="kind">news</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 20:42:20 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -546,13 +941,23 @@
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile 2026 – Main Event Information</title>
+      <link>https://yugiohblog.konami.com/2026/event-information/ycs-santiago-chile-2026-main-event-information/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/event-information/ycs-santiago-chile-2026-main-event-information/</guid>
+      <category>News</category>
+      <category domain="kind">news</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 20:42:20 +0000</pubDate>
+      <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Genesys: Round 7 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-7-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-7-pairings/</guid>
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 18:56:13 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -568,13 +973,24 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Genesys: Round 7 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-7-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-7-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 18:56:13 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Genesys: Standings after Round 6</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-6/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-6/</guid>
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 18:53:30 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -590,13 +1006,24 @@
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Genesys: Standings after Round 6</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-6/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-6/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 18:53:30 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Genesys: Round 6 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-6-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-6-pairings/</guid>
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 18:41:18 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -612,13 +1039,24 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Genesys: Round 6 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-6-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-6-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 18:41:18 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Genesys: Standings after Round 5</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-5/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-5/</guid>
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 18:00:45 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -634,13 +1072,24 @@
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Genesys: Standings after Round 5</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-5/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-5/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 18:00:45 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Genesys: Round 5 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-5-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-5-pairings/</guid>
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 17:45:38 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -656,13 +1105,24 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Genesys: Round 5 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-5-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-5-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 17:45:38 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Genesys: Standings after Round 4</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-4/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-4/</guid>
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 17:44:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -678,13 +1138,24 @@
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Genesys: Standings after Round 4</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-4/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-4/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 17:44:28 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Genesys: Round 4 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-4-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-4-pairings/</guid>
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 16:26:53 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -700,13 +1171,24 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Genesys: Round 4 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-4-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-4-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 16:26:53 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Genesys: Standings after Round 3</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-3/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-3/</guid>
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 16:20:50 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -722,13 +1204,24 @@
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Genesys: Standings after Round 3</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-3/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-3/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 16:20:50 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Genesys: Round 3 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-3-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-3-pairings/</guid>
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 15:06:44 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -744,13 +1237,24 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
+      <title>YCS Santiago: , Chile – Genesys: Round 3 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-3-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-3-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 15:06:44 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
       <title>YCS Santiago: , Chile – Genesys: Standings after Round 2</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-2/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-2/</guid>
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 15:04:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -764,6 +1268,39 @@
       <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 15:04:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Standings after Round 2</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-2/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-standings-after-round-2/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <pubDate>Fri, 27 Nov 2026 15:04:28 +0000</pubDate>
+      <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Round 2 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-2-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-2-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Fri, 27 Nov 2026 14:20:38 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: , Chile – Genesys: Round 2 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-2-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-2-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <pubDate>Fri, 27 Nov 2026 14:20:38 +0000</pubDate>
+      <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
       <title>YCS Santiago: , Chile – Genesys: Round 2 Pairings</title>
@@ -777,14 +1314,14 @@
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>YCS Santiago: , Chile – Genesys: Round 2 Pairings</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-2-pairings/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-round-2-pairings/</guid>
+      <title>YCS Santiago: Guayaquil Ecuador Genesys Round 1 Pairings 2</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/ycs-guayaquil-ecuador-genesys-round-1-pairings-2/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-guayaquil-ecuador-genesys-round-1-pairings-2/</guid>
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
-      <pubDate>Fri, 27 Nov 2026 14:20:38 +0000</pubDate>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Fri, 27 Nov 2026 14:14:34 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
@@ -793,7 +1330,7 @@
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/welcome-to-ycs-santiago-chile-2/</guid>
       <category>News</category>
       <category domain="kind">news</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">vip-qualifier</category>
       <pubDate>Fri, 27 Nov 2026 14:11:48 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -804,6 +1341,16 @@
       <category>News</category>
       <category domain="kind">news</category>
       <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <pubDate>Fri, 27 Nov 2026 14:11:48 +0000</pubDate>
+      <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>YCS Santiago: Welcome to YCS Santiago, Chile</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/welcome-to-ycs-santiago-chile-2/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/welcome-to-ycs-santiago-chile-2/</guid>
+      <category>News</category>
+      <category domain="kind">news</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 14:11:48 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -2737,554 +3284,6 @@
       <category domain="event">2026-ycs-houston</category>
       <pubDate>Sun, 18 Oct 2026 14:50:40 +0000</pubDate>
       <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Genesys Format Round 5 Feature Match: Brian Dong vs. Rehan Saeed</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/genesys-format-round-5-feature-match-brian-dong-vs-rehan-saeed/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/genesys-format-round-5-feature-match-brian-dong-vs-rehan-saeed/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:50:32 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 5 (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-5-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-5-genesys-format/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:50:24 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 6 (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-6-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-6-genesys-format/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:50:11 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Genesys Format Round 6 Feature Match: Brandon Miotke vs. William Lewis</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/genesys-format-round-6-feature-match-brandon-miotke-vs-william-lewis/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/genesys-format-round-6-feature-match-brandon-miotke-vs-william-lewis/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:49:50 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Standings After Round 6 (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-6-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-6-genesys-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:49:36 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 7 Pairings (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-7-pairings-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-7-pairings-genesys-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:49:29 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Genesys Format Round 5 Feature Match: Hector Aaron Luviano Lopez vs. Jacob Allan Dotson</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/genesys-format-round-5-feature-match-hector-aaron-luviano-lopez-vs-jacob-allan-dotson/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/genesys-format-round-5-feature-match-hector-aaron-luviano-lopez-vs-jacob-allan-dotson/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:49:20 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Standings After Round 7 (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-7-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-7-genesys-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:49:08 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 8 Pairings (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-8-pairings-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-8-pairings-genesys-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:49:00 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Genesys Format Round 7 Feature Match: Brandon Diez vs. Steven He</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/genesys-format-round-7-feature-match-brandon-diez-vs-steven-he/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/genesys-format-round-7-feature-match-brandon-diez-vs-steven-he/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:48:51 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 7 (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-7-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-7-genesys-format/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:48:33 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 8 (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-8-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-8-genesys-format/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:48:25 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 8 Feature Match: Mason Broussard vs. David Tamirat</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/round-8-feature-match-mason-broussard-vs-david-tamirat/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/round-8-feature-match-mason-broussard-vs-david-tamirat/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:48:13 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Final Standings After Day 1 (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-final-standings-after-day-1-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-final-standings-after-day-1-genesys-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:47:54 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 1 Pairings (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-1-pairings-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-1-pairings-advanced-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:47:36 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 2 Pairings (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-2-pairings-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-2-pairings-advanced-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:47:13 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 1 Feature Match: Gary Miotke vs. Juan Hernandez</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-1-feature-match-gary-miotke-vs-juan-hernandez/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-1-feature-match-gary-miotke-vs-juan-hernandez/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:47:04 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 1 Feature Match: William Candia vs Luke Keblis</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-1-feature-match-william-candia-vs-luke-keblis/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-1-feature-match-william-candia-vs-luke-keblis/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:46:50 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Standings After Round 2 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-2-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-2-advanced-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:45:32 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 3 Pairings (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-2-pairings-advanced-format-2/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-2-pairings-advanced-format-2/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:45:20 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 2 Feature Match: Alberto Barajas vs. Bobby Kaeff</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-2-feature-match-alberto-barajas-vs-bobby-kaeff/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-2-feature-match-alberto-barajas-vs-bobby-kaeff/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:45:10 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 3 Feature Match: Travis Lynch vs. Charles Ekwueme</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-3-feature-match-travis-lynch-vs-charles-ekwueme/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-3-feature-match-travis-lynch-vs-charles-ekwueme/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:44:13 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Standings After Round 3 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-3-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-3-advanced-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:43:58 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 4 Pairings (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-3-pairings-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-3-pairings-advanced-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:43:48 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Standings After Round 4 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-4-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-4-advanced-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:43:05 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 5 Pairings (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-5-pairings-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-5-pairings-advanced-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:42:54 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 4 Feature Match: Miles Valentino vs. Michael Park</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-4-feature-match-miles-valentino-vs-michael-park/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-4-feature-match-miles-valentino-vs-michael-park/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:42:34 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 4 Feature Match: Jimmy Chang vs. Jamie Hunter</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-4-feature-match-jimmy-chang-vs-jamie-hunter/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-4-feature-match-jimmy-chang-vs-jamie-hunter/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:42:15 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 10 (Advanced)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-10-advanced/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-10-advanced/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:29:55 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 5 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-advanced-format-top-table-update-round-5/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-advanced-format-top-table-update-round-5/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:29:26 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 5 Feature Match: Lucas Sacco vs. Trevor Parker</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-5-feature-match-lucas-sacco-vs-trevor-parker/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-5-feature-match-lucas-sacco-vs-trevor-parker/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:29:04 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Tech Update: Beyond the Brave</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-tech-update-beyond-the-brave/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-tech-update-beyond-the-brave/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:28:45 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Standings After Round 5 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-5-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-5-advanced-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:28:23 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 6 Pairings (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-6-pairings-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-6-pairings-advanced-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:28:12 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 6 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-6-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-6-advanced-format/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:28:00 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Standings After Round 6 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-6-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-6-advanced-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:27:37 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 7 Pairings (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-7-pairings-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-7-pairings-advanced-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:27:23 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 6 Feature Match: Milos Bukarica vs. Yunliang Cao</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/round-6-feature-match-milos-bukarica-vs-yunliang-cao/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/round-6-feature-match-milos-bukarica-vs-yunliang-cao/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:27:10 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 6 Feature Match: Michael Henry vs. Abel Ramos</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-6-feature-match-michael-henry-vs-abel-ramos/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-6-feature-match-michael-henry-vs-abel-ramos/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:26:43 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 7 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-7-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-7-advanced-format/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:26:20 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 7 Feature Match: Randy Moreno vs. Rudra Vidyasagar</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-7-feature-match-randy-moreno-vs-rudra-vidyasagar/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-7-feature-match-randy-moreno-vs-rudra-vidyasagar/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:26:07 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Standings After Round 7 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-7-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-7-advanced-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:25:15 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 8 Pairings (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-8-pairings-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-8-pairings-advanced-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:24:53 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 8 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-8-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-8-advanced-format/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:24:36 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Standings After Round 8 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-8-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-8-advanced-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:24:07 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 9 Pairings (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-9-pairings-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-9-pairings-advanced-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:23:45 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 8 Feature Match: Stephen Crouse vs. Jermaine Leach</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-8-feature-match-stephen-crouse-vs-jermaine-leach/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-8-feature-match-stephen-crouse-vs-jermaine-leach/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:23:26 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 9 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-9-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-9-advanced-format/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:21:20 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Advanced Format Round 9 Feature Match: Mario De Micco vs. Kobe Short</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/advanced-format-round-9-feature-match-mario-de-micco-vs-kobe-short/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/advanced-format-round-9-feature-match-mario-de-micco-vs-kobe-short/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:15:39 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Final Standings After Day 1 (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-final-standings-after-day-1-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-final-standings-after-day-1-advanced-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:15:29 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
     </item>
   </channel>
 </rss>

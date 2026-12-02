@@ -388,7 +388,8 @@
     {"e":"2025-south-america-wcq","cut":"Top 64"},
     {"e":"2026-team-ycs-la-paz-bolivia","cut":"Top 8"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Jose Isaias Tobar Zelaya": [
     {"e":"2019-uds-invitational-panama-city"}
@@ -639,7 +640,8 @@
   ],
   "Bastian Alejandro Oliva Jara": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Cristian Andres Panduro Dextre": [
     {"e":"remote-duel-ycs-january-2024"},

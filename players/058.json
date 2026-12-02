@@ -536,7 +536,8 @@
   "Darley Silva": [
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Cedrick Devontae Freeman": [
     {"e":"2026-ycs-orlando","f":"Advanced"},
@@ -560,10 +561,10 @@
   "Alfredo H.": {
     "as": "Alfredo Herrera"
   },
-  "Anthony Y.": {
-    "as": "Anthony Yun"
-  },
   "Eric C.": {
     "as": "Eric Karl Cardwell"
+  },
+  "Anthony Y.": {
+    "as": "Anthony Yun"
   }
 }

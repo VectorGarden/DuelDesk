@@ -655,7 +655,8 @@
   "Luis Sebastian Munoz Marquez": [
     {"e":"2024-ycs-rio-de-janeiro-brazil"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Caleb Anthony Golka": [
     {"e":"2025-02-ycs-orlando"}
@@ -703,10 +704,10 @@
   "James Wolff": {
     "as": "James R. Wolff"
   },
-  "Ramon F.": {
-    "as": "Ramon Benito Flores"
-  },
   "Shane K.": {
     "as": "Shane Ketchum"
+  },
+  "Ramon F.": {
+    "as": "Ramon Benito Flores"
   }
 }

@@ -383,7 +383,9 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"remote-duel-ycs-january-2024"}
+    {"e":"remote-duel-ycs-january-2024"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Bilal Sologub": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -526,11 +528,11 @@
   "David Roque Magno Valerio": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Justin M.": {
-    "as": "Justin H. Moon"
-  },
   "Andy V.": {
     "as": "Andy Vietduy Vuong"
+  },
+  "Justin M.": {
+    "as": "Justin H. Moon"
   },
   "Boris C.": {
     "as": "Boris Anthony Cochajil"

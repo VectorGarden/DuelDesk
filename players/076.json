@@ -174,7 +174,8 @@
     {"e":"2019-south-america-wcq"},
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Joao Lucas Espinoza Campos": [
     {"e":"201603-santiago-chile"},
@@ -611,7 +612,8 @@
   ],
   "Johnny Alejandro Diaz Leiziaga": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Jacob Adam Cash": [
     {"e":"na-ygoc-2022"}
@@ -625,10 +627,10 @@
   "Nigel N.": {
     "as": "Nigel Nie"
   },
-  "Eulises E.": {
-    "as": "Eulises Natanael Esquivel"
-  },
   "Ed A.": {
     "as": "Ed Elton Devera Acepcion"
+  },
+  "Eulises E.": {
+    "as": "Eulises Natanael Esquivel"
   }
 }

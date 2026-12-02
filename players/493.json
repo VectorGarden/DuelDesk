@@ -46,7 +46,8 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "German Araiza Briceno": [
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"}
@@ -572,13 +573,13 @@
   "Israel Tonatiuh Flores Hernandez": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
-  "Rennard W.": {
-    "as": "Rennard Renfred Whitehead"
-  },
   "Zhen L.": {
     "as": "Zhen Hao Lee"
   },
   "Tristan F.": {
     "as": "Tristan Aric Franz"
+  },
+  "Rennard W.": {
+    "as": "Rennard Renfred Whitehead"
   }
 }

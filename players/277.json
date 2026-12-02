@@ -358,7 +358,9 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Ericson Samuel Perez Ortiz": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -451,7 +453,8 @@
   "Jose Pedro Opazo Bustos": [
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Evan Akira Joseph Onodera": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
@@ -592,7 +595,8 @@
   ],
   "Zahid Manuel Bravo Atto": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Diego Alberto Alagon Alvarez": [
     {"e":"ycs-lima-peru-2023"}
@@ -600,14 +604,14 @@
   "Ali Yassine": {
     "as": "Ali A. Yassine"
   },
-  "Eliott C.": {
-    "as": "Eliott Jesus Campa"
+  "Bo K.": {
+    "as": "Bo De Kok"
   },
   "Gabriella G.": {
     "as": "Gabriella Elise Gillett"
   },
-  "Bo K.": {
-    "as": "Bo De Kok"
+  "Eliott C.": {
+    "as": "Eliott Jesus Campa"
   },
   "Jonnatan L.": {
     "as": "Jonnatan Alexis Lopez"
