@@ -5,7 +5,7 @@
   "sample": false,
   "coverageBy": "Konami",
   "drawsPossible": false,
-  "ongoing": false,
+  "ongoing": true,
   "updated": "2026-12-01",
   "formats": [
     {
@@ -4047,7 +4047,7 @@
           "id": "Final",
           "label": "Final",
           "phase": "Top cut",
-          "state": "done",
+          "state": "live",
           "order": 164,
           "tables": 1,
           "posted": "12:44",
@@ -5306,7 +5306,7 @@
           "id": "Final",
           "label": "Final",
           "phase": "Top cut",
-          "state": "done",
+          "state": "live",
           "order": 164,
           "tables": 1,
           "posted": "11:22",
