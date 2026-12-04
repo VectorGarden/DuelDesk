@@ -1,5 +1,5 @@
 {
-  "fetched": "2026-11-03",
+  "fetched": "2026-12-04",
   "events": [
     {
       "event": "Holiday Charity Event 2026",
@@ -10,28 +10,12 @@
       "url": "https://www.yugioh-card.com/en/events-item/holidaycharity2026/"
     },
     {
-      "event": "YCS Orlando",
-      "listed": "Yu-Gi-Oh! Championship Series Orlando, Florida 2026",
-      "location": "Orlando, FL",
-      "starts": "2026-11-06",
-      "ends": "2026-11-08",
-      "url": "https://www.yugioh-card.com/en/events-item/2026-ycs-orlando/"
-    },
-    {
-      "event": "YCS Santiago",
-      "listed": "Yu-Gi-Oh! Championship Series Santiago, Chile 2026",
-      "location": "Santiago, Chile",
-      "starts": "2026-11-27",
-      "ends": "2026-11-29",
-      "url": "https://www.yugioh-card.com/en/events-item/2026-ycs-santiago/"
-    },
-    {
-      "event": "North America Remote Duel YCS",
-      "listed": "North America Remote Duel Yu-Gi-Oh! Championship Series",
-      "location": "North America (hosted on Discord)",
+      "event": "North and Latin America Remote Duel YCS",
+      "listed": "North and Latin America Remote Duel Yu-Gi-Oh! Championship Series",
+      "location": "North America & Latin America (hosted on Discord)",
       "starts": "2026-12-04",
       "ends": "2026-12-06",
-      "url": "https://www.yugioh-card.com/en/events-item/2026-na-rdycs/"
+      "url": "https://www.yugioh-card.com/en/events-item/2026-nala-rdycs/"
     },
     {
       "event": "YCS Lima",
@@ -56,6 +40,14 @@
       "starts": "2027-03-26",
       "ends": "2027-03-28",
       "url": "https://www.yugioh-card.com/en/events-item/2027-teamycs-veracruz/"
+    },
+    {
+      "event": "Yu-Gi-Oh! Extravaganza at Mega XP in Mexico City",
+      "listed": "Yu-Gi-Oh! Extravaganza at Mega XP in Mexico City",
+      "location": "Mexico City, Mexico",
+      "starts": "2027-04-24",
+      "ends": "2027-04-25",
+      "url": "https://www.yugioh-card.com/en/events-item/2027-mega-xp/"
     }
   ]
 }
