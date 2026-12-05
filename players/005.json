@@ -507,7 +507,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Matthew Zachary Jacobs": [
     {"e":"2023-ycs-richmond"}
@@ -636,19 +637,19 @@
   "Derek B.": {
     "as": "Derek Cameron Brown"
   },
-  "Marquise J.": {
-    "as": "Marquise Daveon Jenkins"
-  },
-  "Samuel D.": {
-    "as": "Samuel M.A. Derenge"
-  },
   "Chad F.": {
     "as": "Chad Austin Fowler"
   },
   "Cody M.": {
     "as": "Cody Jay Bennett Morris"
   },
+  "Marquise J.": {
+    "as": "Marquise Daveon Jenkins"
+  },
   "Abdulraheem Y.": {
     "as": "Abdulraheem Yaseen Yusuff"
+  },
+  "Samuel D.": {
+    "as": "Samuel M.A. Derenge"
   }
 }

@@ -138,7 +138,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Branded Springans"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys","cut":"Final","deck":"Blitzclique"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Lars Athair Rua Jacobson": [
     {"e":"2015-ycs-chicago"},
@@ -604,14 +605,14 @@
   "Ali Yassine": {
     "as": "Ali A. Yassine"
   },
-  "Bo K.": {
-    "as": "Bo De Kok"
-  },
   "Gabriella G.": {
     "as": "Gabriella Elise Gillett"
   },
   "Eliott C.": {
     "as": "Eliott Jesus Campa"
+  },
+  "Bo K.": {
+    "as": "Bo De Kok"
   },
   "Jonnatan L.": {
     "as": "Jonnatan Alexis Lopez"

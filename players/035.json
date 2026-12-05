@@ -550,7 +550,8 @@
   "Jane Neeson": [
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Genesys"}
+    {"e":"2026-08-quebec","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Christian Rusty Cobarrubias": [
     {"e":"2024-12-ycs-anaheim"}

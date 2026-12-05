@@ -463,7 +463,8 @@
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Regenesis Vanquish Soul","cut":"Top 8"},
     {"e":"2026-05-ycs-columbus","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Diego Cesar Espinosa Gutierrez": [
     {"e":"2022-11-ycs-pasadena"},
@@ -697,11 +698,11 @@
   "Tim Gräfe": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
-  "Quentin J.": {
-    "as": "Quentin Lemar Jenkins"
-  },
   "Brendan O.": {
     "as": "Brendan Russell Outlaw"
+  },
+  "Quentin J.": {
+    "as": "Quentin Lemar Jenkins"
   },
   "Oliver N.": {
     "as": "Oliver Nghiem Nguyen"

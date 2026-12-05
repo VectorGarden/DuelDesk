@@ -166,7 +166,8 @@
     {"e":"2015-ycs-chicago"},
     {"e":"2025-02-ycs-orlando"},
     {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Melvin Mauricio Rivas Lanuza": [
     {"e":"201503-guatemala"}

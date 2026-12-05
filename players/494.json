@@ -637,7 +637,8 @@
     {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Kevin Truong (NY)": [
     {"e":"2024-north-america-wcq"}
@@ -752,10 +753,10 @@
   "Michael C.": {
     "as": "Michael Angel Campos"
   },
-  "Jashanpal M.": {
-    "as": "Jashanpal Singh Mangat"
-  },
   "Elijah M.": {
     "as": "Elijah Ray Maine"
+  },
+  "Jashanpal M.": {
+    "as": "Jashanpal Singh Mangat"
   }
 }

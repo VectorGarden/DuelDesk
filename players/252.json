@@ -108,7 +108,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys","won":true,"cut":"Final","deck":"Blitzclique"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Manuel Alejandro Castillo Geronimo": [
     {"e":"2014-wcq-ca"},
@@ -675,7 +676,8 @@
     {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Ethan Zachary Caswell Wurst": [
-    {"e":"2025-12-rdycs-na"}
+    {"e":"2025-12-rdycs-na"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Ian Franco Ferretis Chavez": [
     {"e":"2025-ycs-mexico-city-mexico"}
@@ -704,10 +706,10 @@
   "James Wolff": {
     "as": "James R. Wolff"
   },
-  "Shane K.": {
-    "as": "Shane Ketchum"
-  },
   "Ramon F.": {
     "as": "Ramon Benito Flores"
+  },
+  "Shane K.": {
+    "as": "Shane Ketchum"
   }
 }

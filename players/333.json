@@ -446,7 +446,8 @@
   ],
   "Luksa Plenkovic": [
     {"e":"2025-10-ycs-anaheim"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "William Antonio Lopez": [
     {"e":"2025-10-ycs-anaheim"}
@@ -497,10 +498,10 @@
   "Angel A.": {
     "as": "Angel Ascencio"
   },
-  "Nader E.": {
-    "as": "Nader Campiao Esmael"
-  },
   "Guillaume D.": {
     "as": "Guillaume C. Diaz"
+  },
+  "Nader E.": {
+    "as": "Nader Campiao Esmael"
   }
 }

@@ -339,7 +339,8 @@
     {"e":"2024-08-ycs-sacramento"},
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Shaddoll Dracotail"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Sunny Chi Kin Cheng": [
     {"e":"2018-11-sao-paulo-brazil"}
@@ -609,16 +610,16 @@
   "Gustavo Adolfo Ugaz Cardenas": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Bridger M.": {
-    "as": "Bridger Coleman Martin"
-  },
   "Taylor O.": {
     "as": "Taylor Anthony Oakes"
+  },
+  "Brian F.": {
+    "as": "Brian James Fain"
   },
   "Shane A.": {
     "as": "Shane William Andrews"
   },
-  "Brian F.": {
-    "as": "Brian James Fain"
+  "Bridger M.": {
+    "as": "Bridger Coleman Martin"
   }
 }

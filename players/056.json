@@ -525,7 +525,8 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-04-team-ycs-las-vegas"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Destiny Draw": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -659,11 +660,11 @@
   "Iago Cipriano Yokoi": [
     {"e":"2026-south-america-genesys-championship","f":"Genesys"}
   ],
-  "Noah J.": {
-    "as": "Noah Benjamin Jymison"
-  },
   "Andrew G.": {
     "as": "Andrew Joshua Gross"
+  },
+  "Noah J.": {
+    "as": "Noah Benjamin Jymison"
   },
   "Nathaniel V.": {
     "as": "Nathaniel GIavani Vasquez"

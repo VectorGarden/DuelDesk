@@ -519,7 +519,8 @@
     {"e":"2024-north-america-wcq"},
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Eduardo Amparo Partida": [
     {"e":"2024-ycs-guadalajara-mexico"}
@@ -653,11 +654,11 @@
   "Martin G.": {
     "as": "Martin Marvyn Guillen"
   },
-  "Cody B.": {
-    "as": "Cody Cameron Bartz"
-  },
   "Maximilian C.": {
     "as": "Maximilian Kyle Chow"
+  },
+  "Cody B.": {
+    "as": "Cody Cameron Bartz"
   },
   "Joshua S.": {
     "as": "Joshua Jordan Smith"

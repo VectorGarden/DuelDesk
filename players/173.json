@@ -606,7 +606,8 @@
   "Michael Mario Ramirez": [
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Alfredo Benjamin Quintero Oviedo": [
     {"e":"2026-02-300th-na"}
@@ -640,11 +641,11 @@
   "Jahaciel de Jesus Molina Candelaria": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Minsu P.": {
-    "as": "Minsu Park"
-  },
   "Darren D.": {
     "as": "Darren Dyal"
+  },
+  "Minsu P.": {
+    "as": "Minsu Park"
   },
   "Manuel A.": {
     "as": "Manuel Raymond Alvarez"

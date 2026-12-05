@@ -439,7 +439,8 @@
   ],
   "Josue David Barraza Garcia": [
     {"e":"2022-remote-duel-ycs-north-america"},
-    {"e":"2023-north-america-remote-duel-ycs"}
+    {"e":"2023-north-america-remote-duel-ycs"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Dakota Cheyanne Fry": [
     {"e":"2022-ycs-charlotte"},
@@ -615,11 +616,11 @@
   "Yang V.": {
     "as": "Yang Vang"
   },
-  "Sean R.": {
-    "as": "Sean Austin Royster"
-  },
   "Tyler E.": {
     "as": "Tyler Makoto Endo"
+  },
+  "Sean R.": {
+    "as": "Sean Austin Royster"
   },
   "Xinwei T.": {
     "as": "Xinwei Tang"

@@ -153,7 +153,8 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Osama Anis Oza": [
     {"e":"2016-north-american-wcq"},
@@ -579,19 +580,19 @@
   "Yuuki Shibata": [
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Top 8","deck":"Sky Striker"}
   ],
-  "Angel S.": {
-    "as": "Angel Manuel Sixto"
-  },
   "Alex Y.": {
     "as": "Alex Jordan Yeager"
+  },
+  "Allen T.": {
+    "as": "Allen Tong"
   },
   "Brian L.": {
     "as": "Brian Patrick Lentini"
   },
+  "Angel S.": {
+    "as": "Angel Manuel Sixto"
+  },
   "Blake R.": {
     "as": "Blake Andrew Root"
-  },
-  "Allen T.": {
-    "as": "Allen Tong"
   }
 }

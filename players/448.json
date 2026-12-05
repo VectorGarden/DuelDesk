@@ -374,7 +374,8 @@
   "Liam Charles McPhelin": [
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2024-north-america-wcq"},
-    {"e":"2026-north-america-genesys-championship","f":"Genesys"}
+    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Camilo Fernandez Peraza": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
@@ -582,10 +583,10 @@
   "Ramon Antonio Arrasco Chavez": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Owen F.": {
-    "as": "Owen Samuel Ferrell"
-  },
   "Jesus D.": {
     "as": "Jesus Aron Davila"
+  },
+  "Owen F.": {
+    "as": "Owen Samuel Ferrell"
   }
 }

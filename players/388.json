@@ -602,7 +602,8 @@
     {"e":"2026-north-america-wcq"}
   ],
   "Michael Edward Stephens": [
-    {"e":"2026-02-300th-na","f":"Genesys","deck":"Despia Branded"}
+    {"e":"2026-02-300th-na","f":"Genesys","deck":"Despia Branded"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Hobert Dwayne Broome": [
     {"e":"2026-05-ycs-columbus","f":"Genesys"}
@@ -622,22 +623,22 @@
   "Humberto Jacinto Manyari Melendez": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Moises C.": {
-    "as": "Moises Coronado"
-  },
   "Charlie S.": {
     "as": "Charlie Alexis Sanchez"
   },
+  "Moises C.": {
+    "as": "Moises Coronado"
+  },
   "Altaira C.": {
     "as": "Altaira Marie Calen"
-  },
-  "Sean I.": {
-    "as": "Sean Gabriel Bunsoy Ignacio"
   },
   "Dillon W.": {
     "as": "Dillon Cody Warner"
   },
   "Kayne T.": {
     "as": "Kayne Ching Hian Tan"
+  },
+  "Sean I.": {
+    "as": "Sean Gabriel Bunsoy Ignacio"
   }
 }

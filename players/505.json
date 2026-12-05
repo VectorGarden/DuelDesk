@@ -117,6 +117,7 @@
     {"e":"2026-ycs-orlando","f":"Genesys","cut":"Final","deck":"Magistus Fairy Tail"},
     {"e":"na-ygoc-2022"},
     {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"ycs-lima-peru-2023","cut":"Top 16"}
   ],
   "Nathan John Bitle": [
@@ -368,7 +369,8 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Guillermo Jesus Aldana Terrazas": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico","cut":"Top 64"},

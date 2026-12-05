@@ -435,7 +435,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Conor Soenke Dion": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -622,10 +623,10 @@
   "Mauricio Edward Castañeda Celis": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Jaylen S.": {
-    "as": "Jaylen Maurice Santos"
-  },
   "Manuel S.": {
     "as": "Manuel Alejandro Sagastizado"
+  },
+  "Jaylen S.": {
+    "as": "Jaylen Maurice Santos"
   }
 }
