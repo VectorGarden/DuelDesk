@@ -608,7 +608,8 @@
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "George Edward Burmester": [
     {"e":"2025-02-ycs-orlando"},
@@ -664,19 +665,19 @@
   "Jeremiah J.": {
     "as": "Jeremiah Buyco Jose"
   },
-  "Noah O.": {
-    "as": "Noah James Ochs"
-  },
   "Sean M.": {
     "as": "Sean Michael McQuillan"
+  },
+  "Noah O.": {
+    "as": "Noah James Ochs"
   },
   "Sam J.": {
     "as": "Sam Mingyan Jiang"
   },
-  "Kasey C.": {
-    "as": "Kasey Ryan Corneliusen"
-  },
   "Pierry C.": {
     "as": "Pierry Sebastien Cange"
+  },
+  "Kasey C.": {
+    "as": "Kasey Ryan Corneliusen"
   }
 }

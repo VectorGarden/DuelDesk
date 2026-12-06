@@ -432,9 +432,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Marcelo Alves da Silva": [
     {"e":"2022-ycs-rio-de-janeiro"},
@@ -661,18 +659,16 @@
   ],
   "Maximiliano Nicolas Burgoa Caimanque": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Pablo Ignacio Pizarro Peralta": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
-  "Niravkumar T.": {
-    "as": "Niravkumar Dharmesn Tandel"
-  },
   "Alejandro E.": {
     "as": "Alejandro Valdez Estrada"
+  },
+  "Niravkumar T.": {
+    "as": "Niravkumar Dharmesn Tandel"
   }
 }

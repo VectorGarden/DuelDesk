@@ -171,8 +171,7 @@
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 8"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 8"}
   ],
   "Steven Wayne Malone": [
     {"e":"2016-ycs-houston-texas"}
@@ -215,8 +214,7 @@
     {"e":"2025-south-america-wcq","cut":"Top 64"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Matthew Bailey Armstrong": [
     {"e":"2017-north-american-wcq"},
@@ -406,7 +404,8 @@
   "Marquis Prince Figueroa": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
     {"e":"2022-january-remote-duel-ycs"},
-    {"e":"2022-remote-duel-ycs-north-america"}
+    {"e":"2022-remote-duel-ycs-north-america"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Luis Eduardo Villalobos Alcaraz": [
     {"e":"2022-11-ycs-pasadena"},
@@ -655,9 +654,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Jeremy G.": {
     "as": "Jeremy Ryan Glassman"

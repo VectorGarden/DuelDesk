@@ -47,8 +47,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"na-ygoc-2022"}
   ],
   "Ari Fletcher Bredbenner": [
     {"e":"2014-north-american-wcq","f":"Dragon Duel"},
@@ -579,10 +578,10 @@
   "Fernando L.": {
     "as": "Fernando Miguel Lucas"
   },
-  "Tyriq H.": {
-    "as": "Tyriq Marquis Dewonye Hayes"
-  },
   "Brian G.": {
     "as": "Brian Jesus Garcia"
+  },
+  "Tyriq H.": {
+    "as": "Tyriq Marquis Dewonye Hayes"
   }
 }

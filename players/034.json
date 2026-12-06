@@ -620,7 +620,8 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Brock Andrew Bateman": [
     {"e":"2023-ycs-indianapolis"}
@@ -647,7 +648,8 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Willie Sherman Saunders": [
     {"e":"2023-ycs-richmond"},

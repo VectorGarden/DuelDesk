@@ -273,7 +273,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Jose Dedios Hernandez III": [
     {"e":"2019-north-america-wcq"},
@@ -625,11 +626,11 @@
   "Alvaro Ernesto Astete Ponce": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Alan A.": {
-    "as": "Alan Yair Amurri"
-  },
   "Ezekiel R.": {
     "as": "Ezekiel James Rivera"
+  },
+  "Alan A.": {
+    "as": "Alan Yair Amurri"
   },
   "Miguel L.": {
     "as": "Miguel Roberto Luyo"

@@ -471,8 +471,7 @@
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-team-ycs-la-paz-bolivia","cut":"Top 8"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Exodiamigos": [
     {"e":"2024-team-ycs-santiago-chile"}
@@ -620,11 +619,11 @@
   "Larry Wade Dallmeyer": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
-  "Fabian C.": {
-    "as": "Fabian David Castaneda"
-  },
   "Jesus G.": {
     "as": "Jesus October Gonzalez"
+  },
+  "Fabian C.": {
+    "as": "Fabian David Castaneda"
   },
   "Drew F.": {
     "as": "Drew Maxwell Fisher"

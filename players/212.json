@@ -193,7 +193,8 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-04-team-ycs-las-vegas","deck":"Lunalight"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Jefferson Davis Dulaney": [
     {"e":"201611-anaheim-ca"}
@@ -514,8 +515,7 @@
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2025-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Phoenixx": [
     {"e":"2024-team-ycs-santiago-chile"}

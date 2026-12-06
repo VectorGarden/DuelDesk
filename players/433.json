@@ -600,7 +600,8 @@
     {"e":"2026-central-america-wcq"}
   ],
   "Bo Bae Ella Yu": [
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Bradley Louis Kovanda": [
     {"e":"2026-north-america-wcq"}
@@ -621,16 +622,19 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
+  "Erl Patrick Virtue": [
+    {"e":"vip-qualifier","f":"Advanced"}
+  ],
   "Matthew Adam Casiero": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"Australia","cut":"Top 4"}
   ],
-  "Julius W.": {
-    "as": "Julius Wanjala Wandabwa"
-  },
   "Keaton S.": {
     "as": "Keaton Lawrence Serna"
   },
   "Nelson T.": {
     "as": "Nelson Tam"
+  },
+  "Julius W.": {
+    "as": "Julius Wanjala Wandabwa"
   }
 }

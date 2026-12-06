@@ -556,7 +556,8 @@
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Genesys","cut":"Top 8","deck":"Blitzclique"}
+    {"e":"2026-ycs-houston","f":"Genesys","cut":"Top 8","deck":"Blitzclique"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Kenneth Ray Mooney": [
     {"e":"2025-10-ycs-anaheim"}
@@ -612,8 +613,7 @@
   ],
   "Cristopher Alexander Wittcke Herrera": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Christopher R. Budusky": [
     {"e":"na-ygoc-2022"}

@@ -366,6 +366,7 @@
     {"e":"2026-north-america-wcq","cut":"Top 4","deck":"Kewl Tune"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
   "Pahoran Enrique Guzman Cortes": [
@@ -580,26 +581,25 @@
   ],
   "Matías Sebastian Vargas Reyes": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Paulo D.": {
     "as": "Paulo Roberto De Carvalho Duque"
   },
-  "Farukh B.": {
-    "as": "Farukh Ali Bhatti"
-  },
-  "Yaozhong L.": {
-    "as": "Yaozhong Liu"
-  },
-  "Marcus F.": {
-    "as": "Marcus Shaheed Fontice"
+  "Andy B.": {
+    "as": "Andy Bazzi"
   },
   "Arvin B.": {
     "as": "Arvin Bhattacharya"
   },
-  "Andy B.": {
-    "as": "Andy Bazzi"
+  "Farukh B.": {
+    "as": "Farukh Ali Bhatti"
+  },
+  "Marcus F.": {
+    "as": "Marcus Shaheed Fontice"
+  },
+  "Yaozhong L.": {
+    "as": "Yaozhong Liu"
   },
   "Derek N.": {
     "as": "Derek Nguyen"

@@ -42,8 +42,7 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Davion Jabree Haynes": [
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"},
@@ -620,11 +619,11 @@
   "Seigo Enokizono": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
-  "Dablessin W.": {
-    "as": "Dablessin Jaquise Wilson"
-  },
   "Blake T.": {
     "as": "Blake Austin Taylor"
+  },
+  "Dablessin W.": {
+    "as": "Dablessin Jaquise Wilson"
   },
   "William E.": {
     "as": "William Joseph Melgoza Espinosa"

@@ -93,7 +93,8 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Jerome Porter-Waugh": [
     {"e":"2013-north-american-wcq"},
@@ -679,8 +680,7 @@
   ],
   "Alan Alexander Bernardo Schenfeld": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "John Michael Sigler": [
     {"e":"na-ygoc-2022"}
@@ -697,17 +697,17 @@
   "Khang H.": {
     "as": "Khang Manh Hoang"
   },
-  "Michio R.": {
-    "as": "Michio Ayden Randall"
-  },
   "Darian H.": {
     "as": "Darian Joshua Riley Wolver Hahn"
   },
-  "Jazmin H.": {
-    "as": "Jazmin Hodzic"
+  "Michio R.": {
+    "as": "Michio Ayden Randall"
   },
   "Quinton B.": {
     "as": "Quinton DeVante Marvin Brown"
+  },
+  "Jazmin H.": {
+    "as": "Jazmin Hodzic"
   },
   "Cole B.": {
     "as": "Cole Wayne Beck"

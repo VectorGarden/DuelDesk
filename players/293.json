@@ -381,6 +381,7 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Nikolas Jure Drazenovic": [
@@ -512,13 +513,13 @@
   "Sinthya Rimache Saya": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Rashad J.": {
+    "as": "Rashad Franklin Jones"
+  },
   "Miriam S.": {
     "as": "Miriam Lillian Skapik"
   },
   "Alfonso R.": {
     "as": "Alfonso Rosales"
-  },
-  "Rashad J.": {
-    "as": "Rashad Franklin Jones"
   }
 }

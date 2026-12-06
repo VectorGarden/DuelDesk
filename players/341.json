@@ -603,7 +603,8 @@
     {"e":"2024-ycs-indianapolis"},
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Mike V. Ho": [
     {"e":"2024-ycs-indianapolis"}
@@ -689,17 +690,17 @@
   "Daigo Noguchi": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
-  "Sebastian M.": {
-    "as": "Sebastian Muralles"
+  "Owen A.": {
+    "as": "Owen Michael Alvarado"
   },
   "Nelvin L.": {
     "as": "Nelvin Wai Yan Lo"
   },
+  "Sebastian M.": {
+    "as": "Sebastian Muralles"
+  },
   "Dominik N.": {
     "as": "Dominik Jullian Nemeth"
-  },
-  "Owen A.": {
-    "as": "Owen Michael Alvarado"
   },
   "Lijie D.": {
     "as": "Lijie Deng"

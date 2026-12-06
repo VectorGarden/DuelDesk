@@ -280,6 +280,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
     {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Tom Dhao Xiong": [
@@ -495,8 +496,7 @@
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Saul Ivan Lozano Martinez": [
     {"e":"2025-ycs-mexico-city-mexico"}
@@ -512,7 +512,8 @@
   ],
   "Fernando Javier Martinez": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Leonardo Nieto Nieto": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"}
@@ -527,16 +528,17 @@
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
   "Jonathan Adam Mahran": [
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Ethan Garret Belcher": [
     {"e":"na-ygoc-2022"}
   ],
-  "Rohit K.": {
-    "as": "Rohit Girish Kaushik"
-  },
   "Joseph N.": {
     "as": "Joseph Hung Minh Nguyen"
+  },
+  "Rohit K.": {
+    "as": "Rohit Girish Kaushik"
   },
   "Brian N.": {
     "as": "Brian Pasco Ng"

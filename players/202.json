@@ -292,7 +292,8 @@
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2025-12-rdycs-na"},
-    {"e":"2025-north-america-wcq"}
+    {"e":"2025-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Michael Durr": [
     {"e":"2022-02-north-america-remote-duel-ycs"},

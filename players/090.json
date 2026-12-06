@@ -639,7 +639,8 @@
   "William John Lewis": [
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Genesys"}
+    {"e":"2026-ycs-houston","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "McLaren Snow Nelson": [
     {"e":"2026-north-america-wcq"}
@@ -653,13 +654,11 @@
   ],
   "Renato Alonso Acevedo Jaramillo": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Jenny Beatriz Diaz Carrasco": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Marci Miguel Perez Garcia": [
     {"e":"remote-duel-ycs-january-2026"}

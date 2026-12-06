@@ -316,7 +316,8 @@
     {"e":"2022-ycs-charlotte"},
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-yu-gi-oh-tcg-remote-duel-extravaganza-main-event","cut":"Top 16","deck":"Generaider"},
-    {"e":"2025-04-ycs-houston"}
+    {"e":"2025-04-ycs-houston"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Carlos Donizeti Varoni Jr.": [
     {"e":"2022-latin-america-remote-duel-ycs"}

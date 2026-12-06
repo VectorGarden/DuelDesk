@@ -548,14 +548,11 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Javier Ignacio Bustamante Carilao": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Alan Dominique Morelos": [
     {"e":"na-ygoc-2022"}
@@ -563,11 +560,11 @@
   "Yoshiki Saito": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
-  "Reece B.": {
-    "as": "Reece Joseph Bijou"
-  },
   "Siming Y.": {
     "as": "Siming Yang"
+  },
+  "Reece B.": {
+    "as": "Reece Joseph Bijou"
   },
   "Daryl R.": {
     "as": "Daryl Jimmy Reese"

@@ -174,8 +174,7 @@
     {"e":"2019-south-america-wcq"},
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Joao Lucas Espinoza Campos": [
     {"e":"201603-santiago-chile"},
@@ -213,7 +212,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Shadhursen Puvanendra": [
     {"e":"2017-north-american-wcq"},
@@ -612,8 +612,7 @@
   ],
   "Johnny Alejandro Diaz Leiziaga": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Jacob Adam Cash": [
     {"e":"na-ygoc-2022"}

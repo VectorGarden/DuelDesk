@@ -443,7 +443,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Brian Ho": [
     {"e":"2024-12-ycs-anaheim"}
@@ -560,8 +561,7 @@
   ],
   "Clemente Duran Berrios": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Ramon Enmanuel Gomez Sanchez": [
     {"e":"remote-duel-ycs-january-2026"}
@@ -575,10 +575,10 @@
   "Victor Sanchez Torres": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Benjamin N.": {
-    "as": "Benjamin Franklin Nevel"
-  },
   "Dawson G.": {
     "as": "Dawson Maxwell Graves"
+  },
+  "Benjamin N.": {
+    "as": "Benjamin Franklin Nevel"
   }
 }

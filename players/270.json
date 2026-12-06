@@ -292,7 +292,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Robert Cody King": [
     {"e":"2022-ycs-charlotte"},
@@ -417,7 +418,8 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Branded"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
+    {"e":"2026-ycs-houston","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Eddie Leonel Castillo": [
     {"e":"2025-ycs-buenos-aires-argentina"}
@@ -471,8 +473,7 @@
   ],
   "Julian Tomas Fuentes": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Igor Lopez Lopez": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}

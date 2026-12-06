@@ -229,9 +229,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Michael John Paleozoic State": [
     {"e":"201611-anaheim-ca","cut":"Top 4"}
@@ -529,7 +527,8 @@
     {"e":"2024-ycs-raleigh"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Glenn David Stadig": [
     {"e":"2024-ycs-raleigh"}
@@ -609,8 +608,7 @@
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Rander Felipe Miranda De Paula": [
     {"e":"2026-south-america-wcq"},
@@ -619,6 +617,9 @@
   "Justin David Boykin": [
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
+  ],
+  "Jalen Duralle Pinkston": [
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Stephany Michell Alvarez Castro": [
     {"e":"ycs-lima-peru-2023"}

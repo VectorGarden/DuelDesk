@@ -117,6 +117,7 @@
     {"e":"2026-ycs-orlando","f":"Genesys","cut":"Final","deck":"Magistus Fairy Tail"},
     {"e":"na-ygoc-2022"},
     {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"},
     {"e":"ycs-lima-peru-2023","cut":"Top 16"}
   ],
@@ -774,8 +775,7 @@
   ],
   "Alejandro Maximiliano Alvarado Galvez": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Alejandro Edward Ildefonso Medina": [
     {"e":"ycs-lima-peru-2023"}

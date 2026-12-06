@@ -326,7 +326,8 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"White Forest Azamina Yummy"},
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Genesys"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Nicholas Michael Destories": [
     {"e":"2018-north-america-wcq"}
@@ -595,8 +596,7 @@
   ],
   "Jose Pablo Avila Latas": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "wins Kei Kuwano": [
     {"e":"wcs-2010","deck":"Herald of Perfection"}
@@ -616,13 +616,13 @@
   "Yang V.": {
     "as": "Yang Vang"
   },
-  "Xinwei T.": {
-    "as": "Xinwei Tang"
-  },
   "Sean R.": {
     "as": "Sean Austin Royster"
   },
   "Tyler E.": {
     "as": "Tyler Makoto Endo"
+  },
+  "Xinwei T.": {
+    "as": "Xinwei Tang"
   }
 }

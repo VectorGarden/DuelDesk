@@ -277,7 +277,8 @@
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq"},
-    {"e":"2025-ycs-vancouver"}
+    {"e":"2025-ycs-vancouver"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Marco Ruben Barrionuevo Ortiz": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
@@ -318,8 +319,7 @@
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Francisco Alfonso Arzave Espinoza": [
     {"e":"2019-central-america-wcq"},
@@ -548,8 +548,7 @@
   "Julian Esteban Scarinci": [
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Augusto Sena": [
     {"e":"2025-ycs-buenos-aires-argentina"}
@@ -570,8 +569,7 @@
   ],
   "Mauro Leonardo Bazan": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Fabrizio Antonio Cabezas Castro": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}

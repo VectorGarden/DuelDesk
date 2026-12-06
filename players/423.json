@@ -504,7 +504,8 @@
   ],
   "Andrew David Tufto": [
     {"e":"2025-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
+    {"e":"2026-ycs-houston","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "2 Byes": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
@@ -544,8 +545,7 @@
   ],
   "Brayan Alexis Manao Munoz": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Onil Fernandez": {
     "as": "Onil F. Fernandez"

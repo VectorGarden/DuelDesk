@@ -58,7 +58,8 @@
     {"e":"2025-north-america-wcq","cut":"Top 64","deck":"Mitsurugi Ryzeal"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Ivan Bernal Castillo": [
     {"e":"2014-ycs-mexico-d-f"},
@@ -504,19 +505,21 @@
   ],
   "Fabian Tabilo": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+  ],
+  "Cole August Kahrhoff": [
     {"e":"vip-qualifier","f":"Advanced"}
   ],
-  "Owen L.": {
-    "as": "Owen Quentin Love"
+  "Alex R.": {
+    "as": "Alex Bryan Ramirez"
   },
   "Alexandre L.": {
     "as": "Alexandre Lebel"
   },
+  "Owen L.": {
+    "as": "Owen Quentin Love"
+  },
   "Jensen S.": {
     "as": "Jensen Ciara Smillie"
-  },
-  "Alex R.": {
-    "as": "Alex Bryan Ramirez"
   }
 }

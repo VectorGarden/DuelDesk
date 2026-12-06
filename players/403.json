@@ -218,8 +218,7 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Thomas Wayne Cripe 2nd": [
     {"e":"2018-ycs-salt-lake-city"}
@@ -430,7 +429,8 @@
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"2024-north-america-wcq"},
-    {"e":"2025-north-america-wcq"}
+    {"e":"2025-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Samuel Bryon Smiley": [
     {"e":"2024-north-america-wcq"},
@@ -470,7 +470,8 @@
   "Corin James Lozano": [
     {"e":"2025-north-america-wcq"},
     {"e":"2026-04-team-ycs-las-vegas"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Josue Benjamin Hernandez portillo": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"},
@@ -524,13 +525,11 @@
   ],
   "Joaquin Alejandro Nicolas Romero Lagos": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Diego Alonso Cam Romani": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Jingyang G.": {
     "as": "Jingyang Guo"

@@ -387,7 +387,8 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Mustafa E.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -508,28 +509,26 @@
   ],
   "Mario Andres Segovia": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Eduardo Alonso Galvez Emparan": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Nilo Edson Menezes Da Silva": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "Angelique R.": {
+    "as": "Angelique Nicole Rivera"
+  },
+  "Kristofer M.": {
+    "as": "Kristofer Allen MacNeal"
+  },
   "Oscar V.": {
     "as": "Oscar Uriel Velez"
   },
   "Zachary P.": {
     "as": "Zachary Alexander Patterson"
-  },
-  "Kristofer M.": {
-    "as": "Kristofer Allen MacNeal"
-  },
-  "Angelique R.": {
-    "as": "Angelique Nicole Rivera"
   },
   "Kade S.": {
     "as": "Kade Mikel Stanley"

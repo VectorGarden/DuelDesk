@@ -210,8 +210,7 @@
     {"e":"2019-south-america-wcq"},
     {"e":"2019-team-ycs-lima-peru"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Hector Rodrigo Concha Retamales": [
     {"e":"2018-south-america-wcq"},
@@ -499,7 +498,8 @@
   "Jake Louis Lombardi": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "New age": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
@@ -551,6 +551,9 @@
   ],
   "Barry Glenn Logan II": [
     {"e":"na-ygoc-2022"}
+  ],
+  "Miguel Eduardo Damiron": [
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Thanh L.": {
     "as": "Thanh Phan Ly"

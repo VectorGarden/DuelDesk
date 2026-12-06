@@ -348,7 +348,8 @@
     {"e":"2024-ycs-indianapolis"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Matheus Coelho De Moura Ribeiro": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -548,8 +549,7 @@
   ],
   "Alex Ivan Dematteis": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Dawn Lim": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}

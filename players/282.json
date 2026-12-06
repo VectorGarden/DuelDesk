@@ -592,8 +592,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-february-2025"},
-    {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Gabriel Ignacio Osorio Bobadilla": [
     {"e":"2025-ycs-lima-peru"},
@@ -603,8 +602,7 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Luis Andres Vazquez Vizcarra": [
     {"e":"2025-ycs-mexico-city-mexico"}
@@ -652,6 +650,9 @@
   ],
   "Jaime Alonso Tilleria Alvarez": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
+  ],
+  "Nathan Oh": [
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "James Q.": {
     "as": "James Qian"

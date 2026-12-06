@@ -16,8 +16,7 @@
     {"e":"2015-south-american-wcq"},
     {"e":"201603-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Noah Christopher Agudelo": [
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"},
@@ -242,7 +241,8 @@
     {"e":"2025-ycs-vancouver","cut":"Top 16","deck":"Crystron K9"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Jose David Mosquera Lozano": [
     {"e":"201704-ycs-bogota-colombia"},
@@ -605,9 +605,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Giancarlo Aguero Huaranga": [
     {"e":"2025-ycs-lima-peru"}

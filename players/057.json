@@ -179,8 +179,6 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"wcq-2016-mexico"},
     {"e":"ycs-lima-peru-2023"}
   ],
@@ -555,13 +553,11 @@
   ],
   "Jesus Enrique Velasquez Valenzuela": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Bastian Andres Cardenas Mejias": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Alan Esteban Castro Ayala": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}

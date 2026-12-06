@@ -324,7 +324,8 @@
     {"e":"2022-january-remote-duel-ycs"},
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-north-america-remote-duel-ycs"},
-    {"e":"2024-north-america-wcq"}
+    {"e":"2024-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Vincent Raoul Villalpando": [
     {"e":"2022-11-ycs-pasadena"},
@@ -582,13 +583,11 @@
   ],
   "Nicolas Matias Aqueveque Pincheira": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Joaquin Ignacio Araya Aranda": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Carlos Arturo Hernandez Aguilar": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
@@ -599,10 +598,10 @@
   "Edward Benny Soto Aybar": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Hector O.": {
-    "as": "Hector Josue Orellana"
-  },
   "Andy G.": {
     "as": "Andy July Garcia"
+  },
+  "Hector O.": {
+    "as": "Hector Josue Orellana"
   }
 }

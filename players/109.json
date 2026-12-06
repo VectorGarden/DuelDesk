@@ -199,8 +199,7 @@
     {"e":"201712-buenos-aires-argentina"},
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Shane E. Saulnier": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -513,8 +512,7 @@
   ],
   "Angel Leonel Sepulveda Palacios": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Imran Qureshi": [
     {"e":"na-ygoc-2022"}
@@ -522,17 +520,17 @@
   "Blair Edward Flores": {
     "as": "Blair Edward G. Flores"
   },
-  "Calvin C.": {
-    "as": "Calvin Tam Chow"
-  },
   "Andrei A.": {
     "as": "Andrei Perez Ativo"
+  },
+  "Long V.": {
+    "as": "Long Ngoc Vu"
   },
   "Scott A.": {
     "as": "Scott Christian Adiconis"
   },
-  "Long V.": {
-    "as": "Long Ngoc Vu"
+  "Calvin C.": {
+    "as": "Calvin Tam Chow"
   },
   "Elliot H.": {
     "as": "Elliot Arthur Horowitz"

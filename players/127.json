@@ -547,8 +547,7 @@
   ],
   "Guillermo Andres Portilla Gonzalez": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Juan Alonso Garcia Olivarez": [
     {"e":"wcq-2016-mexico"}
@@ -562,10 +561,10 @@
   "Joaquin P.": {
     "as": "Joaquin Pojaghi"
   },
-  "Nathan B.": {
-    "as": "Nathan James Buck"
-  },
   "Christopher S.": {
     "as": "Christopher Ryan Springer"
+  },
+  "Nathan B.": {
+    "as": "Nathan James Buck"
   }
 }

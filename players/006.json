@@ -476,8 +476,7 @@
   "Franco Alejandro Chavez": [
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "EDUARDO RUBEN HUAMAN CUENCA": [
     {"e":"2025-ycs-lima-peru"}
@@ -526,6 +525,9 @@
   ],
   "Fabio De Oliveira Ramos": [
     {"e":"remote-duel-ycs-january-2024"}
+  ],
+  "Robert Jiang": [
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "wins Vincent Paglia": [
     {"e":"wcs-2010","deck":"Blackwings"}

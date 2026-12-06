@@ -359,7 +359,8 @@
     {"e":"2024-ycs-raleigh"},
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2025-12-rdycs-na"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Marcos Fabiano Cardozo Kopanski": [
     {"e":"2022-ycs-rio-de-janeiro"}
@@ -527,16 +528,16 @@
   "Walter Andreus Laines Velarde": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Mertjan O.": {
-    "as": "Mertjan Ozbek"
-  },
-  "Dylan P.": {
-    "as": "Dylan James Perelman"
-  },
   "Keon A.": {
     "as": "Keon Hee An"
   },
+  "Mertjan O.": {
+    "as": "Mertjan Ozbek"
+  },
   "Anas F.": {
     "as": "Anas Faraj"
+  },
+  "Dylan P.": {
+    "as": "Dylan James Perelman"
   }
 }

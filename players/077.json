@@ -64,7 +64,8 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
+    {"e":"2026-ycs-houston","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Julio Cezar Parra Ramirez": [
     {"e":"2014-ycs-mexico-d-f"}
@@ -245,7 +246,8 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Pablo Jesus Fernandez Figueroa": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
@@ -272,7 +274,8 @@
     {"e":"2018-north-america-wcq"},
     {"e":"2022-january-remote-duel-ycs"},
     {"e":"2023-ycs-vancouver"},
-    {"e":"2025-12-rdycs-na"}
+    {"e":"2025-12-rdycs-na"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Brendan Mychal Aytch": [
     {"e":"2018-ycs-atlanta"},
@@ -341,7 +344,8 @@
   "David Raymond Miller": [
     {"e":"2022-remote-duel-ycs-north-america"},
     {"e":"2024-ycs-indianapolis"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "John Thedore Logan": [
     {"e":"2022-ycs-charlotte"},

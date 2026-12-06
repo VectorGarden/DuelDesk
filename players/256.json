@@ -555,6 +555,7 @@
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Kai V.": [
@@ -665,8 +666,7 @@
   ],
   "Francisco Jesus Lopez Vergara": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Joaquin Roberto Cardenas Tassano": [
     {"e":"ycs-lima-peru-2023"}

@@ -198,8 +198,7 @@
     {"e":"2019-south-america-wcq"},
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "De Lima Jr. Ivan Ferreira": [
     {"e":"2016-ycs-rio-de-janeiro","cut":"Top 16","deck":"Paleozoic"}
@@ -579,14 +578,14 @@
   "Luiz N.": {
     "as": "Luiz Cordeiro da Silva Neto"
   },
+  "Gjelil K.": {
+    "as": "Gjelil Krasniqi"
+  },
   "Jesse C.": {
     "as": "Jesse Marvin Coblentz"
   },
   "Yuhang L.": {
     "as": "Yuhang Li"
-  },
-  "Gjelil K.": {
-    "as": "Gjelil Krasniqi"
   },
   "Brode C.": {
     "as": "Brode Paul Cummings"

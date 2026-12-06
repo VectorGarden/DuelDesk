@@ -22,6 +22,7 @@
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Josh Almeida": [
@@ -606,8 +607,7 @@
   ],
   "Ignacio Antonio Toledo Ibarra": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Oscar Marcelo Muñoz Serrano": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}

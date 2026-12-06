@@ -379,6 +379,7 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Christopher San Plumeau": [
@@ -598,14 +599,17 @@
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "Logan James Laight": [
+    {"e":"vip-qualifier","f":"Advanced"}
+  ],
   "Alejandro Jose Rodriguez Loayza": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Kevin H.": {
-    "as": "Kevin Hsu Ping Huang"
-  },
   "Leonard C.": {
     "as": "Leonard Chun Yi Chu"
+  },
+  "Kevin H.": {
+    "as": "Kevin Hsu Ping Huang"
   },
   "Colby T.": {
     "as": "Colby James Taylor"

@@ -419,8 +419,7 @@
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Santiago Malagon Trujillo": [
     {"e":"2022-ycs-bogota-colombia"},
@@ -453,7 +452,8 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq"},
     {"e":"2025-ycs-vancouver"},
-    {"e":"2026-08-quebec","f":"Advanced"}
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Guilherme Caruso Torres": [
     {"e":"2022-ycs-rio-de-janeiro"},
@@ -619,12 +619,13 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Jose Maria Quintanilla Gareca": [
     {"e":"remote-duel-ycs-january-2026"}
+  ],
+  "Usman Mannan": [
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Alan W.": {
     "as": "Alan Lechao Wang"

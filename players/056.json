@@ -428,7 +428,8 @@
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Feder Stiven Malambo Jimenez": [
     {"e":"2022-ycs-bogota-colombia"},
@@ -526,6 +527,7 @@
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Destiny Draw": [
@@ -660,13 +662,13 @@
   "Iago Cipriano Yokoi": [
     {"e":"2026-south-america-genesys-championship","f":"Genesys"}
   ],
-  "Nathaniel V.": {
-    "as": "Nathaniel GIavani Vasquez"
-  },
   "Andrew G.": {
     "as": "Andrew Joshua Gross"
   },
   "Noah J.": {
     "as": "Noah Benjamin Jymison"
+  },
+  "Nathaniel V.": {
+    "as": "Nathaniel GIavani Vasquez"
   }
 }

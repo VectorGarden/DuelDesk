@@ -81,8 +81,7 @@
     {"e":"2017-south-american-wcq"},
     {"e":"201712-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Santiago Daniel Suarez Carrillo": [
     {"e":"2013-south-american-wcq-championships"},
@@ -612,10 +611,10 @@
   "Andres David Duschatzky": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Giorgos R.": {
-    "as": "Giorgos Sebastian Ramirez"
-  },
   "Alan K.": {
     "as": "Alan Leung Wah Kwok"
+  },
+  "Giorgos R.": {
+    "as": "Giorgos Sebastian Ramirez"
   }
 }

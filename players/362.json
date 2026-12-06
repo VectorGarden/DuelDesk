@@ -668,8 +668,7 @@
   "Sebastian Ignacio Flores": [
     {"e":"2025-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Jose David Ramirez": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
@@ -739,16 +738,16 @@
   "Yannik Ackermann": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
-  "Marcus H.": {
-    "as": "Marcus Anthony Ho"
-  },
   "Benjamin H.": {
     "as": "Benjamin Michael Hansen"
+  },
+  "Dinh P.": {
+    "as": "Dinh Khang Pham"
   },
   "Albert L.": {
     "as": "Albert Junghwan Lee"
   },
-  "Dinh P.": {
-    "as": "Dinh Khang Pham"
+  "Marcus H.": {
+    "as": "Marcus Anthony Ho"
   }
 }

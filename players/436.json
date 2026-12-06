@@ -367,7 +367,8 @@
   "Alejandro Cameron Sanjiao": [
     {"e":"2019-north-america-wcq"},
     {"e":"2019-ycs-pasadena"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Jesus Alberto Santana": [
     {"e":"2019-north-america-wcq"},
@@ -389,7 +390,6 @@
     {"e":"2026-team-ycs-la-paz-bolivia","cut":"Top 8"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jose Isaias Tobar Zelaya": [
@@ -641,8 +641,7 @@
   ],
   "Bastian Alejandro Oliva Jara": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Cristian Andres Panduro Dextre": [
     {"e":"remote-duel-ycs-january-2024"},
@@ -651,16 +650,16 @@
   "Renzo Vitorio Controneo Cabrera": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Hygor M.": {
-    "as": "Hygor Daflon Vilas Boas Morisco"
-  },
   "Vinicius S.": {
     "as": "Vinicius Rodrigues da Silva"
   },
-  "John A.": {
-    "as": "John Daniel Alexander"
+  "Hygor M.": {
+    "as": "Hygor Daflon Vilas Boas Morisco"
   },
   "Francisco M.": {
     "as": "Francisco Misael Montes"
+  },
+  "John A.": {
+    "as": "John Daniel Alexander"
   }
 }

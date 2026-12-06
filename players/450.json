@@ -593,8 +593,7 @@
   ],
   "Jean Carlo Vancamps": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Dallas Whitefield": [
     {"e":"na-ygoc-2022"}
@@ -605,10 +604,10 @@
   "Bradley P.": {
     "as": "Bradley Robert Peters"
   },
-  "Jacob N.": {
-    "as": "Jacob Scott Nelson"
-  },
   "Pete N.": {
     "as": "Pete Joseph Navarro"
+  },
+  "Jacob N.": {
+    "as": "Jacob Scott Nelson"
   }
 }

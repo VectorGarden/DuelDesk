@@ -53,7 +53,8 @@
     {"e":"2026-02-300th-na","f":"Advanced","cut":"Top 4","deck":"Branded Dracotail"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Michael Lee Boyd": [
     {"e":"2014-north-american-wcq"},
@@ -503,7 +504,8 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Clifford Lawrence Charles Lezark": [
     {"e":"2025-02-ycs-orlando"},
@@ -573,8 +575,7 @@
   ],
   "Francisco Antonio Villa Beltran": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Cole Layne Coates": [
     {"e":"na-ygoc-2022"}

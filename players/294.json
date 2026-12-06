@@ -544,7 +544,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Arturo Navarro Jr.": [
     {"e":"2025-10-ycs-anaheim"}
@@ -590,10 +591,10 @@
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Bryan C.": {
-    "as": "Bryan Dejesus Collazo"
-  },
   "Robby F.": {
     "as": "Robby William Fish"
+  },
+  "Bryan C.": {
+    "as": "Bryan Dejesus Collazo"
   }
 }

@@ -99,7 +99,8 @@
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024"},
-    {"e":"remote-duel-ycs-january-2026"}
+    {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Patrick L. Cauthen": [
     {"e":"2013-north-american-wcq"}
@@ -218,8 +219,7 @@
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Alexis Flavio Bessi Urrea": [
     {"e":"201603-santiago-chile"}
@@ -605,7 +605,6 @@
   ],
   "Manuel Antonio Rojo Rojas": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ]
 }

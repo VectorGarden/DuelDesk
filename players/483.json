@@ -189,7 +189,8 @@
   "Amani Marico Edwards": [
     {"e":"2016-north-american-wcq"},
     {"e":"2017-ycs-atlanta"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Matthew Michael Drewis": [
     {"e":"2016-north-american-wcq"}
@@ -527,8 +528,7 @@
   "Victor Fabian Salinas Badrie": [
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Luna Cameron Glover": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -565,7 +565,8 @@
   "Nicholas Andrew Popolillo": [
     {"e":"2025-02-ycs-orlando"},
     {"e":"2025-12-rdycs-na"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Josean Torres": [
     {"e":"2025-02-ycs-orlando"}

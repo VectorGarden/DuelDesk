@@ -59,6 +59,7 @@
     {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Joseph A. Flores": [
@@ -567,10 +568,10 @@
   "Ian E.": {
     "as": "Ian Gerald Engel"
   },
-  "Zach L.": {
-    "as": "Zach Mason Levin"
-  },
   "Julien K.": {
     "as": "Julien Leo Kehon"
+  },
+  "Zach L.": {
+    "as": "Zach Mason Levin"
   }
 }

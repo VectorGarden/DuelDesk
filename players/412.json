@@ -151,7 +151,6 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"},
     {"e":"ycs-lima-peru-2023"}
   ],
@@ -504,7 +503,8 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"na-ygoc-2022"},
     {"e":"remote-duel-ycs-february-2025"},
-    {"e":"remote-duel-ycs-january-2026"}
+    {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Geronimo Galadiel Mosqueta Rojas": [
     {"e":"2022-latin-america-remote-duel-ycs"},

@@ -450,7 +450,8 @@
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
-    {"e":"remote-duel-ycs-january-2026","cut":"Top 8"}
+    {"e":"remote-duel-ycs-january-2026","cut":"Top 8"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Carlos Manuel Olivarria Rubalcava": [
     {"e":"2023-central-america-wcq"},
@@ -609,19 +610,19 @@
   "Raul E.": {
     "as": "Raul Barbosa Eluan"
   },
-  "Colton A.": {
-    "as": "Colton Blane Anderson"
-  },
   "Kevin K.": {
     "as": "Kevin H. Kim"
   },
   "Emmanuel A.": {
     "as": "Emmanuel Lulseged Abate"
   },
-  "Curtis T.": {
-    "as": "Curtis Dean Trammell"
+  "Colton A.": {
+    "as": "Colton Blane Anderson"
   },
   "Tyler D.": {
     "as": "Tyler Austin Desotel"
+  },
+  "Curtis T.": {
+    "as": "Curtis Dean Trammell"
   }
 }

@@ -617,7 +617,8 @@
   "Ashton Hayden Koontz": [
     {"e":"2025-north-america-wcq"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Los improvisados": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
@@ -660,8 +661,7 @@
   ],
   "Daniel Ignacio Chaparro Jara": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Mohammad I Sumaira": [
     {"e":"na-ygoc-2022"}

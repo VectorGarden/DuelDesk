@@ -230,9 +230,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Andres Hernan Grandon Guzman": [
     {"e":"201603-santiago-chile"}
@@ -501,7 +499,8 @@
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Erik P.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -604,7 +603,8 @@
     {"e":"2026-02-300th-na"}
   ],
   "Lucas Simao Carvalho Rodrigues Silva": [
-    {"e":"2026-04-team-ycs-las-vegas"}
+    {"e":"2026-04-team-ycs-las-vegas"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Korey Deawnte Marqwell Glover": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"},

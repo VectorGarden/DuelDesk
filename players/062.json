@@ -50,9 +50,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Final"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Final"}
   ],
   "Adan P. Salas": [
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"}
@@ -425,7 +423,8 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
+    {"e":"2026-ycs-houston","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Brandon Ivan Bonillas": [
     {"e":"2022-11-ycs-pasadena"},
@@ -609,16 +608,16 @@
   "Hugo Eduardo Cervantes Posadas": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Dzung Q.": {
-    "as": "Dzung Phan Quach"
-  },
   "Rennick B.": {
     "as": "Rennick Jeffers Bruno"
   },
-  "Dev K.": {
-    "as": "Dev Kapur"
+  "Dzung Q.": {
+    "as": "Dzung Phan Quach"
   },
   "Delanie F.": {
     "as": "Delanie Desdemona Freeze"
+  },
+  "Dev K.": {
+    "as": "Dev Kapur"
   }
 }

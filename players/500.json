@@ -416,7 +416,8 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Matheus Cabral Pinheiro": [
     {"e":"2022-ycs-rio-de-janeiro","cut":"Top 16","deck":"P.U.N.K. Danger! Tearlaments"},
@@ -483,7 +484,8 @@
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Christopher DAllen Washington": [
     {"e":"2023-north-america-wcq"}
@@ -628,19 +630,19 @@
   "Sonia Flores Maquera": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Amy K.": {
+    "as": "Amy Catherine Kelly"
+  },
   "Tevin L.": {
     "as": "Tevin Anthony Lam"
   },
   "Ezequiel A.": {
     "as": "Ezequiel Arevalo"
   },
-  "Amy K.": {
-    "as": "Amy Catherine Kelly"
+  "Eric M.": {
+    "as": "Eric Alexander Mack"
   },
   "Omar G.": {
     "as": "Omar Guevara"
-  },
-  "Eric M.": {
-    "as": "Eric Alexander Mack"
   }
 }

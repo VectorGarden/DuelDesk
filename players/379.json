@@ -534,7 +534,8 @@
   ],
   "Jose Banuelos Jr.": [
     {"e":"2023-north-america-remote-duel-ycs"},
-    {"e":"2025-10-ycs-anaheim"}
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Danger?! MST Negates?": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -734,11 +735,11 @@
   "Kenny Eduardo Ayala Alhuay": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Saul A.": {
-    "as": "Saul Agis"
-  },
   "German M.": {
     "as": "German Hoover Dakari Morales"
+  },
+  "Saul A.": {
+    "as": "Saul Agis"
   },
   "George B.": {
     "as": "George Daniel Babamirza"

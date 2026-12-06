@@ -319,7 +319,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced","cut":"Final"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced","cut":"Final"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"ycs-lima-peru-2023"}
   ],
   "Helcias Ribeiro Neto": [
@@ -576,7 +576,8 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
+    {"e":"2026-ycs-houston","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Patrick Edward Geoghegan": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
@@ -623,8 +624,7 @@
   ],
   "Miguel Angel Fabio Aguilera": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Thanin Siripojanakul": [
     {"e":"wcs-2010","deck":"Blackwings"}

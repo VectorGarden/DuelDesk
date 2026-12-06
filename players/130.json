@@ -355,8 +355,7 @@
   "Eduardo Alberto Ramirez Benavides": [
     {"e":"2019-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Christopher Daniels": [
     {"e":"2019-ycs-chicago"}
@@ -520,7 +519,8 @@
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-04-team-ycs-las-vegas"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Luis Abraham Rosas Barajas": [
     {"e":"2024-10-cancun-mexico"}
@@ -637,11 +637,14 @@
   "Pablo Alonso Rivera Luna": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Henry O.": {
-    "as": "Henry Olivarez"
-  },
+  "Srdjan Mihajlovic": [
+    {"e":"vip-qualifier","f":"Advanced"}
+  ],
   "Daniel E.": {
     "as": "Daniel Christopher Evans"
+  },
+  "Henry O.": {
+    "as": "Henry Olivarez"
   },
   "Shawn D.": {
     "as": "Shawn Hill Daley"

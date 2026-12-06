@@ -46,6 +46,10 @@
     {"e":"2016-ycs-houston-texas"},
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
   ],
+  "Brandon L. Troy Alleman": [
+    {"e":"2014-ycs-dallas"},
+    {"e":"vip-qualifier","f":"Advanced"}
+  ],
   "Julio Alfredo Castillo Malaga": [
     {"e":"2014-ycs-lima-peru"},
     {"e":"2017-uds-invitational-lima-peru"}
@@ -439,7 +443,8 @@
     {"e":"2024-ycs-indianapolis"},
     {"e":"2025-04-ycs-houston"},
     {"e":"2025-north-america-wcq"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Kyle Jacob Edwards": [
     {"e":"2024-north-america-wcq"},

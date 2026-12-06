@@ -263,7 +263,8 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Advanced"}
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Cameron David Smith": [
     {"e":"201711-san-diego-ca"},
@@ -391,6 +392,7 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Colton Thomas Baker": [
@@ -455,8 +457,7 @@
     {"e":"remote-duel-ycs-february-2025","cut":"Top 32"},
     {"e":"remote-duel-ycs-january-2024","cut":"Top 32"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Marco Polo Sanchez Martinez": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -502,7 +503,8 @@
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Wilson Andres Villamil Duenas": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
@@ -735,8 +737,7 @@
   ],
   "Jaime Emilio Alzamora Salfate": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Israel Francisco Solis Jerez": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
@@ -750,10 +751,10 @@
   "Diego Alonso Pinto": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Corey B.": {
-    "as": "Corey Joseph Bown"
-  },
   "Ricardo Q.": {
     "as": "Ricardo Quintanilla"
+  },
+  "Corey B.": {
+    "as": "Corey Joseph Bown"
   }
 }

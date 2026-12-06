@@ -173,7 +173,8 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Dracotail"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Thomas Vasilis Camburako": [
     {"e":"2015-north-american-wcq"},
@@ -611,10 +612,10 @@
   "Hung Luu": {
     "as": "Hung G. Luu"
   },
-  "Manuel R.": {
-    "as": "Manuel Antonio Rodriguez"
-  },
   "Julien L.": {
     "as": "Julien Lin"
+  },
+  "Manuel R.": {
+    "as": "Manuel Antonio Rodriguez"
   }
 }

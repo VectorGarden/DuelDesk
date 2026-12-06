@@ -520,7 +520,8 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Magistus Dracotail"},
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Justin Christopher Rhinehart": [
     {"e":"2023-north-america-remote-duel-ycs"}
@@ -619,7 +620,8 @@
   ],
   "Alex Paul Scirpo": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Bryan Jose Mora": [
     {"e":"2025-central-america-wcq"}
@@ -635,8 +637,7 @@
   "Eduardo Andres Castro Marcoleta": [
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Rodrigo Esteban Estrada Herrera": [
     {"e":"2025-ycs-merida-mexico"}
@@ -672,8 +673,7 @@
   ],
   "Ian Eduardo Donoso Soriano": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Randy Dimas Ritchie": [
     {"e":"na-ygoc-2022"}

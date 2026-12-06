@@ -154,6 +154,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
     {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Osama Anis Oza": [
@@ -449,8 +450,7 @@
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2025-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Tristan Aric Franz": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
@@ -512,7 +512,8 @@
   "Joell Santana Ramos": [
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-12-rdycs-na"},
-    {"e":"2025-north-america-wcq"}
+    {"e":"2025-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Felipe Antonio Murillo": [
     {"e":"2025-10-ycs-anaheim"}
@@ -580,19 +581,19 @@
   "Yuuki Shibata": [
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Top 8","deck":"Sky Striker"}
   ],
-  "Allen T.": {
-    "as": "Allen Tong"
-  },
-  "Brian L.": {
-    "as": "Brian Patrick Lentini"
+  "Alex Y.": {
+    "as": "Alex Jordan Yeager"
   },
   "Angel S.": {
     "as": "Angel Manuel Sixto"
   },
-  "Alex Y.": {
-    "as": "Alex Jordan Yeager"
-  },
   "Blake R.": {
     "as": "Blake Andrew Root"
+  },
+  "Brian L.": {
+    "as": "Brian Patrick Lentini"
+  },
+  "Allen T.": {
+    "as": "Allen Tong"
   }
 }

@@ -158,7 +158,8 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "John Joesph Melissari III": [
     {"e":"2014-north-american-wcq"}
@@ -353,9 +354,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
   "Garrett Michael Abboud": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -679,8 +678,7 @@
   "Juan ignacio Bojanich": [
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Alfredo Romero Hernandez": [
     {"e":"2025-ycs-merida-mexico"}
@@ -725,8 +723,7 @@
   ],
   "Luciano Valentin Garcia": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "David Aaron Mendoza Quintanilla": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
@@ -739,6 +736,9 @@
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024"}
   ],
+  "Xavier Palmer Zielonka": [
+    {"e":"vip-qualifier","f":"Advanced"}
+  ],
   "Rodrigo Herrera Centurion": [
     {"e":"ycs-lima-peru-2023"}
   ],
@@ -748,19 +748,19 @@
   "Julio G.": {
     "as": "Julio Gomes"
   },
+  "Aidan C.": {
+    "as": "Aidan Alexander Clarke"
+  },
   "Demario J.": {
     "as": "Demario Montae Jester"
   },
   "Leo F.": {
     "as": "Leo Feria"
   },
-  "Aidan C.": {
-    "as": "Aidan Alexander Clarke"
+  "Brady S.": {
+    "as": "Brady James Stockdale"
   },
   "Rico E.": {
     "as": "Rico Carlos Eichelberger"
-  },
-  "Brady S.": {
-    "as": "Brady James Stockdale"
   }
 }

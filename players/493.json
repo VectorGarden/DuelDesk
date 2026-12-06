@@ -46,8 +46,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "German Araiza Briceno": [
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"}
@@ -277,7 +276,8 @@
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"remote-duel-ycs-february-2025"},
-    {"e":"remote-duel-ycs-january-2026"}
+    {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "David Paul Slemc": [
     {"e":"2019-north-america-wcq"},
@@ -441,7 +441,8 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Aguirre – Gomez – Garcia": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -573,13 +574,13 @@
   "Israel Tonatiuh Flores Hernandez": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
+  "Zhen L.": {
+    "as": "Zhen Hao Lee"
+  },
   "Tristan F.": {
     "as": "Tristan Aric Franz"
   },
   "Rennard W.": {
     "as": "Rennard Renfred Whitehead"
-  },
-  "Zhen L.": {
-    "as": "Zhen Hao Lee"
   }
 }

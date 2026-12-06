@@ -239,7 +239,8 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Symon Christopher Jones": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -423,7 +424,8 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Khalil Mohammad Afaneh": [
     {"e":"2023-north-america-wcq"},

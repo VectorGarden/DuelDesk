@@ -496,7 +496,8 @@
   "Lloyd Jusayan Perez Jr.": [
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-north-america-wcq"}
+    {"e":"2025-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Austin Raines Thrasher": [
     {"e":"2025-05-ycs-providence"}
@@ -578,10 +579,11 @@
   "Luis Fernando Gamez": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Samuel Perdomo Castro": [
+  "Gary David Thomas Jr.": [
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
-  "Gary David Thomas Jr.": [
+  "Samuel Perdomo Castro": [
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Ariel C.": {

@@ -52,7 +52,8 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"na-ygoc-2022"}
+    {"e":"na-ygoc-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Colten M. McLaughlin": [
     {"e":"2013-north-american-wcq"}
@@ -532,7 +533,8 @@
     {"e":"2025-ycs-lima-peru"},
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"remote-duel-ycs-january-2024"},
-    {"e":"remote-duel-ycs-january-2026"}
+    {"e":"remote-duel-ycs-january-2026"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Paul David Strong": [
     {"e":"2024-ycs-indianapolis"},
@@ -596,11 +598,11 @@
   "Felipe Antonio Bruna Caceres": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Rayman C.": {
-    "as": "Rayman Wei Min Chen"
-  },
   "Jiahuang W.": {
     "as": "Jiahuang Wu"
+  },
+  "Rayman C.": {
+    "as": "Rayman Wei Min Chen"
   },
   "Runyu G.": {
     "as": "Runyu Gao"

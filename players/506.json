@@ -449,7 +449,8 @@
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2024-08-ycs-sacramento"},
-    {"e":"2025-north-america-wcq"}
+    {"e":"2025-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Antonio Salgado": [
     {"e":"2023-team-ycs-las-vegas"},
@@ -608,8 +609,7 @@
   ],
   "Matias Agustin Almada": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Richard Douglas Stockton": [
     {"e":"na-ygoc-2022"}

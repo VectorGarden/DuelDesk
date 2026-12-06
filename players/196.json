@@ -181,6 +181,7 @@
     {"e":"2026-ycs-houston","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Enzo Simono Salviati": [
@@ -666,14 +667,14 @@
   "Joao C.": {
     "as": "Joao Pedro Queroga Caldas"
   },
+  "Kolton S.": {
+    "as": "Kolton Allan Schroeder"
+  },
   "Benito G.": {
     "as": "Benito Enrique Garcia"
   },
   "Cameron N.": {
     "as": "Cameron Taylor Neal"
-  },
-  "Kolton S.": {
-    "as": "Kolton Allan Schroeder"
   },
   "Nathan K.": {
     "as": "Nathan Yongjin Kim"

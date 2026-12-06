@@ -393,7 +393,8 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Jossue Sahid Preciado Pazmino": [
     {"e":"2023-south-america-wcq"}
@@ -463,7 +464,8 @@
   "Jevon Isaiah Nicholas": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Luis Fernando Cuellar": [
     {"e":"2025-north-america-wcq"}
@@ -545,8 +547,7 @@
   ],
   "Victor Ignacio Munoz Salinas": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Adrian Hernandez Mendieta": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}

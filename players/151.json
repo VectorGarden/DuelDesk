@@ -233,9 +233,7 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Samson Nehemiah Shepard": [
     {"e":"201611-anaheim-ca"},
@@ -731,14 +729,14 @@
   "Jose Abraham Ochoa Garcia": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Gary S.": {
-    "as": "Gary Fidel Sanchez"
-  },
   "Orlando Q.": {
     "as": "Orlando Lawrence Quevedo"
   },
   "Charles C.": {
     "as": "Charles Hunter Cramer"
+  },
+  "Gary S.": {
+    "as": "Gary Fidel Sanchez"
   },
   "Eric D.": {
     "as": "Eric Diaz"

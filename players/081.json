@@ -475,7 +475,8 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Genesys"}
+    {"e":"2026-ycs-houston","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "David Alejandro Munoz Gonzalez": [
     {"e":"2025-central-america-wcq"},

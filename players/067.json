@@ -410,8 +410,7 @@
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"remote-duel-ycs-february-2025"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"remote-duel-ycs-february-2025"}
   ],
   "Matheus Longhi Ferreira": [
     {"e":"2023-team-ycs-sao-paulo"},
@@ -434,8 +433,7 @@
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Matthew L.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -455,7 +453,8 @@
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Genesys"}
+    {"e":"2026-ycs-houston","f":"Genesys"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Luigui Daniel Caballero": [
     {"e":"2024-central-america-wcq"}
@@ -474,7 +473,8 @@
     {"e":"2025-ycs-buenos-aires-argentina","cut":"Top 16"},
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Gabriel Martin Jara Estrella": [
     {"e":"2024-south-america-wcq"},
@@ -579,13 +579,11 @@
   ],
   "Nicolas Andres Paredes Sepulveda": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Alonso Andres Acevedo": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Wellington Henrique Costa De Andrade": [
     {"e":"remote-duel-ycs-february-2025"},
@@ -597,16 +595,16 @@
   "Brian Dionicio Quinones Vargas": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Cody E.": {
-    "as": "Cody Thomas Evans"
-  },
   "Guillermo S.": {
     "as": "Guillermo Eder Sotelo"
   },
-  "Koby N.": {
-    "as": "Koby Quang Huy Ngo"
+  "Cody E.": {
+    "as": "Cody Thomas Evans"
   },
   "Anmol S.": {
     "as": "Anmol Ram Sharma"
+  },
+  "Koby N.": {
+    "as": "Koby Quang Huy Ngo"
   }
 }

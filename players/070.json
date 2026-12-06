@@ -585,7 +585,8 @@
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2024-north-america-wcq"},
     {"e":"2025-north-america-wcq"},
-    {"e":"2025-ycs-vancouver"}
+    {"e":"2025-ycs-vancouver"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Cody Max Iglesias": [
     {"e":"2024-11-north-america-remote-duel-ycs"}

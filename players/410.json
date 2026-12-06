@@ -534,7 +534,8 @@
     {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
+    {"e":"2026-ycs-houston","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Gerome Richard Antolin": [
     {"e":"2024-10-ycs-niagara-falls"}

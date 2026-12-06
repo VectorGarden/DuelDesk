@@ -383,8 +383,7 @@
     {"e":"2023-ycs-santiago-chile","cut":"Top 32"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 64"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 64"}
   ],
   "Pedro Jose Pablo Donoso Spuler": [
     {"e":"2018-ycs-santiago-chile"}
@@ -647,7 +646,8 @@
   ],
   "Michael Tesfa Berhane": [
     {"e":"2025-12-rdycs-na"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Tristan Scott Michael Keutmann": [
     {"e":"2025-north-america-wcq"},
@@ -704,8 +704,7 @@
   ],
   "Tomas Ignacio Gaona Santandeer": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Marcelo Victor Batista da Silva": [
     {"e":"remote-duel-ycs-january-2024"}

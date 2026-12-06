@@ -31,7 +31,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Mario Rodriguez Jr.": [
     {"e":"2013-north-american-wcq"}
@@ -469,13 +470,15 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Jordan Louis Johnson": [
     {"e":"2025-04-ycs-houston"}
   ],
   "Shane Vincent Flannigan": [
-    {"e":"2025-05-ycs-providence"}
+    {"e":"2025-05-ycs-providence"},
+    {"e":"vip-qualifier","f":"Advanced"}
   ],
   "Elvis Christian Talavera": [
     {"e":"2025-05-ycs-providence"},
