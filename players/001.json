@@ -279,7 +279,8 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Raul de Jesus Canales Chavez": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
@@ -687,10 +688,10 @@
   "Morley T.": {
     "as": "Morley Kim Taing"
   },
-  "Andrew W.": {
-    "as": "Andrew Robert Walch"
-  },
   "Ethan C.": {
     "as": "Ethan Scott Crowe"
+  },
+  "Andrew W.": {
+    "as": "Andrew Robert Walch"
   }
 }

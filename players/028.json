@@ -499,7 +499,8 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "New age": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
@@ -553,7 +554,8 @@
     {"e":"na-ygoc-2022"}
   ],
   "Miguel Eduardo Damiron": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Thanh L.": {
     "as": "Thanh Phan Ly"

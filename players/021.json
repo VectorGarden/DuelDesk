@@ -452,7 +452,8 @@
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "William Thomas Crofford": [
     {"e":"2023-north-america-wcq"},
@@ -609,7 +610,8 @@
   "David Maceira Lauranzon": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"remote-duel-ycs-february-2025"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Brandon Perry Sharp": [
     {"e":"2026-ycs-orlando","f":"Advanced"}

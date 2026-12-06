@@ -461,7 +461,8 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Daniel Francisco Nava Manzano": [
     {"e":"2022-ycs-guadalajara-mexico"}
@@ -649,11 +650,11 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
-  "Samuel A.": {
-    "as": "Samuel Arone Crescini Ramos Amaro"
-  },
   "Marcelo B.": {
     "as": "Marcelo Bruno"
+  },
+  "Samuel A.": {
+    "as": "Samuel Arone Crescini Ramos Amaro"
   },
   "Sean N.": {
     "as": "Sean Neon Nguyen"

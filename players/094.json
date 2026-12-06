@@ -420,7 +420,8 @@
     {"e":"2026-ycs-houston","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced","cut":"Top 8","deck":"Angelechy"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "rRamon Torres Ramirez": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}

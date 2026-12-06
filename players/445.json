@@ -480,7 +480,8 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Brandon Lee Cochran": [
     {"e":"2023-ycs-indianapolis"},
@@ -639,10 +640,10 @@
   "Derek M.": {
     "as": "Derek Charles Mead"
   },
-  "Samuel Y.": {
-    "as": "Samuel Siwon You"
-  },
   "Weijian F.": {
     "as": "Weijian Fang"
+  },
+  "Samuel Y.": {
+    "as": "Samuel Siwon You"
   }
 }

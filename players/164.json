@@ -596,7 +596,8 @@
   ],
   "Corbin Johnson": [
     {"e":"2025-12-rdycs-na"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Victor Manuel Gonzalez": [
     {"e":"2025-central-america-wcq"},
@@ -621,24 +622,25 @@
   ],
   "Nelson Daniel Vela": [
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Gustavo Reyes Rodriguez": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Gerardo G.": {
-    "as": "Gerardo Garza"
+  "Rich C.": {
+    "as": "Rich Cheng"
   },
   "Quoc H.": {
     "as": "Quoc Minh Huynh"
   },
-  "Rich C.": {
-    "as": "Rich Cheng"
-  },
-  "Jesus L.": {
-    "as": "Jesus Landeros Loera"
+  "Gerardo G.": {
+    "as": "Gerardo Garza"
   },
   "Marshall M.": {
     "as": "Marshall James Marengo"
+  },
+  "Jesus L.": {
+    "as": "Jesus Landeros Loera"
   }
 }

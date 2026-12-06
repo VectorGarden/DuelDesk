@@ -640,7 +640,8 @@
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "McLaren Snow Nelson": [
     {"e":"2026-north-america-wcq"}
@@ -669,10 +670,10 @@
   "Gabriel Netz": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
-  "Raleigh J.": {
-    "as": "Raleigh John Jungemann"
-  },
   "Deylan P.": {
     "as": "Deylan James Pitkin"
+  },
+  "Raleigh J.": {
+    "as": "Raleigh John Jungemann"
   }
 }

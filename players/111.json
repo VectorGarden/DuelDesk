@@ -383,7 +383,8 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Radiant Typhoon Sky Striker"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jack-Rory Steenkamer": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
@@ -474,7 +475,8 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jose Cristian Gonzalez Arinaga": [
     {"e":"2023-central-america-wcq"},

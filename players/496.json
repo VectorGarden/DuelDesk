@@ -350,7 +350,8 @@
   ],
   "Robby Curtis Cvejanovich": [
     {"e":"2022-remote-duel-ycs-north-america"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Daniel Fernando Perdomo Diaz": [
     {"e":"2022-ycs-bogota-colombia"},
@@ -524,7 +525,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Thiago Oyarzabal Teixeira Josino": [
     {"e":"2024-11-north-america-remote-duel-ycs","cut":"Top 32"},

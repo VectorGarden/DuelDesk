@@ -600,16 +600,17 @@
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Logan James Laight": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Alejandro Jose Rodriguez Loayza": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Leonard C.": {
-    "as": "Leonard Chun Yi Chu"
-  },
   "Kevin H.": {
     "as": "Kevin Hsu Ping Huang"
+  },
+  "Leonard C.": {
+    "as": "Leonard Chun Yi Chu"
   },
   "Colby T.": {
     "as": "Colby James Taylor"

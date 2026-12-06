@@ -328,7 +328,8 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jarrett Kaempfer": [
     {"e":"2019-03-atlanta-ga"}
@@ -623,10 +624,10 @@
   "Mauricio Edward Castañeda Celis": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Manuel S.": {
-    "as": "Manuel Alejandro Sagastizado"
-  },
   "Jaylen S.": {
     "as": "Jaylen Maurice Santos"
+  },
+  "Manuel S.": {
+    "as": "Manuel Alejandro Sagastizado"
   }
 }

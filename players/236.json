@@ -538,7 +538,8 @@
     {"e":"na-ygoc-2022"}
   ],
   "Jose Piceno Avila": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Stefano Memoli": [
     {"e":"wcs-2010","deck":"Infernity"}
@@ -546,11 +547,11 @@
   "Mitzy Ormeño Soria": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Ronald Y.": {
-    "as": "Ronald Do Young"
-  },
   "Emanuel R.": {
     "as": "Emanuel Ramirez"
+  },
+  "Ronald Y.": {
+    "as": "Ronald Do Young"
   },
   "Shaun M.": {
     "as": "Shaun Bruce McDonald"

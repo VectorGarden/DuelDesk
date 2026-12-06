@@ -468,7 +468,8 @@
     {"e":"2025-04-ycs-houston"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Fabio Salvatore": [
     {"e":"2025-05-ycs-providence"}
@@ -547,13 +548,13 @@
   "Fernando F.": {
     "as": "Fernando Maciel Ferreira"
   },
+  "Junlong W.": {
+    "as": "Junlong Wu"
+  },
   "Joseph V.": {
     "as": "Joseph Michael Vianello"
   },
   "Alejandro H.": {
     "as": "Alejandro Hernandez"
-  },
-  "Junlong W.": {
-    "as": "Junlong Wu"
   }
 }

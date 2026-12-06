@@ -303,7 +303,8 @@
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"remote-duel-ycs-january-2024","cut":"Final"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Daniel Isaac Ahumada Amarizca": [
     {"e":"2019-ycs-guadalajara"}
@@ -575,7 +576,8 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Jonathan Andrew Fowler": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Alvaro Yuzo Saldana Gutierrez": [
     {"e":"ycs-lima-peru-2023"}

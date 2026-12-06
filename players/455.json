@@ -593,12 +593,13 @@
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "David Rockenschaub": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
-  "Eva P.": {
-    "as": "Eva Jolene Padilla"
-  },
   "Dustin L.": {
     "as": "Dustin Leonhardt"
+  },
+  "Eva P.": {
+    "as": "Eva Jolene Padilla"
   }
 }

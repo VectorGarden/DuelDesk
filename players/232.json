@@ -521,7 +521,8 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Justin Christopher Rhinehart": [
     {"e":"2023-north-america-remote-duel-ycs"}
@@ -621,7 +622,8 @@
   "Alex Paul Scirpo": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Bryan Jose Mora": [
     {"e":"2025-central-america-wcq"}

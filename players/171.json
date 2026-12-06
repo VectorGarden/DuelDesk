@@ -453,7 +453,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Guilherme Caruso Torres": [
     {"e":"2022-ycs-rio-de-janeiro"},
@@ -625,12 +626,13 @@
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Usman Mannan": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
-  "Enrique B.": {
-    "as": "Enrique Balvastro"
-  },
   "Alan W.": {
     "as": "Alan Lechao Wang"
+  },
+  "Enrique B.": {
+    "as": "Enrique Balvastro"
   }
 }

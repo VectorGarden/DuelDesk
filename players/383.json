@@ -313,7 +313,8 @@
   "Zach Thomas LaVine": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
     {"e":"2024-ycs-indianapolis"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Marcus Taylor Brink": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
@@ -517,16 +518,17 @@
     {"e":"remote-duel-ycs-february-2025"}
   ],
   "Keanu Kane Vargas": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Hugo Daniel Gutarra Sanabria": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Denis N.": {
-    "as": "Denis Nadas"
-  },
   "Alisson S.": {
     "as": "Alisson Lucio Januario da Silva"
+  },
+  "Denis N.": {
+    "as": "Denis Nadas"
   },
   "Ashik N.": {
     "as": "Ashik Mohammed Najib"

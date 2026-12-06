@@ -205,7 +205,8 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Mitchell Anthony Malfitano": [
     {"e":"2017-ycs-dallas"},
@@ -556,13 +557,13 @@
   "Roger V.": {
     "as": "Roger Ricardo Visentin"
   },
+  "Anthony X.": {
+    "as": "Anthony Xu"
+  },
   "Llewelyn S.": {
     "as": "Llewelyn Richard Slone"
   },
   "Fayzaan N.": {
     "as": "Fayzaan Mohammed Naeem"
-  },
-  "Anthony X.": {
-    "as": "Anthony Xu"
   }
 }

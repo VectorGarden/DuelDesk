@@ -418,7 +418,8 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Chad for a Dub": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -527,11 +528,11 @@
   "Leandro Alexander Lopez Tito": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Kenyon A.": {
-    "as": "Kenyon Christopher Allan"
-  },
   "Micah B.": {
     "as": "Micah John Brault"
+  },
+  "Kenyon A.": {
+    "as": "Kenyon Christopher Allan"
   },
   "Samuel J.": {
     "as": "Samuel Joseph Johanson Jr."

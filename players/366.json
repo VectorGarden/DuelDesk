@@ -159,7 +159,8 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "John Joesph Melissari III": [
     {"e":"2014-north-american-wcq"}
@@ -737,30 +738,31 @@
     {"e":"remote-duel-ycs-january-2024"}
   ],
   "Xavier Palmer Zielonka": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Rodrigo Herrera Centurion": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Julio G.": {
-    "as": "Julio Gomes"
-  },
   "Diego H.": {
     "as": "Diego Henrique"
   },
-  "Demario J.": {
-    "as": "Demario Montae Jester"
-  },
-  "Leo F.": {
-    "as": "Leo Feria"
+  "Julio G.": {
+    "as": "Julio Gomes"
   },
   "Aidan C.": {
     "as": "Aidan Alexander Clarke"
   },
-  "Brady S.": {
-    "as": "Brady James Stockdale"
+  "Leo F.": {
+    "as": "Leo Feria"
+  },
+  "Demario J.": {
+    "as": "Demario Montae Jester"
   },
   "Rico E.": {
     "as": "Rico Carlos Eichelberger"
+  },
+  "Brady S.": {
+    "as": "Brady James Stockdale"
   }
 }

@@ -541,9 +541,11 @@
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Luis Alejandro Reyes Soria": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Joshua Zachary Smith": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ]
 }

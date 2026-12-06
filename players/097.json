@@ -559,7 +559,8 @@
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Andy Jovany Hernandez": [
     {"e":"2024-12-ycs-anaheim"}
@@ -665,11 +666,11 @@
   "Mitchell M.": {
     "as": "Mitchell Ryan Martin"
   },
-  "Evan P.": {
-    "as": "Evan Ponce"
-  },
   "Duncan B.": {
     "as": "Duncan Alexander Bruce"
+  },
+  "Evan P.": {
+    "as": "Evan Ponce"
   },
   "Mavrick B.": {
     "as": "Mavrick Michael Bartle"

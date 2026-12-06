@@ -45,7 +45,8 @@
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Dominic Eduardo Couch": [
     {"e":"2014-north-american-wcq","f":"Dragon Duel"},
@@ -580,7 +581,8 @@
     {"e":"2024-ycs-raleigh"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jonathan Leon Salvatierra": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"}
@@ -710,11 +712,11 @@
   "Aldrin Alarcon Garcia": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "George S.": {
-    "as": "George Lucas Sacco"
-  },
   "Corbin D.": {
     "as": "Corbin Paul Diez"
+  },
+  "George S.": {
+    "as": "George Lucas Sacco"
   },
   "Isaiah B.": {
     "as": "Isaiah Jeffrey Burgess"

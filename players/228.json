@@ -447,7 +447,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Carlos Fernando Ramirez Solorzano": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
@@ -787,10 +788,10 @@
   "Jose Miguel Lara Galdos": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Blake S.": {
-    "as": "Blake Michael Sepe"
-  },
   "Amit D.": {
     "as": "Amit Singh Deol"
+  },
+  "Blake S.": {
+    "as": "Blake Michael Sepe"
   }
 }

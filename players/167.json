@@ -138,7 +138,8 @@
     {"e":"2023-north-america-wcq"},
     {"e":"2024-ycs-indianapolis"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Felix Walter Ventura Quispe": [
     {"e":"2017-uds-invitational-lima-peru"}
@@ -537,7 +538,8 @@
     {"e":"na-ygoc-2022"}
   ],
   "Kurt Aujero Anderson": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Ryohei Kobayashi": [
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Top 8","deck":"Kewl Tune"}

@@ -159,7 +159,8 @@
     {"e":"2025-south-america-wcq"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced","won":true,"cut":"Final"},
     {"e":"2026-ycs-cartagena-colombia"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Joel Luis Brito": [
     {"e":"2016-north-american-wcq"},

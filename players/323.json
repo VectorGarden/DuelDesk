@@ -431,7 +431,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jimmy Hernan Ortuno Flores": [
     {"e":"2022-ycs-rio-de-janeiro"}
@@ -563,7 +564,8 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Brandon Stanley White": [
     {"e":"2026-08-quebec","f":"Advanced"}
@@ -580,11 +582,11 @@
   "Nathan Matthew Lahman": [
     {"e":"na-ygoc-2022"}
   ],
-  "Ronald B.": {
-    "as": "Ronald Steven Barrows"
-  },
   "Salvador N.": {
     "as": "Salvador Angel September Navarro"
+  },
+  "Ronald B.": {
+    "as": "Ronald Steven Barrows"
   },
   "Caleb B.": {
     "as": "Caleb James Becker"

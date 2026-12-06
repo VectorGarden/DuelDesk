@@ -445,7 +445,8 @@
   ],
   "Koulio Grigoriadis": [
     {"e":"2024-11-north-america-remote-duel-ycs"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "John Gordon McArthur": [
     {"e":"2024-north-america-wcq"},
@@ -576,13 +577,13 @@
   "Artur S.": {
     "as": "Artur Silva Santos"
   },
+  "Miguel G.": {
+    "as": "Miguel Angel Gutierrez"
+  },
   "Braedon H.": {
     "as": "Braedon Dale Hooker"
   },
   "Wenbo G.": {
     "as": "Wenbo Gao"
-  },
-  "Miguel G.": {
-    "as": "Miguel Angel Gutierrez"
   }
 }

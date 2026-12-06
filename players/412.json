@@ -504,7 +504,8 @@
     {"e":"na-ygoc-2022"},
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Geronimo Galadiel Mosqueta Rojas": [
     {"e":"2022-latin-america-remote-duel-ycs"},

@@ -288,7 +288,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced","cut":"Top 8","deck":"Angelechy"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Daniel Isaac Ross": [
     {"e":"2017-ycs-pittsburgh"}
@@ -565,7 +566,8 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Ricardo Mario Geigel": [
     {"e":"2024-ycs-raleigh"},

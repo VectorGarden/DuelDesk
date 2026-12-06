@@ -248,7 +248,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Xarles Torrin Tompkins": [
     {"e":"2017-north-american-wcq"}
@@ -734,19 +735,20 @@
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Harvinder Singh Hahar": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "wins Luk Chi Hang": [
     {"e":"wcs-2010","deck":"Quickdraw Dandywarrior"}
   ],
+  "Marlon S.": {
+    "as": "Marlon Elgardo Salazar"
+  },
   "Jason B.": {
     "as": "Jason Willard Bai"
   },
   "Gabriel H.": {
     "as": "Gabriel Devonte Headley"
-  },
-  "Marlon S.": {
-    "as": "Marlon Elgardo Salazar"
   },
   "Sebastian G.": {
     "as": "Sebastian Andres Guerra"

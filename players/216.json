@@ -91,7 +91,8 @@
     {"e":"2022-ycs-minneapolis"},
     {"e":"2022-ycs-niagara-falls"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Joseph Donald Terhune": [
     {"e":"2013-north-american-wcq"},
@@ -673,13 +674,13 @@
   "Jonathan S.": {
     "as": "Jonathan Thomas Smith"
   },
+  "Cameron B.": {
+    "as": "Cameron Michael Bernard"
+  },
   "Joseph O.": {
     "as": "Joseph Anthony Oblena"
   },
   "Hursh J.": {
     "as": "Hursh Raj Jha"
-  },
-  "Cameron B.": {
-    "as": "Cameron Michael Bernard"
   }
 }

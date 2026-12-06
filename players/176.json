@@ -458,7 +458,8 @@
     {"e":"2024-ycs-raleigh"},
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Qiyang Cai": [
     {"e":"2023-ycs-vancouver"}

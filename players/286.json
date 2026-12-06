@@ -349,7 +349,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Matheus Coelho De Moura Ribeiro": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -563,10 +564,10 @@
   "Gauge B.": {
     "as": "Gauge Brand Baxter"
   },
-  "Mikaylah K.": {
-    "as": "Mikaylah Anne Krebbs"
-  },
   "Alexander A.": {
     "as": "Alexander Joshua Aviles"
+  },
+  "Mikaylah K.": {
+    "as": "Mikaylah Anne Krebbs"
   }
 }

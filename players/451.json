@@ -222,7 +222,8 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Shane Patrick McCartney": [
     {"e":"2016-ycs-providence-rhode-island"},
@@ -703,11 +704,11 @@
   "Anthony J.": {
     "as": "Anthony Isaiah Jones"
   },
-  "Connor M.": {
-    "as": "Connor R. Maguire"
-  },
   "Taj A.": {
     "as": "Taj Eugene Allen"
+  },
+  "Connor M.": {
+    "as": "Connor R. Maguire"
   },
   "Devon F.": {
     "as": "Devon Wayne Filos"

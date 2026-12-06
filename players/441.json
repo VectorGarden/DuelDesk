@@ -103,7 +103,8 @@
     {"e":"2026-05-ycs-columbus","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Kyle Wayne Oliver": [
     {"e":"2015-150th-ycs-in-columbus"}
@@ -441,7 +442,8 @@
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "John Thomas McVey": [
     {"e":"202205-ycs-hartford-ct"},
@@ -543,7 +545,8 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Ronaldo Condori Vargas": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"}

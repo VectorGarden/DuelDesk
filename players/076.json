@@ -213,7 +213,8 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Shadhursen Puvanendra": [
     {"e":"2017-north-american-wcq"},
@@ -623,13 +624,13 @@
   "Cheng Yu": {
     "as": "Cheng H. Yu"
   },
-  "Eulises E.": {
-    "as": "Eulises Natanael Esquivel"
+  "Nigel N.": {
+    "as": "Nigel Nie"
   },
   "Ed A.": {
     "as": "Ed Elton Devera Acepcion"
   },
-  "Nigel N.": {
-    "as": "Nigel Nie"
+  "Eulises E.": {
+    "as": "Eulises Natanael Esquivel"
   }
 }

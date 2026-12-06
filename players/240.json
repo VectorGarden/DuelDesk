@@ -525,13 +525,14 @@
     {"e":"remote-duel-ycs-february-2025"}
   ],
   "Cody Ryan Hipsher": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
-  "Peyton B.": {
-    "as": "Peyton Matthew Brown"
-  },
   "Derek F.": {
     "as": "Derek DeAndre Freeman"
+  },
+  "Peyton B.": {
+    "as": "Peyton Matthew Brown"
   },
   "Kyle A.": {
     "as": "Kyle Jacob Belmonte Abellada"

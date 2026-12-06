@@ -262,7 +262,8 @@
     {"e":"2019-ycs-quito-ecuador"},
     {"e":"2023-250th-ycs-in-bogota-colombia","cut":"Top 32"},
     {"e":"2026-south-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Stephen Cristopher Doman": [
     {"e":"2017-uds-invitational-trinidad-and-tobago"}
@@ -625,7 +626,8 @@
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Carlos Samuel Gallardo": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
@@ -678,17 +680,17 @@
   "Carlos Andres Cruz del Aguila": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Gage H.": {
-    "as": "Gage Wilson Hopper"
-  },
   "Pablo M.": {
     "as": "Pablo Maldonado"
+  },
+  "Jonah C.": {
+    "as": "Jonah Ryan Crader"
   },
   "Markus J.": {
     "as": "Markus Aliu Levi John"
   },
-  "Jonah C.": {
-    "as": "Jonah Ryan Crader"
+  "Gage H.": {
+    "as": "Gage Wilson Hopper"
   },
   "Yacine S.": {
     "as": "Yacine Sahli"

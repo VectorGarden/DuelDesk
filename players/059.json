@@ -218,7 +218,8 @@
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-04-team-ycs-las-vegas","deck":"Lunalight"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Nolan Pearce Radke": [
     {"e":"2018-north-america-wcq"}
@@ -339,7 +340,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Joey M. McNatt": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -495,10 +497,12 @@
     {"e":"na-ygoc-2022"}
   ],
   "Hashim Mustafa": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Abimael Gonzalez Lopez": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Caio F.": {
     "as": "Caio Vitor Ferruci"

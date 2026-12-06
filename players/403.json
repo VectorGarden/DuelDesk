@@ -430,7 +430,8 @@
     {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"2024-north-america-wcq"},
     {"e":"2025-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Samuel Bryon Smiley": [
     {"e":"2024-north-america-wcq"},
@@ -462,7 +463,8 @@
     {"e":"2026-ycs-guatemala-city-guatemala"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jaime Jose Sequeira Salazar": [
     {"e":"2025-central-america-wcq"}
@@ -471,7 +473,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Josue Benjamin Hernandez portillo": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"},
@@ -531,11 +534,11 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
-  "Jiahao L.": {
-    "as": "Jiahao Liu"
-  },
   "Jingyang G.": {
     "as": "Jingyang Guo"
+  },
+  "Jiahao L.": {
+    "as": "Jiahao Liu"
   },
   "Mateo G.": {
     "as": "Mateo Edward Gulick"

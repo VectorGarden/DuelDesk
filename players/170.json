@@ -659,7 +659,8 @@
     {"e":"na-ygoc-2022"}
   ],
   "David Nan": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Francisco Osorio": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
@@ -667,11 +668,11 @@
   "Marshaun Lugo": {
     "as": "Marshaun J. Lugo"
   },
-  "Cortney M.": {
-    "as": "Cortney Jamaal David Mattson"
-  },
   "Esteban S.": {
     "as": "Esteban Andres Sanchez"
+  },
+  "Cortney M.": {
+    "as": "Cortney Jamaal David Mattson"
   },
   "Pathum M.": {
     "as": "Pathum Weerabandara Madigapola"

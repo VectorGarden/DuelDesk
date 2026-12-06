@@ -323,7 +323,8 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Lazaro Antonio Fernandez Balladares Jr.": [
     {"e":"201711-san-diego-ca"},
@@ -668,11 +669,11 @@
   "Carson C.": {
     "as": "Carson Joseph Cichocki"
   },
-  "Marko K.": {
-    "as": "Marko Kovacevic"
-  },
   "Peter C.": {
     "as": "Peter Man Chun Chung"
+  },
+  "Marko K.": {
+    "as": "Marko Kovacevic"
   },
   "Yiming H.": {
     "as": "Yiming Huang"

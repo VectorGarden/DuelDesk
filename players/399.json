@@ -122,7 +122,8 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Julian Murad": [
     {"e":"2016-ycs-toronto"}
@@ -507,10 +508,10 @@
   "Stephen Roach": {
     "as": "Stephen D. Roach"
   },
-  "Luke M.": {
-    "as": "Luke Michael Monte"
-  },
   "Edward T.": {
     "as": "Edward Walter Toussaint"
+  },
+  "Luke M.": {
+    "as": "Luke Michael Monte"
   }
 }

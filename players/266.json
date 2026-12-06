@@ -503,7 +503,8 @@
   "John Anthony Kinlock": [
     {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"2025-12-rdycs-na"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Erick Ramses Duran Cabrera": [
     {"e":"2024-central-america-wcq"},
@@ -633,11 +634,11 @@
   "Carlos Alberto Lopez Juanchaya": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Angelo S.": {
-    "as": "Angelo Pantig Sibal"
-  },
   "Yichong S.": {
     "as": "Yichong Shen"
+  },
+  "Angelo S.": {
+    "as": "Angelo Pantig Sibal"
   },
   "Nathan C.": {
     "as": "Nathan Tyler Christensen"

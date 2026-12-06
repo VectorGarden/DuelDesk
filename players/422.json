@@ -516,7 +516,8 @@
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Amet Jassil Monegro Munoz": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Nicholas Huynh": {
     "as": "Nicholas P. Huynh"
@@ -524,11 +525,11 @@
   "Hudson V.": {
     "as": "Hudson Fernandes Viana"
   },
-  "Jenna D.": {
-    "as": "Jenna Eliabeth Daroszewski"
-  },
   "Steven O.": {
     "as": "Steven Osorio"
+  },
+  "Jenna D.": {
+    "as": "Jenna Eliabeth Daroszewski"
   },
   "Soham T.": {
     "as": "Soham Mandar Tamhane"

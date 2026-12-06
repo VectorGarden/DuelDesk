@@ -194,7 +194,8 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Lunalight"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jefferson Davis Dulaney": [
     {"e":"201611-anaheim-ca"}

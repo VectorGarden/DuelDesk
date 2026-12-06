@@ -174,7 +174,8 @@
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Thomas Vasilis Camburako": [
     {"e":"2015-north-american-wcq"},
@@ -612,10 +613,10 @@
   "Hung Luu": {
     "as": "Hung G. Luu"
   },
-  "Julien L.": {
-    "as": "Julien Lin"
-  },
   "Manuel R.": {
     "as": "Manuel Antonio Rodriguez"
+  },
+  "Julien L.": {
+    "as": "Julien Lin"
   }
 }

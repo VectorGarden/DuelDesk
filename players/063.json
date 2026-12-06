@@ -457,7 +457,8 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"remote-duel-ycs-february-2025","cut":"Top 16"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Collin Walter Wayne": [
     {"e":"2023-north-america-remote-duel-ycs"},

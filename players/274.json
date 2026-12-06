@@ -405,7 +405,8 @@
     {"e":"2022-02-north-america-remote-duel-ycs"},
     {"e":"2022-january-remote-duel-ycs"},
     {"e":"2022-remote-duel-ycs-north-america"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Luis Eduardo Villalobos Alcaraz": [
     {"e":"2022-11-ycs-pasadena"},
@@ -656,10 +657,10 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
   ],
-  "Bill T.": {
-    "as": "Bill Andrew Catacutan Teves"
-  },
   "Jeremy G.": {
     "as": "Jeremy Ryan Glassman"
+  },
+  "Bill T.": {
+    "as": "Bill Andrew Catacutan Teves"
   }
 }

@@ -513,7 +513,8 @@
   "Fernando Javier Martinez": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Leonardo Nieto Nieto": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"}
@@ -529,7 +530,8 @@
   ],
   "Jonathan Adam Mahran": [
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Ethan Garret Belcher": [
     {"e":"na-ygoc-2022"}

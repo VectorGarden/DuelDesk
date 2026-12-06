@@ -527,7 +527,8 @@
     {"e":"remote-duel-ycs-january-2024"}
   ],
   "Robert Jiang": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "wins Vincent Paglia": [
     {"e":"wcs-2010","deck":"Blackwings"}

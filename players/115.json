@@ -306,7 +306,8 @@
     {"e":"2023-ycs-santa-cruz-de-la-sierra"},
     {"e":"2026-team-ycs-la-paz-bolivia"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Juan Bautista Burgos": [
     {"e":"2022-latin-america-remote-duel-ycs"},
@@ -493,7 +494,8 @@
   "Miguel Angel July Castaneda": [
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2025-12-rdycs-na"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Florian Pericat Pericat": [
     {"e":"2025-10-ycs-anaheim"}
@@ -566,10 +568,10 @@
   "Joshua Joseph Distura": {
     "as": "Joshua Joseph Z. Distura"
   },
-  "Gustavo C.": {
-    "as": "Gustavo Vilella Maia do Carmo"
-  },
   "Jadson S.": {
     "as": "Jadson Dos Santos"
+  },
+  "Gustavo C.": {
+    "as": "Gustavo Vilella Maia do Carmo"
   }
 }

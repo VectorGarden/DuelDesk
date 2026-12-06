@@ -480,7 +480,8 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Dilan Leonardo Mendieta Barrios": [
     {"e":"2026-team-ycs-la-paz-bolivia"}

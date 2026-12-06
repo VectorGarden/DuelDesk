@@ -583,7 +583,8 @@
   "Francisco Jose Franco Jr.": [
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Cameron Arthur Chenoweth": [
     {"e":"2026-02-300th-na","f":"Advanced"}
@@ -606,10 +607,10 @@
   "Omar Ceja": {
     "as": "Omar A. Ceja"
   },
-  "Yuwei P.": {
-    "as": "Yuwei Peng"
-  },
   "Jesse S.": {
     "as": "Jesse Simnegar"
+  },
+  "Yuwei P.": {
+    "as": "Yuwei Peng"
   }
 }

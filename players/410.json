@@ -535,7 +535,8 @@
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Gerome Richard Antolin": [
     {"e":"2024-10-ycs-niagara-falls"}

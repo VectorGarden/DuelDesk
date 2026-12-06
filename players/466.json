@@ -59,7 +59,8 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Ivan Bernal Castillo": [
     {"e":"2014-ycs-mexico-d-f"},
@@ -508,7 +509,8 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Cole August Kahrhoff": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Alexandre L.": {
     "as": "Alexandre Lebel"
@@ -516,10 +518,10 @@
   "Owen L.": {
     "as": "Owen Quentin Love"
   },
-  "Jensen S.": {
-    "as": "Jensen Ciara Smillie"
-  },
   "Alex R.": {
     "as": "Alex Bryan Ramirez"
+  },
+  "Jensen S.": {
+    "as": "Jensen Ciara Smillie"
   }
 }

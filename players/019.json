@@ -388,7 +388,8 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Mustafa E.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -521,14 +522,14 @@
   "Kristofer M.": {
     "as": "Kristofer Allen MacNeal"
   },
-  "Zachary P.": {
-    "as": "Zachary Alexander Patterson"
-  },
   "Oscar V.": {
     "as": "Oscar Uriel Velez"
   },
   "Angelique R.": {
     "as": "Angelique Nicole Rivera"
+  },
+  "Zachary P.": {
+    "as": "Zachary Alexander Patterson"
   },
   "Kade S.": {
     "as": "Kade Mikel Stanley"

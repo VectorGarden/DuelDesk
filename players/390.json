@@ -528,7 +528,8 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Glenn David Stadig": [
     {"e":"2024-ycs-raleigh"}
@@ -619,7 +620,8 @@
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
   "Jalen Duralle Pinkston": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Stephany Michell Alvarez Castro": [
     {"e":"ycs-lima-peru-2023"}

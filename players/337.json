@@ -484,7 +484,8 @@
     {"e":"2026-ycs-houston","f":"Advanced","cut":"Top 8","deck":"Light and Darkness Ritual"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Winston Martinez": [
     {"e":"2024-team-ycs-san-jose-costa-rica"}

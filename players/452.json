@@ -493,7 +493,8 @@
   "Daniel M Wirtu": [
     {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"2025-12-rdycs-na"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Martin Lopez Guzman": [
     {"e":"2024-central-america-wcq"},
@@ -502,7 +503,8 @@
   "Colbey William Jewell": [
     {"e":"2024-north-america-wcq"},
     {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Taylor D Tobias": [
     {"e":"2024-north-america-wcq"}
@@ -615,11 +617,11 @@
   "Rafael C.": {
     "as": "Rafael Andres Fernando Hernandez Canales"
   },
-  "Zhufeng L.": {
-    "as": "Zhufeng Liu"
-  },
   "Christopher Y.": {
     "as": "Christopher Henry Yu"
+  },
+  "Zhufeng L.": {
+    "as": "Zhufeng Liu"
   },
   "Dawson B.": {
     "as": "Dawson Kristopher Boger"

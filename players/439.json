@@ -87,7 +87,8 @@
     {"e":"2026-ycs-houston","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Hector Hugo Luna Vargas": [
     {"e":"2014-ycs-mexico-d-f"}
@@ -562,7 +563,8 @@
   ],
   "Elvi Marcial Medrano": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Nathan Ryan Cecil": [
     {"e":"2026-north-america-wcq"}

@@ -647,7 +647,8 @@
   "Michael Tesfa Berhane": [
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Tristan Scott Michael Keutmann": [
     {"e":"2025-north-america-wcq"},
@@ -709,10 +710,10 @@
   "Marcelo Victor Batista da Silva": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
-  "Komyar M.": {
-    "as": "Komyar Moghadam"
-  },
   "Oscar B.": {
     "as": "Oscar Armando Brambila"
+  },
+  "Komyar M.": {
+    "as": "Komyar Moghadam"
   }
 }

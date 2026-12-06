@@ -84,7 +84,8 @@
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "John Michael Williams": [
     {"e":"2014-ycs-toronto"},

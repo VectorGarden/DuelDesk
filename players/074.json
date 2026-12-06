@@ -497,7 +497,8 @@
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Austin Raines Thrasher": [
     {"e":"2025-05-ycs-providence"}
@@ -592,10 +593,10 @@
   "Travis U.": {
     "as": "Travis David Ulsh"
   },
-  "Adam F.": {
-    "as": "Adam P. Faulk"
-  },
   "Isaac O.": {
     "as": "Isaac Ryan Olson"
+  },
+  "Adam F.": {
+    "as": "Adam P. Faulk"
   }
 }

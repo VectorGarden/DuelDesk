@@ -277,7 +277,8 @@
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "David Paul Slemc": [
     {"e":"2019-north-america-wcq"},
@@ -442,7 +443,8 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Aguirre – Gomez – Garcia": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -574,11 +576,11 @@
   "Israel Tonatiuh Flores Hernandez": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
-  "Zhen L.": {
-    "as": "Zhen Hao Lee"
-  },
   "Rennard W.": {
     "as": "Rennard Renfred Whitehead"
+  },
+  "Zhen L.": {
+    "as": "Zhen Hao Lee"
   },
   "Tristan F.": {
     "as": "Tristan Aric Franz"

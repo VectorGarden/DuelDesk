@@ -190,7 +190,8 @@
     {"e":"2016-north-american-wcq"},
     {"e":"2017-ycs-atlanta"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Matthew Michael Drewis": [
     {"e":"2016-north-american-wcq"}
@@ -566,7 +567,8 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Josean Torres": [
     {"e":"2025-02-ycs-orlando"}
@@ -659,10 +661,10 @@
   "Kyler S.": {
     "as": "Kyler J. Spiwak"
   },
-  "Dawson S.": {
-    "as": "Dawson James Schawang"
-  },
   "Julio V.": {
     "as": "Julio Cesar Valente"
+  },
+  "Dawson S.": {
+    "as": "Dawson James Schawang"
   }
 }

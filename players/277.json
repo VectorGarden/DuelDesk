@@ -480,7 +480,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Frank Xavier Alanis": [
     {"e":"2024-12-ycs-anaheim"},
@@ -505,7 +506,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Ernesto Carpio Garcia": [
     {"e":"2024-south-america-wcq"}
@@ -603,14 +605,14 @@
   "Ali Yassine": {
     "as": "Ali A. Yassine"
   },
+  "Bo K.": {
+    "as": "Bo De Kok"
+  },
   "Eliott C.": {
     "as": "Eliott Jesus Campa"
   },
   "Gabriella G.": {
     "as": "Gabriella Elise Gillett"
-  },
-  "Bo K.": {
-    "as": "Bo De Kok"
   },
   "Jonnatan L.": {
     "as": "Jonnatan Alexis Lopez"

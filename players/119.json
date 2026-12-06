@@ -478,7 +478,8 @@
     {"e":"2026-ycs-cartagena-colombia"}
   ],
   "Finn Douglas Anders": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jose Santiago": [
     {"e":"yu-gi-oh-tcg-world-championship-2024","cut":"Top 4","deck":"Fiendsmith Snake-Eye"}
@@ -492,13 +493,13 @@
   "Lucas J.": {
     "as": "Lucas James Johnson"
   },
-  "Andrew T.": {
-    "as": "Andrew Tien Thien Tran"
-  },
   "Pierre B.": {
     "as": "Pierre Burgals"
   },
   "Ryan S.": {
     "as": "Ryan Edward Soesbe"
+  },
+  "Andrew T.": {
+    "as": "Andrew Tien Thien Tran"
   }
 }

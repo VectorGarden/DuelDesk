@@ -327,7 +327,8 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Nicholas Michael Destories": [
     {"e":"2018-north-america-wcq"}
@@ -616,13 +617,13 @@
   "Yang V.": {
     "as": "Yang Vang"
   },
-  "Tyler E.": {
-    "as": "Tyler Makoto Endo"
-  },
   "Xinwei T.": {
     "as": "Xinwei Tang"
   },
   "Sean R.": {
     "as": "Sean Austin Royster"
+  },
+  "Tyler E.": {
+    "as": "Tyler Makoto Endo"
   }
 }

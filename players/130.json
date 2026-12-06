@@ -520,7 +520,8 @@
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Luis Abraham Rosas Barajas": [
     {"e":"2024-10-cancun-mexico"}
@@ -638,7 +639,8 @@
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Srdjan Mihajlovic": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Daniel E.": {
     "as": "Daniel Christopher Evans"

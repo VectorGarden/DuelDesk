@@ -351,7 +351,8 @@
     {"e":"2019-north-america-wcq"},
     {"e":"2023-north-america-remote-duel-ycs"},
     {"e":"2026-04-team-ycs-las-vegas"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Anthony Fabricio Quito Cruz": [
     {"e":"2019-team-ycs-lima-peru"},

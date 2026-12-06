@@ -53,7 +53,8 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Colten M. McLaughlin": [
     {"e":"2013-north-american-wcq"}
@@ -534,7 +535,8 @@
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"remote-duel-ycs-january-2024"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Paul David Strong": [
     {"e":"2024-ycs-indianapolis"},
@@ -604,10 +606,10 @@
   "Jiahuang W.": {
     "as": "Jiahuang Wu"
   },
-  "Al E.": {
-    "as": "Al Yasah Campiao Esmael"
-  },
   "Runyu G.": {
     "as": "Runyu Gao"
+  },
+  "Al E.": {
+    "as": "Al Yasah Campiao Esmael"
   }
 }

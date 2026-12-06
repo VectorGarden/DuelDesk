@@ -454,7 +454,8 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Luigui Daniel Caballero": [
     {"e":"2024-central-america-wcq"}
@@ -474,7 +475,8 @@
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Gabriel Martin Jara Estrella": [
     {"e":"2024-south-america-wcq"},
@@ -598,11 +600,11 @@
   "Koby N.": {
     "as": "Koby Quang Huy Ngo"
   },
-  "Guillermo S.": {
-    "as": "Guillermo Eder Sotelo"
-  },
   "Cody E.": {
     "as": "Cody Thomas Evans"
+  },
+  "Guillermo S.": {
+    "as": "Guillermo Eder Sotelo"
   },
   "Anmol S.": {
     "as": "Anmol Ram Sharma"

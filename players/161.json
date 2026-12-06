@@ -444,7 +444,8 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Brian Ho": [
     {"e":"2024-12-ycs-anaheim"}
@@ -575,10 +576,10 @@
   "Victor Sanchez Torres": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Benjamin N.": {
-    "as": "Benjamin Franklin Nevel"
-  },
   "Dawson G.": {
     "as": "Dawson Maxwell Graves"
+  },
+  "Benjamin N.": {
+    "as": "Benjamin Franklin Nevel"
   }
 }

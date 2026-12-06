@@ -135,6 +135,7 @@
     {"e":"remote-duel-ycs-january-2026","cut":"Top 8"},
     {"e":"uds-2016-elsalvador","cut":"Top 8","deck":"Metalfoes"},
     {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"wcq-2016-mexico"}
   ],
   "Markeese Jaray Chappell": [
@@ -422,7 +423,8 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Grady Aaron Turner": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -579,13 +581,13 @@
   "Daniel Saleme Vila": {
     "as": "Daniel I Saleme Vila"
   },
-  "Stephen M.": {
-    "as": "Stephen Neil Muldoon Marquez"
-  },
   "Matthew M.": {
     "as": "Matthew Mace McKinney"
   },
   "Bradlly K.": {
     "as": "Bradlly James Keierleber"
+  },
+  "Stephen M.": {
+    "as": "Stephen Neil Muldoon Marquez"
   }
 }

@@ -172,7 +172,8 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Joel Belman Jr.": [
     {"e":"2016-ycs-houston-texas"}
@@ -537,16 +538,16 @@
   "Edgar Joaquin Rios Ruiz": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
-  "Kyle C.": {
-    "as": "Kyle Reece Crofoot"
-  },
   "Kethya K.": {
     "as": "Kethya Kas"
   },
-  "Noah C.": {
-    "as": "Noah Cervantes"
+  "Kyle C.": {
+    "as": "Kyle Reece Crofoot"
   },
   "Maciej M.": {
     "as": "Maciej Jan Michalec"
+  },
+  "Noah C.": {
+    "as": "Noah Cervantes"
   }
 }

@@ -662,15 +662,16 @@
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Kaan Ege Kavukcuoglu": [
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jose Eduardo Coria Ramirez": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Edmund B.": {
-    "as": "Edmund Philip Beltran"
-  },
   "Ruben R.": {
     "as": "Ruben Ilai Rodriguez"
+  },
+  "Edmund B.": {
+    "as": "Edmund Philip Beltran"
   }
 }

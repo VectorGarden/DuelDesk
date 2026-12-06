@@ -449,7 +449,8 @@
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2024-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Nachman Yeshiya Haim Ominsky": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -584,7 +585,8 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "William Gabriel Borba Cabrera": [
     {"e":"2025-ycs-buenos-aires-argentina"}

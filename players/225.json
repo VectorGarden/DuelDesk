@@ -412,7 +412,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"}
+    {"e":"vip-qualifier","f":"Advanced"},
+    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Hugo Isaac Lozano Covarrubias": [
     {"e":"2024-central-america-wcq"}
