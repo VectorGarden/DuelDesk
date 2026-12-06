@@ -1,16 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Duel Desk — 2026 North and Latin America RDYCS</title>
+    <title>Duel Desk — 2026 North and Latin America RDYCS Genesys Standings after Round 7</title>
     <link>https://dueldesk.reizu.dev/</link>
     <atom:link href="https://dueldesk.reizu.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Round-by-round coverage of Yu-Gi-Oh! TCG events, indexed from Konami&#x27;s official event coverage. Every item links to the original post. Not affiliated with or endorsed by Konami.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:55:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:06:41 +0000</lastBuildDate>
     <generator>Duel Desk</generator>
     <copyright>Coverage is Konami&#x27;s. This feed indexes and links to it and claims no rights in it.</copyright>
     <item>
-      <title>2026 North and Latin America RDYCS: Advance Standings after Round 6</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: Final</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-7-final/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-7-final/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Genesys</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 06 Dec 2026 05:06:41 +0000</pubDate>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Standings after Round 8</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-8/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-8/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 06 Dec 2026 05:03:37 +0000</pubDate>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Round 8 Top Table Deck Types</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-8-top-table-deck-types/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-8-top-table-deck-types/</guid>
+      <category>Deck profile</category>
+      <category domain="kind">deck</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 06 Dec 2026 03:20:40 +0000</pubDate>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Standings after Round 7</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-7/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-7/</guid>
+      <category>Standings</category>
+      <category domain="kind">standings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 06 Dec 2026 03:16:09 +0000</pubDate>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advanced Round 8 Pairings</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-8-pairings/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-8-pairings/</guid>
+      <category>Pairings</category>
+      <category domain="kind">pairings</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 06 Dec 2026 03:15:14 +0000</pubDate>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Round 7 Top Table Deck Types</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-7-top-table-deck-types/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-7-top-table-deck-types/</guid>
+      <category>Deck profile</category>
+      <category domain="kind">deck</category>
+      <category domain="format">Advanced</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Sun, 06 Dec 2026 02:01:52 +0000</pubDate>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
+    </item>
+    <item>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Standings after Round 6</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-6/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-6/</guid>
       <category>Standings</category>
@@ -18,10 +84,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 01:55:47 +0000</pubDate>
-      <description>Standings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advanced Round 7 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advanced Round 7 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-7-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-7-pairings/</guid>
       <category>Pairings</category>
@@ -29,20 +95,20 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 01:54:59 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: YCS Santo Domingo – VIP Qualifier Location List</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: YCS Santo Domingo – VIP Qualifier Location List</title>
       <link>https://yugiohblog.konami.com/2026/ycs/vip-qualifier/ycs-santo-domingo-vip-qualifier-location-list/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/vip-qualifier/ycs-santo-domingo-vip-qualifier-location-list/</guid>
       <category>News</category>
       <category domain="kind">news</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 01:35:14 +0000</pubDate>
-      <description>News from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>News from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Top Table Deck Types for Round 2</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Top Table Deck Types for Round 2</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-top-table-deck-types-for-round-2/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-top-table-deck-types-for-round-2/</guid>
       <category>Deck profile</category>
@@ -50,10 +116,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 01:08:42 +0000</pubDate>
-      <description>Deck profile from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 5 Top Table Deck Types</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 5 Top Table Deck Types</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-5-top-table-deck-types/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-5-top-table-deck-types/</guid>
       <category>Deck profile</category>
@@ -61,10 +127,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 00:56:24 +0000</pubDate>
-      <description>Deck profile from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 6 Top Table Deck Types</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 6 Top Table Deck Types</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-6-top-table-deck-types/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-6-top-table-deck-types/</guid>
       <category>Deck profile</category>
@@ -72,10 +138,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 00:55:15 +0000</pubDate>
-      <description>Deck profile from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 7 Top Table Deck Types</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 7 Top Table Deck Types</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-7-top-table-deck-types/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-7-top-table-deck-types/</guid>
       <category>Deck profile</category>
@@ -83,10 +149,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 00:54:06 +0000</pubDate>
-      <description>Deck profile from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advance Round 3 Top Table Deck Types</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Round 3 Top Table Deck Types</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-3-top-table-deck-types/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-3-top-table-deck-types/</guid>
       <category>Deck profile</category>
@@ -94,10 +160,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 00:51:17 +0000</pubDate>
-      <description>Deck profile from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advance Round 4 Top Table Deck Types</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Round 4 Top Table Deck Types</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-4-top-table-deck-types/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-4-top-table-deck-types/</guid>
       <category>Deck profile</category>
@@ -105,10 +171,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 00:49:24 +0000</pubDate>
-      <description>Deck profile from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advance Round 5 Top Table Deck Types</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Round 5 Top Table Deck Types</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-5-top-table-deck-types/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-5-top-table-deck-types/</guid>
       <category>Deck profile</category>
@@ -116,10 +182,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 00:47:02 +0000</pubDate>
-      <description>Deck profile from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advance Round 6 Top Table Deck Types</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Round 6 Top Table Deck Types</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-6-top-table-deck-types/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-round-6-top-table-deck-types/</guid>
       <category>Deck profile</category>
@@ -127,10 +193,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 00:43:33 +0000</pubDate>
-      <description>Deck profile from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advance Standings after Round 5</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Standings after Round 5</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-5/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-5/</guid>
       <category>Standings</category>
@@ -138,10 +204,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 00:36:10 +0000</pubDate>
-      <description>Standings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advanced Round 6 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advanced Round 6 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-6-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-6-pairings/</guid>
       <category>Pairings</category>
@@ -149,10 +215,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sun, 06 Dec 2026 00:35:24 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advance Standings after Round 4</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Standings after Round 4</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-4/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-4/</guid>
       <category>Standings</category>
@@ -160,10 +226,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 23:17:55 +0000</pubDate>
-      <description>Standings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advanced Round 5 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advanced Round 5 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-5-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-5-pairings/</guid>
       <category>Pairings</category>
@@ -171,10 +237,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 23:16:55 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advance Standings after Round 3</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advance Standings after Round 3</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-3/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advance-standings-after-round-3/</guid>
       <category>Standings</category>
@@ -182,10 +248,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 21:55:34 +0000</pubDate>
-      <description>Standings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advanced Round 4 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advanced Round 4 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-4-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-4-pairings/</guid>
       <category>Pairings</category>
@@ -193,10 +259,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 21:54:38 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advanced Round 3 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advanced Round 3 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-3-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-3-pairings/</guid>
       <category>Pairings</category>
@@ -204,10 +270,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 20:32:36 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advanced Round 2 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advanced Round 2 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-2-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-2-pairings/</guid>
       <category>Pairings</category>
@@ -215,10 +281,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 19:14:37 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Advanced Round 1 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Advanced Round 1 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-1-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-1-pairings/</guid>
       <category>Pairings</category>
@@ -226,10 +292,10 @@
       <category domain="format">Advanced</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 17:45:08 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Standings after Round 7 – Tentative</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: Tentative</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-7-tentative/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-7-tentative/</guid>
       <category>Standings</category>
@@ -237,10 +303,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 04:57:31 +0000</pubDate>
-      <description>Standings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Standings after Round 6</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Standings after Round 6</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-6/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-6/</guid>
       <category>Standings</category>
@@ -248,10 +314,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:49:42 +0000</pubDate>
-      <description>Standings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 7 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 7 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-7-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-7-pairings/</guid>
       <category>Pairings</category>
@@ -259,10 +325,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:49:13 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 6 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 6 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-6-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-6-pairings/</guid>
       <category>Pairings</category>
@@ -270,10 +336,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:41:22 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Standings after Round 4</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Standings after Round 4</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-4-2/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-4-2/</guid>
       <category>Standings</category>
@@ -281,10 +347,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:40:01 +0000</pubDate>
-      <description>Standings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 5 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 5 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-5-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-5-pairings/</guid>
       <category>Pairings</category>
@@ -292,10 +358,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:39:41 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 4 Top Table Deck</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 4 Top Table Deck</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-top-table-deck-types-for-round-4/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-top-table-deck-types-for-round-4/</guid>
       <category>Deck profile</category>
@@ -303,10 +369,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:38:42 +0000</pubDate>
-      <description>Deck profile from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Standings after Round 4</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Standings after Round 4</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-4/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-4/</guid>
       <category>Standings</category>
@@ -314,10 +380,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:38:23 +0000</pubDate>
-      <description>Standings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 4 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 4 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-4-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-4-pairings/</guid>
       <category>Pairings</category>
@@ -325,10 +391,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:36:42 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Top Table Deck Types for Round 3</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Top Table Deck Types for Round 3</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-top-table-deck-types-for-round-3/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-top-table-deck-types-for-round-3/</guid>
       <category>Deck profile</category>
@@ -336,10 +402,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:35:57 +0000</pubDate>
-      <description>Deck profile from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Deck profile from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 3 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 3 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-3-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-3-pairings/</guid>
       <category>Pairings</category>
@@ -347,10 +413,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:35:40 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 2 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 2 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-2-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-2-pairings/</guid>
       <category>Pairings</category>
@@ -358,10 +424,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:34:42 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Round 1 Pairings</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Round 1 Pairings</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-1-pairings/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-1-pairings/</guid>
       <category>Pairings</category>
@@ -369,10 +435,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:34:11 +0000</pubDate>
-      <description>Pairings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Pairings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: Genesys Standings after Round 5</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: 2026 North and Latin America RDYCS Genesys Standings after Round 5</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-5/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-standings-after-round-5/</guid>
       <category>Standings</category>
@@ -380,10 +446,10 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Sat, 05 Dec 2026 02:32:23 +0000</pubDate>
-      <description>Standings from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Standings from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
-      <title>2026 North and Latin America RDYCS: YCS Santiago, Chile – Genesys Winner</title>
+      <title>2026 North and Latin America RDYCS Genesys Standings after Round 7: YCS Santiago, Chile – Genesys Winner</title>
       <link>https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-winner/</link>
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-santiago-chile-genesys-winner/</guid>
       <category>Results</category>
@@ -391,7 +457,7 @@
       <category domain="format">Genesys</category>
       <category domain="event">vip-qualifier</category>
       <pubDate>Wed, 02 Dec 2026 00:58:28 +0000</pubDate>
-      <description>Results from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+      <description>Results from 2026 North and Latin America RDYCS Genesys Standings after Round 7, published by Konami. Follow the link for the original post.</description>
     </item>
     <item>
       <title>YCS Santiago: , Chile – Advance Winner</title>
@@ -664,7 +730,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 20:34:41 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -675,7 +741,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 20:34:41 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -686,7 +752,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 20:32:55 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -697,7 +763,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 20:32:55 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -708,7 +774,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 20:29:56 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -719,7 +785,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 20:29:56 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -730,7 +796,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 20:28:22 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -741,7 +807,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 20:28:22 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -752,7 +818,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 18:23:01 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -763,7 +829,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 18:23:01 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -774,7 +840,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 18:21:12 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -785,7 +851,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 18:21:12 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -806,7 +872,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 17:13:12 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -817,7 +883,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 17:13:12 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -828,7 +894,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 17:08:54 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -839,7 +905,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 17:08:54 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -850,7 +916,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 16:13:10 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -861,7 +927,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 16:13:10 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -872,7 +938,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 15:24:15 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -883,7 +949,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 15:24:15 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -894,7 +960,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 14:30:26 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -905,7 +971,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 14:30:26 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -915,7 +981,7 @@
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/event-information/ycs-santiago-chile-2026-main-event-information/</guid>
       <category>News</category>
       <category domain="kind">news</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 20:42:20 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -925,7 +991,7 @@
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/event-information/ycs-santiago-chile-2026-main-event-information/</guid>
       <category>News</category>
       <category domain="kind">news</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 20:42:20 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -936,7 +1002,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 18:56:13 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -947,7 +1013,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 18:56:13 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -958,7 +1024,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 18:53:30 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -969,7 +1035,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 18:53:30 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -980,7 +1046,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 18:41:18 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -991,7 +1057,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 18:41:18 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1002,7 +1068,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 18:00:45 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1013,7 +1079,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 18:00:45 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1024,7 +1090,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 17:45:38 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1035,7 +1101,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 17:45:38 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1046,7 +1112,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 17:44:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1057,7 +1123,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 17:44:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1068,7 +1134,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 16:26:53 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1079,7 +1145,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 16:26:53 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1090,7 +1156,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 16:20:50 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1101,7 +1167,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 16:20:50 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1112,7 +1178,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 15:06:44 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1123,7 +1189,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 15:06:44 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1134,7 +1200,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 15:04:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1145,7 +1211,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 15:04:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1156,7 +1222,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 14:20:38 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1167,7 +1233,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 14:20:38 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1177,7 +1243,7 @@
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/welcome-to-ycs-santiago-chile-2/</guid>
       <category>News</category>
       <category domain="kind">news</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 14:11:48 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1187,7 +1253,7 @@
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/welcome-to-ycs-santiago-chile-2/</guid>
       <category>News</category>
       <category domain="kind">news</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 14:11:48 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -3219,71 +3285,6 @@
       <category domain="format">Genesys</category>
       <category domain="event">2026-ycs-houston</category>
       <pubDate>Sun, 18 Oct 2026 14:49:00 +0000</pubDate>
-      <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Genesys Format Round 7 Feature Match: Brandon Diez vs. Steven He</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/genesys-format-round-7-feature-match-brandon-diez-vs-steven-he/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/genesys-format-round-7-feature-match-brandon-diez-vs-steven-he/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:48:51 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 7 (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-7-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-7-genesys-format/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:48:33 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Top Tables Update: Round 8 (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-8-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-top-tables-update-round-8-genesys-format/</guid>
-      <category>News</category>
-      <category domain="kind">news</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:48:25 +0000</pubDate>
-      <description>News from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 8 Feature Match: Mason Broussard vs. David Tamirat</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/round-8-feature-match-mason-broussard-vs-david-tamirat/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/round-8-feature-match-mason-broussard-vs-david-tamirat/</guid>
-      <category>Feature match</category>
-      <category domain="kind">feature</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:48:13 +0000</pubDate>
-      <description>Feature match from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Final Standings After Day 1 (Genesys Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-final-standings-after-day-1-genesys-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-final-standings-after-day-1-genesys-format/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:47:54 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Round 1 Pairings (Advanced Format)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-1-pairings-advanced-format/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-round-1-pairings-advanced-format/</guid>
-      <category>Pairings</category>
-      <category domain="kind">pairings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 14:47:36 +0000</pubDate>
       <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
     </item>
   </channel>
