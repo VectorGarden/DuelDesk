@@ -44,6 +44,23 @@
       "r": [{"i":"How did you like this content?"}]
     }
   ],
+  "https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-charity-tournament-winner/": [
+    {
+      "t": "p",
+      "r": ["The Charity Tournament is happening, even at the Remote Duel YCS!"]
+    },
+    {
+      "t": "p",
+      "r": ["Congratulations to Joshua Aaron Jones, the winner of our Charity Tournament! The entries from this event will go to disaster relief efforts with the Red Cross International – Dueling for a great cause!"]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
   "https://yugiohblog.konami.com/2026/ycs/welcome-to-day-3-of-the-2026-north-latin-america-remote-duel-ycs/": [
     {
       "t": "p",
@@ -134,6 +151,394 @@
       "r": [{"i":"How did you like this content?"}]
     }
   ],
+  "https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-sunday-advanced-attack-of-the-giant-card-winner/": [
+    {
+      "t": "p",
+      "r": ["We have our winner for today’s Advanced ATTACK OF THE GIANT CARD!! event!"]
+    },
+    {
+      "t": "p",
+      "r": ["We had some amazing GIANT prizes this weekend, including ",{"b":"Blue-Eyes Toon Ultimate Dragon"}," and ",{"b":"Witchcrafter Madame Rilliona"},"! Jason Bai was victorious today, and will be receiving a GIANT ",{"b":"Unchained Firelord of Yama"},"!"]
+    },
+    {
+      "t": "p",
+      "r": ["Congratulations!"]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
+  "https://yugiohblog.konami.com/2026/ycs/remote-duel-ycs-2026-top-8-genesys-feature-match-henry-gullens-vs-yusif-kakar/": [
+    {
+      "t": "p",
+      "r": ["Our Top 8 has been decided! Let’s kick things off with ",{"who":"Henry Louis Gullens","t":"Henry Gullens"},", from Derby, Connecticut, playing a White Forest Blitzclique Deck – the only Duelist with such a strategy to make it this far. His opponent is ",{"who":"Yusif Kakar","t":"Yusif Kakar"},", from Mountain View, CA, playing Angelchy with the Ancient Fairy package to get quick access to his important Field Spell."]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 1"}]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Yusif Kakar","t":"Kakar"}," won the dice roll and played first, leading with ",{"b":"Angelechy Strategy Score"},". he added ",{"b":"Angelechy Problem"}," to his hand, and activated it. He discarded ",{"b":"Angelechy Verdict"}," to Special Summon ",{"b":"Angelechy Enlisted"}," and place ",{"b":"Angelechy Bastion"}," in his back row. He used Bastion’s effect to place ",{"b":"Angelechy Shatranga"}," in his back row, and used that to add a new Verdict to his hand. He played ",{"b":"Angelechy Opposition"},", giving ",{"who":"Henry Louis Gullens","t":"Gullens"}," ",{"b":"Angelechy Seneschal"}," and placing ",{"b":"Angelechy Destrier"}," in his back row. Destrier put a new Strategy Score in ",{"who":"Yusif Kakar","t":"Kakar"},"’s hand. Seneschal then let ",{"who":"Yusif Kakar","t":"Kakar"}," Special Summon a Shatranga, while ",{"who":"Henry Louis Gullens","t":"Gullens"}," Special Summoned his own Enlisted across from the Shatranga. Since ",{"who":"Henry Louis Gullens","t":"Gullens"}," had activated the Seneschal (against his will, perhaps), Destrier dealt 500 damage to him."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Yusif Kakar","t":"Kakar"}," continued, using his Enlisted’s effect to destroy Seneschal, then Synchro Summoned ",{"b":"Centur-Ion Legatia"},". He used its effect, and ",{"who":"Henry Louis Gullens","t":"Gullens"}," Chained ",{"b":"Crackle Blitzclique"},". ",{"who":"Henry Louis Gullens","t":"Gullens"}," Special Summoned Crackle and destroyed Legatia, then Legatia’s effect destroyed Crackle and let ",{"who":"Yusif Kakar","t":"Kakar"}," draw a card. ",{"who":"Yusif Kakar","t":"Kakar"}," Set one card in his back row. In the End Phase, ",{"who":"Henry Louis Gullens","t":"Gullens"}," used ",{"b":"Whisker Blitzclique"},"’s effect, Special Summoning it and destroying ",{"who":"Yusif Kakar","t":"Kakar"},"’s Set Verdict."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Henry Louis Gullens","t":"Gullens"}," used Enlisted and Whisker to Synchro Summon ",{"b":"Ruddy Rose Dragon"},", banishing all cards from the Graveyards! He Normal Summoned ",{"b":"Planet Pathfinder"}," and used its effect to add ",{"b":"Hideout in the Sky, Coulomb"}," to his hand. He played Coulomb, using its effect to add ",{"b":"Grain Blitzclique"}," to his hand, giving ",{"who":"Yusif Kakar","t":"Kakar"}," a Mech Beast Token. ",{"who":"Henry Louis Gullens","t":"Gullens"}," was down to 4500 Life Points due to Destrier’s effect."]
+    },
+    {
+      "t": "p",
+      "r": ["He sent Coulomb to the Graveyard to Special Summon ",{"b":"Diabellze the White Witch"},", using its effect to send ",{"b":"Curse of Diabell"}," to the Graveyard. He used ",{"b":"Grain Blitzclique"},"’s effect, Special Summoning it and destroying Bastion. That was his fifth monster effect under Shatranga, so he had to remove it before he could use more. ",{"who":"Henry Louis Gullens","t":"Gullens"}," tried activating Coulomb in the Graveyard, and ",{"who":"Yusif Kakar","t":"Kakar"}," negated it with ",{"b":"Skull Meister"},". ",{"who":"Henry Louis Gullens","t":"Gullens"}," used ",{"b":"Blitzclique – Breakaway"}," to return Grain to his hand and destroy Shatranga! Next, ",{"who":"Henry Louis Gullens","t":"Gullens"}," banished Coulomb and ",{"b":"Curse of Diabell"}," to Special Summon ",{"b":"Diabellstar Vengeance"},"! ",{"who":"Yusif Kakar","t":"Kakar"}," activated ",{"b":"Ghost Mourner & Moonlit Chill"}," targeting ",{"b":"Diabellstar Vengeance"},", and ",{"who":"Henry Louis Gullens","t":"Gullens"}," Chained it to destroy the Mech Beast Token. He had to pay half his Life Points, dropping to just 750, and Destrier dropping him to only 250, but he’d found his opening! He attacked with Vengeance, Ruddy Rose, and Diabellze to end the first Duel!"]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Henry Louis Gullens","t":"Gullens"}," was getting some interesting color issues with his camera, but they weren’t enough to stop the Dueling! We touched them up a bit here."]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 2"}]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Yusif Kakar","t":"Kakar"}," played first, and ",{"who":"Henry Louis Gullens","t":"Gullens"}," immediately used ",{"b":"Artifact Lancea"},"’s effect. ",{"who":"Yusif Kakar","t":"Kakar"}," led with ",{"b":"World of Spirits"}," to add ",{"b":"Spore the Fairy Seed"},". He Normal Summoned ",{"b":"Regulus the Fairy Beast"},", which let him Special Summon Spore. He increased its Level with its effect, letting him Synchro Summon ",{"b":"Ancient Fairy Dragon"},". He used its effect to destroy ",{"b":"World of Spirits"}," and gain 1000 Life Points, adding ",{"b":"Angelechy Problem"}," to his hand. He used Spore’s effect, Special Summoning it from the Graveyard, and tuned it to ",{"b":"Ancient Fairy Dragon"}," for ",{"b":"Visas Amritara"},". That added ",{"b":"Mannadium Reframing"}," to his hand. He played Problem, using its effect to discard Verdict. He Special Summoned Enlisted and placed Destrier in his back row. He used Destrier to add Strategy Score to his hand, and activated that to add Opposition to his hand. He played Opposition to give Seneschal to ",{"who":"Henry Louis Gullens","t":"Gullens"}," and place Bastion on his field. Bastion brought Shatranga to the back row. Seneschal let ",{"who":"Yusif Kakar","t":"Kakar"}," Special Summon Shatranga and ",{"who":"Henry Louis Gullens","t":"Gullens"}," Special Summoned ",{"b":"Odin, Father of the Aesir"},". ",{"who":"Yusif Kakar","t":"Kakar"},"’s Shatranga put Verdict in his hand. He used Shatranga and Enlisted to Synchro Summon ",{"b":"Centur-Ion Legatia"},". It destroyed Odin and let ",{"who":"Yusif Kakar","t":"Kakar"}," draw a card. He Set two more back row cards to finish."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Henry Louis Gullens","t":"Gullens"}," started with ",{"b":"Grain Blitzclique"}," targeting one of ",{"who":"Yusif Kakar","t":"Kakar"},"’s face-down cards. He Chained the other Set card – ",{"b":"Mannadium Reframing"}," to negate and destroy Grain. ",{"who":"Henry Louis Gullens","t":"Gullens"}," Normal Summoned ",{"b":"Surge Blitzclique"},", then activated Breakaway to return Surge and target ",{"who":"Yusif Kakar","t":"Kakar"},"’s other face-down card. He Chained that: Verdict, negating Breakaway."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Henry Louis Gullens","t":"Gullens"}," used Surge’s effect in hand to destroy Legatia and Special Summon his monster, and returned Breakaway to his hand. ",{"who":"Yusif Kakar","t":"Kakar"}," Chained Ghost Mourner on Surge. ",{"who":"Henry Louis Gullens","t":"Gullens"}," continued, sending Breakaway to the Graveyard to Special Summon ",{"b":"Diabellze the White Witch"},". That sent ",{"b":"Curse of Diabell"}," to the Graveyard, and ",{"who":"Yusif Kakar","t":"Kakar"}," negated that with ",{"b":"Skull Meister"},"."]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 3"}]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Henry Louis Gullens","t":"Gullens"}," Normal Summoned ",{"b":"Emi Blitzclique"}," and Set two back row cards."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Yusif Kakar","t":"Kakar"}," started with Opposition, giving away a Seneschal and placing Bastion in his back row. Seneschal was Chain Link 1, and Bastion Chain Link 2. ",{"who":"Henry Louis Gullens","t":"Gullens"}," Chained Ghost Ogre to destroy Bastion before it could resolve. Seneschal then brought Enlisted to ",{"who":"Yusif Kakar","t":"Kakar"},"’s field and Odin to ",{"who":"Henry Louis Gullens","t":"Gullens"},"’s field. In a new Chain, Emi’s effect added ",{"b":"Blitzclique Alternator"}," to ",{"who":"Henry Louis Gullens","t":"Gullens"},"’s hand. ",{"who":"Yusif Kakar","t":"Kakar"}," sent Enlisted to attack Seneschal, and Seneschal returned to ",{"who":"Yusif Kakar","t":"Kakar"},"’s field. Seneschal then attacked and destroyed Emi, dropping ",{"who":"Henry Louis Gullens","t":"Gullens"}," to 5900 Life Points. ",{"who":"Yusif Kakar","t":"Kakar"}," Synchro Summoned ",{"b":"Centur-Ion Legatia"}," and drew a card, destroying Odin. He Set one back row card to finish."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Henry Louis Gullens","t":"Gullens"}," Normal Summoned ",{"b":"Planet Pathfinder"},", which added Coulomb to his hand. He activated that and used its effect, but ",{"who":"Yusif Kakar","t":"Kakar"}," had his own Ghost Ogre to destroy it before it resolved. ",{"who":"Henry Louis Gullens","t":"Gullens"}," Set a third back row card."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Yusif Kakar","t":"Kakar"}," switched Legatia to Attack Position and sent it attacking directly. ",{"who":"Henry Louis Gullens","t":"Gullens"}," flipped ",{"b":"Blitzclique Return Stroke"},", then Chained Alternator returning Return Stroke to the Deck. ",{"who":"Yusif Kakar","t":"Kakar"}," flipped ",{"b":"Cosmic Cyclone"}," on Alternator, and ",{"who":"Henry Louis Gullens","t":"Gullens"}," flipped up ",{"b":"Magic Deflector"},"! Alternator resolved, adding Emi to his hand. He used Emi’s effect to destroy Legatia, returning Coulomb to his hand."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Henry Louis Gullens","t":"Gullens"}," played Coulomb, but ",{"who":"Yusif Kakar","t":"Kakar"}," had a second Ghost Ogre. ",{"who":"Henry Louis Gullens","t":"Gullens"}," used Emi’s effect to add Return Stroke to his hand. He sent Emi to attack directly, then used Alternator to return Emi to the Deck and add Surge to his hand. In Main Phase 2, he Normal Summoned Surge and Set a back row card."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Yusif Kakar","t":"Kakar"}," Set a monster. In the End Phase, ",{"who":"Henry Louis Gullens","t":"Gullens"}," flipped Return Stroke. He tried using Alternator, returning Return Stroke, and ",{"who":"Yusif Kakar","t":"Kakar"}," negated Alternator with ",{"b":"Dominus Purge"},"."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Henry Louis Gullens","t":"Gullens"}," used Grain’s effect, targeting his own Alternator, then Chained Alternator by returning a Whisker from his hand to the Deck, adding Emi to his hand. Grain hit the field, and he began activating his effects, and ",{"who":"Yusif Kakar","t":"Kakar"}," knew it was all over – he scooped it up!"]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Henry Louis Gullens","t":"Henry Gullens"}," is headed to the Top 4 with White Forest Blitzclique!"]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
+  "https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-sunday-genesys-attack-of-the-giant-card-winner/": [
+    {
+      "t": "p",
+      "r": ["Here’s our winner from the Genesys ATTACK OF THE GIANT CARD!! event!"]
+    },
+    {
+      "t": "p",
+      "r": ["Genesys Duelists had some fantastic GIANT prizes to battle for this time, such as ",{"b":"Trirealm Rift Darkness"}," and ",{"b":"Squeeze, the New Moon of Raise Moon"},"! It was Nicholas Racioppi taking the event down today, claiming a GIANT ",{"b":"Zenet Revelator Nefertari"},"!"]
+    },
+    {
+      "t": "p",
+      "r": ["Congratulations!"]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
+  "https://yugiohblog.konami.com/2026/ycs/remote-duel-ycs-genesys-finals-jeremy-glassman-vs-tayveon-crowley/": [
+    {
+      "t": "p",
+      "r": ["It all comes down to this! We had 106 Genesys Duelists test their skills in the North & Latin America Remote Duel YCS, and only two remain! From Seattle, WA, we have ",{"who":"Jeremy Ryan Glassman","t":"Jeremy Glassman"}," with his Ashtra Angelechy Deck. He just had a Top 16 finish at YCS Orlando’s Genesys event, and he’s got his sights on a greater prize. He’s facing 2025 YCS Orlando Champion ",{"who":"Tayveon Garrett Crowley","t":"Tayveon Crowley"},", from Knoxville, TN, using Ancient Fairy Dragon Angelechy. While both Duelists have the same core strategy, the additional engines they’ve chosen will make all the difference in this final Match. It’s time to Duel!"]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 1"}]
+    },
+    {
+      "t": "p",
+      "r": ["Glassman won the dice roll and played first. He led with ",{"b":"Kewl Tune Mix"},", adding ",{"b":"Kewl Tune Reco"}," to his hand. He used both monsters to Synchro Summon ",{"b":"Kewl Tune Remix"},". He Set two cards in his back row."]
+    },
+    {
+      "t": "p",
+      "r": ["Crowley Set and revealed ",{"b":"Angelechy Brilliant Move"}," to Special Summon ",{"b":"Akasuna the Battle Ashtra"},". He Set another card in his back row, then activated ",{"b":"Angelechy Problem"},". Glassman used Remix to Special Summon Reco and Mix, and Synchro Summoned ",{"b":"Kewl Tune RS"},". Mix destroyed Akasuna, and Reco destroyed Problem. Crowley had a second Problem, and activated its effect by discarding ",{"b":"Traptantalizing Tune"},". Glassman used RS to negate Problem, and Crowley used ",{"b":"Ghost Ogre & Snow Rabbit"}," to destroy RS. Crowley passed, and Glassman flipped up ",{"b":"Cosmic Cyclone"}," to banish Crowley’s Set Brilliant Move."]
+    },
+    {
+      "t": "p",
+      "r": ["Glassman played Strategy Score, and Crowley conceded! His entire hand had been spent trying to make a play on the first turn, and he wouldn’t be able to fight through Glassman’s field once he got rolling."]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 2"}]
+    },
+    {
+      "t": "p",
+      "r": ["Crowley played first again, leading with ",{"b":"Angelechy Opposition"},". He gave Glassman ",{"b":"Angelechy Seneschal"}," and placed ",{"b":"Angelechy Destrier"}," on his field. Glassman had Ghost Ogre to destroy Destrier before it could resolve. Seneschal let both players Special Summon a monster, with Crowley choosing ",{"b":"Angelechy Shatranga"}," and Glassman choosing ",{"b":"Angelechy Enlisted"},", diagonally from the Shatranga. Crowley Set two back row cards and passed."]
+    },
+    {
+      "t": "p",
+      "r": ["Glassman played ",{"b":"Hey, Trunade!"}," to force a move from Crowley. Crowley flipped ",{"b":"Angelechy Verdict"}," to negate it. Glassman Normal Summoned ",{"b":"Kewl Tune Mix"},", and Crowley played ",{"b":"Dominus Purge"}," from his hand. Glassman tuned his Enlisted to Seneschal for ",{"b":"Centur-Ion Legatia"},", and Crowley responded with ",{"b":"Angelechy Disturbance"},", then banished Verdict from the Graveyard. Glassman had ",{"b":"Skull Meister"}," to negate Verdict. Disturbance moved Shatranga to Glassman’s field and negated Legatia. Glassman continued with ",{"b":"Foolish Burial Goods"}," sending his own Disturbance to the Graveyard. He banished his Disturbance from the Graveyard to add Opposition to his hand. He played it, placing Bastion on his field while Special Summoning Seneschal to Crowley’s field. Crowley couldn’t activate the Seneschal’s effect due to his ",{"b":"Dominus Purge"},", but Glassman’s Bastion could place a Shatranga in his back row. Glassman’s Shatranga added Verdict to his hand. He played ",{"b":"Traptantalizing Tune"}," to discard Verdict and draw two new cards. He then banished Verdict from the Graveyard to send Shatranga to the Graveyard and place Destrier in his back row. Destrier added Strategy Score to his hand. He played that, adding Brilliant Move to his hand. He played Brilliant Move to Special Summon Bastion, and used that to banish the Seneschal he’d given away. Crowley was wide open, and Glassman sent his monsters to attack and end the Match!"]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Jeremy Ryan Glassman","t":"Jeremy Glassman"}," is the North & Latin America Remote Duel 2026 Genesys Champion!"]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
+  "https://yugiohblog.konami.com/2026/ycs/remote-duel-ycs-2026-advanced-top-8-feature-match-nicholas-boswell-vs-lennard-klein/": [
+    {
+      "t": "p",
+      "r": ["The Advanced event is down to the Top 8! We’ve got ",{"who":"Nicholas Alexander Boswell","t":"Nicholas Boswell"},", from Dallas, TX, playing a Deck powered by Elfnotes, Power Patrons, and Ars Magna. He’s facing ",{"who":"Lennard Joakim Klein","t":"Lennard Klein"},", from Berlin in Germany, but currently playing in the Remote Duel from New York. ",{"who":"Lennard Joakim Klein","t":"Klein"}," is playing the brand new Raise Moon strategy, the only Duelist to make it this far with such a fresh Deck."]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 1"}]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Klein"}," won the dice roll and played first. He led with ",{"b":"Sharna, the Blade of Raise Moon"},", discarding it to draw a card, and ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," hit him with ",{"b":"Droll & Lock Bird"},"! With a Deck fully dependant on drawing cards, ",{"who":"Lennard Joakim Klein","t":"Klein"}," had to pass the turn!"]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Nicholas Alexander Boswell","t":"Boswell"}," Special Summoned ",{"b":"Elfnote Lucina"},", activating its effect, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," responded with ",{"b":"Squeeze, the New Moon of Raise Moon"}," – this would let ",{"who":"Lennard Joakim Klein","t":"Klein"}," draw a card every time ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," adds a card to his hand this turn. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," added ",{"b":"Elfnote Power Patron"},", and ",{"who":"Lennard Joakim Klein","t":"Klein"}," drew with Squeeze. Then, ",{"who":"Lennard Joakim Klein","t":"Klein"}," used ",{"b":"Mulcharmy Fuwalos"},". ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," played ",{"b":"Junoldo the Shadespirit Power Patron"}," in the Pendulum Zone, then Normal Summoned ",{"b":"Elfnote Power Patron"},". He Synchro Summoned ",{"b":"Elfnote Seraphim Strelitzia"},". ",{"who":"Lennard Joakim Klein","t":"Klein"}," drew and Special Summoned ",{"b":"Kulshe, the Beacon of Raise Moon"},", which put Junoldo on the bottom of ",{"who":"Nicholas Alexander Boswell","t":"Boswell"},"’s Deck. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," used Strelitzia’s effect, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," responded with ",{"b":"Effect Veiler"},". ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," Chained ",{"b":"Elfnote Regina"},", sending Strelitzia to the Graveyard to dodge Veiler. Strelitzia’s effect brought ",{"b":"Elfnote Power Patron"}," to the field. Regina then brought ",{"b":"Elfnote Fortuna"}," to the field, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," drew yet again with Fuwalos. He used another ",{"b":"Effect Veiler"}," on Fortuna. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," used ",{"b":"Elfnote Power Patron"},"’s effect to increase the Level of Regina, and Synchro Summoned ",{"b":"Elfnote June Pride"},". He used ",{"b":"Elfnote Power Patron"},"’s effect to add ",{"b":"Elfnotes: Rhapsodia of Madness"}," to his hand. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," sent June Pride to attack, destroying Kulshe. ",{"who":"Lennard Joakim Klein","t":"Klein"}," revealed ",{"b":"Blue-Eyes White Dragon, the White Phantom Beast"},"! He Special Summoned the Dragon and ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," lost all his monsters! He Set one card in his back row to finish."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Klein"}," drew ",{"b":"Lapi, the Wings of Raise Moon"}," and Special Summoned it. He used its effect to draw another card, but ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," had ",{"b":"Fydraulis Harmonia"},"! He Chained Rhapsodia, discarding the Harmonia to Special Summon June Pride and negate Lapi. Harmonia then resolved, sending ",{"b":"Enigmaster Packbit"}," to the Graveyard and destroying Blue-Eyes. In a new Chain, Packbit let ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," discard his last card, Lucina, to push Lapi into the back row. ",{"who":"Lennard Joakim Klein","t":"Klein"}," continued to his Main Phase, activating ",{"b":"Pot of Desires"}," to banish ten cards, drawing two new ones. He drew ",{"b":"Cielo, the Veil of Raise Moon"}," and Special Summoned it. Then he drew another card with Cielo. He played ",{"b":"Stars of Raise Moon"}," to stack ",{"b":"The Bright Lights of Raise Moon"}," on top of his Deck. He Normal Summoned ",{"b":"Carol, the Elegance of Raise Moon"}," and drew a card. He used Carol and Cielo to Xyz Summon ",{"b":"Squeeze, the Full Moon of Raise Moon – JACKPOT!"},", and used its effect by detaching two materials. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," Chained June Pride, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," Chained ",{"b":"Ghost Ogre & Snow Rabbit"}," to destroy June Pride. Jackpot didn’t have the full two cards to return, so ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," was able to keep his Rhapsodia on the field. Jackpot attacked directly. In Main Phase 2, ",{"who":"Lennard Joakim Klein","t":"Klein"}," Set one card in the back row."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Nicholas Alexander Boswell","t":"Boswell"}," drew, with only that new card and Rhapsodia. He Normal Summoned ",{"b":"Theorealized Medius"},", sending it to attack over Jackpot."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Klein"}," drew, then discarded Squeeze to draw again. He drew Carol and Special Summoned it. He activated its effect, and ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," used Rhapsodia, sending ",{"b":"Theorealized Medius"}," to the Graveyard to Special Summon June Pride and negate Carol. ",{"who":"Lennard Joakim Klein","t":"Klein"}," flipped up Bright Lights to Special Summon ",{"b":"Cielo, the Night Sky of Raise Moon – No More Bets!"}," in the Extra Monster Zone, then returned all his Raise Moon cards from the Graveyard to the Deck. He detached Bright Lights from No More Bets to draw a card. Then, he banished Bright Lights to draw another card. Finally, he moved to the Main Phase. He played ",{"b":"Pot of Desires"},", banishing another ten cards to draw two. One of them was Cielo; he Special Summoned it, then drew with Cielo’s effect. He stacked Cielo and Carol for Jackpot, and then used that for ",{"b":"Dark Ceruvim Irisfil"},". He then used Irisfil to Xyz Summon ",{"b":"Galaxy-Eyes Antimatter Dragon"},". He moved to the Battle Phase. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," tried using June Pride’s effect, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," destroyed it with Ghost Ogre. That left ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," wide open to ",{"who":"Lennard Joakim Klein","t":"Klein"},"’s attacks!"]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 2"}]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Nicholas Alexander Boswell","t":"Boswell"}," played first, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," started things with ",{"b":"Mulcharmy Purulia"},", but ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," negated it with ",{"b":"Ash Blossom & Joyous Spring"},". Then he played ",{"b":"Ars Magna “Citrinitas”"},", followed by ",{"b":"Theorealized Past Lull"}," to Special Summon ",{"b":"Medius the Pure"},". Medius added ",{"b":"Vidolium the Unstable Power Patron of Unity"}," to his hand. He Special Summoned Lucina, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," negated it with ",{"b":"Effect Veiler"},". ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," used Citrinitas’s effect, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," had Ghost Ogre! ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," played Vidolium in his Pendulum Zone, destroying it with its effect. He then used its other effect to add ",{"b":"Prohibited Power Patron Portal – Terminus"}," to his hand. He played Terminus to send Vidolium to the Graveyard, adding a second Vidolium to his hand. Now that he had a Power Patron in the Graveyard, he used Lucina and Medius to Link Summon ",{"b":"Purification Power Patron"},", adding ",{"b":"Theorealized Medius"}," to his hand. He Special Summoned it to add ",{"b":"Theorealize"}," to his hand."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Nicholas Alexander Boswell","t":"Boswell"}," continued, returning Vidolium to the Deck to Special Summon ",{"b":"Medius the Pure"}," from his Graveyard. He used Medius and ",{"b":"Purification Power Patron"}," to Link Summon ",{"b":"S:P Little Knight"},". Medius was banished due to its own effect, letting ",{"b":"Theorealized Medius"}," add ",{"b":"Ars Magna The Finite and the Infinite"}," to his hand. He banished that to add ",{"b":"Ars Magna the Division and the Union"},", then banished the Division to bring the Finite to the field. He used it with ",{"b":"S:P Little Knight"}," to Link Summon ",{"b":"Mediclius the Extraordinary Power Patron"},", and Special Summoned the Division. He played ",{"b":"Theorealize"},", sending ",{"b":"Medius the Pure"}," to the Graveyard to choose ",{"who":"Lennard Joakim Klein","t":"Klein"},"’s next card. Then, he drew a card with the Division. He Normal Summoned ",{"b":"Elfnote Power Patron"},", and tuned it to Division for ",{"b":"Ravenous Crocodragon Archethys"},". He Special Summoned Infinite, then drew with Crocodragon. ",{"b":"Elfnote Power Patron"}," added Fortuna to his hand. He Special Summoned it, placing Rhapsodia on the field. He used that, sending Infinite to Special Summon ",{"b":"Elfnote Power Patron"},". He used that with Fortuna for June Pride. June Pride brought Regina to the field, which Special Summoned ",{"b":"Elfnote Power Patron"}," once more, letting him bring forth Strelitzia. He used that to Special Summon ",{"b":"Elfnote Power Patron"}," yet again, and he Synchro Summoned ",{"b":"Enigmaster Packbit"},"."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Klein"}," used the effect of Sharna to draw, and ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," had ",{"b":"Droll & Lock Bird"},"! ",{"who":"Lennard Joakim Klein","t":"Klein"}," couldn’t make any moves due to Droll, not to mention ",{"who":"Nicholas Alexander Boswell","t":"Boswell"},"’s field of interaction, and conceded!"]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 3"}]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Klein"}," began the final Duel with ",{"b":"Stars of the Raise Moon"}," to place Cielo on top of his Deck. He discarded Sharna to draw Cielo, and Special Summoned it. He tried drawing with Cielo, and ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," had ",{"b":"Infinite Impermanence"},". ",{"who":"Lennard Joakim Klein","t":"Klein"}," used Stars, banishing it from the Graveyard to have each player draw a card. He Set one back row card."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Nicholas Alexander Boswell","t":"Boswell"}," started with the Finite, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," flipped up ",{"b":"Mistaken Arrest"},"! ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," tried passing the turn, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," activated Cielo’s effect to draw. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," Chained ",{"b":"Fydraulis Harmonia"},", then Chained another ",{"b":"Infinite Impermanence"},". Cielo was negated, and Harmonia hit the field and destroyed Cielo, sending ",{"b":"Junora the Power Patron of Tuning"}," to the Graveyard. Harmonia attacked directly."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Klein"}," used Sharna, and ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," negated it with Ash Blossom. ",{"who":"Lennard Joakim Klein","t":"Klein"}," Set a monster."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Nicholas Alexander Boswell","t":"Boswell"}," Normal Summoned ",{"b":"Effect Veiler"},", using it and Harmonia to Link Summon ",{"b":"Purification Power Patron"},". He Special Summoned his banished Finite, then added ",{"b":"Theorealized Medius"}," to his hand. He tried to Special Summon it, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," negated it with Ash Blossom. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," used Finite to banish ",{"who":"Lennard Joakim Klein","t":"Klein"},"’s Set Ash Blossom. He Link Summoned Mediclius, sending it to attack and drop ",{"who":"Lennard Joakim Klein","t":"Klein"}," to 2500 Life Points."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Klein"}," drew, with two cards in hand. He Set a back row card."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Nicholas Alexander Boswell","t":"Boswell"}," used ",{"b":"Theorealized Medius"},", and ",{"who":"Lennard Joakim Klein","t":"Klein"}," Chained Bright Lights. He Special Summoned No More Bets and attached Bright Lights to it. He then used No More Bets to change ",{"b":"Theorealized Medius"},"’s effect, making ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," instead draw a card. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," Special Summoned Fortuna, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," drew with No More Bets. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," used Fortuna to place Rhapsodia on the field. He activated Citrinitas, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," used Bright Lights from the Graveyard to draw. He drew Sharna and Special Summoned it, using its effect to return Mediclius to the Extra Deck. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," Normal Summoned ",{"b":"Elfnote Power Patron"},", using its effect on Fortuna to let him Synchro Summon June Pride. He tried using ",{"b":"Elfnote Power Patron"},", and No More Bets made him draw instead. He used June Pride, tagging it out for Regina and bringing ",{"b":"Elfnote Power Patron"}," back from the Graveyard. Regina brought Lucina to the field. He used Lucina’s effect, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," did not use No More Bets, so ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," added another Regina to his hand. He used Citrinitas, and No More Bets had him draw instead. He tuned ",{"b":"Elfnote Power Patron"}," to Regina for Strelitzia, and Regina returned to his hand. Strelitzia then let him Special Summon Fortuna. He went to the Battle Phase, sending Strelitzia to attack over Sharna. Fortuna destroyed No More Bets, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," drew a card. It was another Sharna! He Special Summoned Sharna, returning Strelitzia to the Extra Deck. Sharna’s 2800 ATK defended against Lucina’s final attack. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," used Rhapsodia, discarding Regina to Special Summon ",{"b":"Elfnote Power Patron"},". He tuned it to Fortuna for a new Strelitzia in Defense Position."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Klein"}," drew Lapi and Special Summoned it! He activated its effect to draw, and ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," responded with Ghost Ogre and Rhapsodia, discarding ",{"b":"Theorealized Medius"}," to Special Summon Fortuna and negate Lapi. Ghost Ogre then destroyed Lapi for good measure. ",{"who":"Lennard Joakim Klein","t":"Klein"}," played ",{"b":"Pot of Desires"},"! he banished ten cards to draw two fresh ones, including his third Sharna! Sharna hit the field, and he tried to return Strelitzia, but ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," had ",{"b":"Effect Veiler"},"! ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," then used Strelitzia to Special Summon ",{"b":"Elfnote Power Patron"}," and reduce all monsters’ Levels by 3 to prevent ",{"who":"Lennard Joakim Klein","t":"Klein"},"’s Xyz Summons! ",{"who":"Lennard Joakim Klein","t":"Klein"}," used Kulshe to draw, and revealed ",{"b":"Blue-Eyes White Dragon, the White Phantom Beast"},"! ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," lamented, then Chained Fortuna and Lucina. Lucina returned one copy of Sharna from the field to the hand, then Fortuna swapped zones and returned Citrinitas to the hand. Blue-Eyes hit the field, and ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," Chained ",{"b":"Elfnote Power Patron"}," to bring June Pride to the field before everything was destroyed. In a new Chain, ",{"b":"Elfnote Power Patron"},"’s effect added Lucina to his hand. ",{"who":"Lennard Joakim Klein","t":"Klein"}," continued, discarding Sharna to draw Carol, and he Special Summoned it. Carol let him draw another card, and he moved to the Battle Phase. He attacked directly with Blue-Eyes, but couldn’t attack with anything else due to Blue-Eyes’s effect. In Main Phase 2, he Tributed Summoned Lapi, using Sharna and Blue-Eyes, and drew a card. Then he used Lapi and Carol to Xyz Summon No More Bets. He drew with that, Special Summoning Cielo. That let him draw again, and he Special Summoned a second Cielo. He passed with all his monsters in Defense Position."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Nicholas Alexander Boswell","t":"Boswell"}," started by Special Summoning Lucina, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," did not alter its effect with No More Bets, so he added Regina to his hand. He Normal Summoned ",{"b":"Elfnote Power Patron"},", then used Rhapsodia by discarding Regina to Special Summon Strelitzia. ",{"who":"Lennard Joakim Klein","t":"Klein"}," Chained Ghost Ogre to destroy Rhapsodia before it could resolve! ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," played Citrinitas, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," used Cielo to draw a card. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," tried using Citrinitas, and No More Bets changed the effect to have ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," draw a card instead. He tried using Finite, and its effect changed to draw a card instead. ",{"who":"Lennard Joakim Klein","t":"Klein"}," now used No More Bets’s effect to let himself draw a card. ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," debated his options, and moved to the Battle Phase. He sent Lucina to attack a Cielo and destroy it, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," had another Blue-Eyes! It hit the field and destroyed ",{"who":"Nicholas Alexander Boswell","t":"Boswell"},"’s monsters! Still in the Battle Phase, ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," Special Summoned Regina by sending Citrinitas to the Graveyard. Regina brought Lucina back to the field, and Lucina attacked over the second Cielo. He passed the turn, and ",{"who":"Lennard Joakim Klein","t":"Klein"}," drew a card with Squeeze."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Klein"}," drew Carol and Special Summoned it, drawing and Special Summoning Kulshe. He used Kulshe and Carol for Jackpot, then that for Irisfil. He used that for ",{"b":"Neo Galaxy-Eyes Photon Dragon – Photon Howling"},", then used that for ",{"b":"Galaxy-Eyes Full Armor Photon Dragon"},"! He used its effect to destroy Lucina, and ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," had Ghost Ogre to destroy Galaxy-Eyes in return! ",{"who":"Lennard Joakim Klein","t":"Klein"}," moved to the Battle Phase, sending No More Bets to attack Regina. Blue-Eyes attacked directly, dropping ",{"who":"Nicholas Alexander Boswell","t":"Boswell"}," to 1900 Life Points. ",{"who":"Lennard Joakim Klein","t":"Klein"}," played Stars, putting Bright Lights on top of his Deck. He banished Stars to draw Bright Lights, and Set it."]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Nicholas Alexander Boswell","t":"Boswell"}," looked at his next card, and knew it wouldn’t get him out of this!"]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Lennard Klein"}," is moving on with Raise Moon!"]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
+  "https://yugiohblog.konami.com/2026/ycs/and-the-genesys-winner-is-4/": [
+    {
+      "t": "p",
+      "r": ["We have a new Genesys Champion!"]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Jeremy Ryan Glassman","t":"Jeremy Glassman"}," has done it! Overcoming 105 other Genesys Duelists, he battled through ten Swiss rounds and the Top 8 cut with his Ashtra Angelechy Deck! Congratulations to ",{"who":"Jeremy Ryan Glassman","t":"Jeremy Glassman"},", our North & Latin America Remote Duel 2026 Genesys Champion!"]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
+  "https://yugiohblog.konami.com/2026/ycs/remote-duel-ycs-advanced-finals-tristan-bridges-vs-lennard-klein/": [
+    {
+      "t": "p",
+      "r": ["From 341 Duelists, 12 Swiss rounds, and a Top 8 elimination, only two Advanced Duelists remain! We have ",{"who":"Tristan Daniel Bridges","t":"Tristan Bridges"},", from Brush Prairie, WA, with the proven Angelechy strategy supplemented by the new Toon monsters from ",{"i":"Magnificent Maestros"},". He’s facing The 2026 German National Champion ",{"who":"Lennard Joakim Klein","t":"Lennard Klein"},", who is currently visiting and Dueling from New York, with the all-new Raise Moon strategy from ",{"i":"Glorious Victors"},". Only one Duelist can move on to become the North & Latin America Remote Duel YCS Champion – it’s time to Duel!"]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 1"}]
+    },
+    {
+      "t": "p",
+      "r": ["Bridges won the dice roll and played first, starting the finals with ",{"b":"Toon Table of Contents"},". Klein responded with ",{"b":"Squeeze, the New Moon of Raise Moon"},"’s effect, letting him draw each time Bridges adds a card to his hand. Bridges resolved ",{"b":"Toon Table of Contents"}," to add ",{"b":"Perfect Toon World"}," to his hand. He played it, adding ",{"b":"Funny Dark Rabbit"}," to his hand. Klein drew and revealed ",{"b":"Lapi, the Wings of Raise Moon"},", Special Summoning it and drawing another card. Bridges Normal Summoned ",{"b":"Funny Dark Rabbit"},", sending his Field Spell to the Graveyard to add a new ",{"b":"Perfect Toon World"}," to his hand. He used its effect, and Klein responded with ",{"b":"Ash Blossom & Joyous Spring"},", and Bridges tagged his Rabbit in and out of the field. Bridges tried using his Rabbit’s effect again, and Klein hit it with ",{"b":"Effect Veiler"},". Bridges played ",{"b":"Rainbow Bridge Bifrost"},", banishing three Synchro Monsters to add ",{"b":"Perfect Toon World"}," to his hand. He played it, using its effect a third time to add ",{"b":"Dark-Eyes Illusionist Faceless Mage"},". Klein drew and Special Summoned ",{"b":"Kulshe, the Beacon of Raise Moon"},", using its effect to put ",{"b":"Perfect Toon World"}," on the bottom of the Deck. Bridges used Faceless Mage to get ",{"b":"Mind Scan"}," on the field, shutting down Klein’s Raise Moon monsters – they can’t be revealed for their effects if they’re already being revealed by ",{"b":"Mind Scan"},"!"]
+    },
+    {
+      "t": "p",
+      "r": ["Klein’s hand was revealed, showing ",{"b":"Effect Veiler"},"; ",{"b":"Pot of Desires"},"; ",{"b":"Stars of Raise Moon"},"; ",{"b":"Carol, the Elegance of Raise Moon"},"; and ",{"b":"Blue-Eyes White Dragon, the White Phantom Beast"},"."]
+    },
+    {
+      "t": "p",
+      "r": ["Bridges continued with ",{"b":"Angelechy Opposition"},", placing ",{"b":"Angelechy Destrier"}," on his field and handing over ",{"b":"Angelechy Seneschal"},". Destrier added ",{"b":"Angelechy Problem"},", and Klein drew ",{"b":"Sharna, the Blade of Raise Moon"}," with his earlier Squeeze effect, unable to use Sharna’s effect thanks to ",{"b":"Mind Scan"},". Seneschal let Bridges Special Summon ",{"b":"Angelechy Enlisted"},". He used Enlisted and ",{"b":"Funny Dark Rabbit"}," to Synchro Summon ",{"b":"Tri-Edge Master"},", and Klein used ",{"b":"Effect Veiler"},". In the End Phase, Klein used Lapi to Xyz Summon ",{"b":"Squeeze, the Full Moon of Raise Moon – JACKPOT!"},". He used Jackpot’s effect to return ",{"b":"Mind Scan"}," and Destrier to the Deck."]
+    },
+    {
+      "t": "p",
+      "r": ["Klein drew ",{"b":"Cielo, the Veil of Raise Moon"}," and Special Summoned it now that he was free from ",{"b":"Mind Scan"},". He played Stars to place Sharna on top of his Deck. He was prepared to use Cielo to draw Sharna, and Bridges knew this Duel was over – he conceded!"]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 2"}]
+    },
+    {
+      "t": "p",
+      "r": ["Bridges started this Duel with Opposition, and Klein used ",{"b":"Mulcharmy Fuwalos"},", but Bridges had ",{"b":"Ash Blossom & Joyous Spring"},". Klein received a Seneschal while Bridges placed Destrier in his back row. He added ",{"b":"Angelechy Problem"}," to his hand, then Special Summoned ",{"b":"Angelechy Shatranga"},". He played ",{"b":"Angelechy Strategy Score"}," next, adding ",{"b":"Angelechy Verdict"}," to his hand. He played Problem, and Klein activated ",{"b":"Veidos the Eruption Dragon of Extinction"},"! Problem was destroyed, and Veidos went to Bridges’s field. Bridges played ",{"b":"Rainbow Bridge Bifrost"}," to add ",{"b":"Perfect Toon World"}," to his hand. He played it, then Normal Summoned ",{"b":"Animimicat"},". He Tributed the Seneschal from Klein’s field to Special Summon ",{"b":"Funny Dark Rabbit"},". Rabbit added another ",{"b":"Perfect Toon World"}," to his hand. He used his first ",{"b":"Perfect Toon World"}," to add ",{"b":"Dark-Eyes Illusionist Faceless Mage"},", while also tagging his ",{"b":"Funny Dark Rabbit"}," in and out of the field. ",{"b":"Mind Scan"}," was put on the field, revealing Klein’s hand of Kulshe, Cielo, and Lapi."]
+    },
+    {
+      "t": "p",
+      "r": ["Bridges used ",{"b":"Funny Dark Rabbit"}," again, adding his third ",{"b":"Perfect Toon World"}," to his hand. He played that to add ",{"b":"Evil Box"},". He Special Summoned ",{"b":"Evil Box"},", tagging ",{"b":"Animimicat"}," in and out. ",{"b":"Evil Box"}," got ",{"b":"Toon Terror"},", and he Set one more back row card. ",{"b":"Evil Box"}," returned a ",{"b":"Perfect Toon World"}," to the Deck, and tagged in and out. He activated ",{"b":"Evil Box"}," once more, getting Faceless Mage back in his Deck."]
+    },
+    {
+      "t": "p",
+      "r": ["Klein drew a second Cielo, and Bridges used ",{"b":"Mind Scan"},"’s effect naming Cielo. Klein tried using Kulshe to draw, and Bridges negated it with ",{"b":"Toon Terror"},". He had nothing left, and conceded!"]
+    },
+    {
+      "t": "p",
+      "r": [{"u":"Duel 3"}]
+    },
+    {
+      "t": "p",
+      "r": ["Klein began the final duel with Sharna to draw a card, and Bridges had the ",{"b":"Droll & Lock Bird"},"! Klein Set one back row card."]
+    },
+    {
+      "t": "p",
+      "r": ["Bridges began with ",{"b":"Perfect Toon World"},", and Klein responded with Veidos to destroy it, handing it over in Defense Position. Bridges played ",{"b":"Angelechy Problem"}," next, discarding ",{"b":"Mind Scan"}," for its effect, and Klein had Ghost Ogre. Bridges activated ",{"b":"Rainbow Bridge Bifrost"},", and Klein flipped up ",{"b":"The Bright Lights of Raise Moon"},", but Bridges hit it with ",{"b":"Dominus Impulse"},"! Bifrost got ",{"b":"Perfect Toon World"},", and he activated it. Klein responded with Bright Lights’s Graveyard effect to draw. Bridges used ",{"b":"Perfect Toon World"},"’s effect, and Klein had Squeeze! He’d now draw every time Bridges added a card this turn. ",{"b":"Perfect Toon World"},"’s effect resolved, adding ",{"b":"Animimicat"}," to his hand. He Normal Summoned it and passed."]
+    },
+    {
+      "t": "p",
+      "r": ["Klein drew Sharna and Special Summoned it, trying to return ",{"b":"Animimicat"},", and Bridges protected it with ",{"b":"Perfect Toon World"},". Klein Special Summoned Cielo from his hand by returning Sharna to the Deck. He then Chained another Veidos to destroy ",{"b":"Perfect Toon World"},". Bridges Chained ",{"b":"Animimicat"},", Tributing the earlier Veidos to Special Summon ",{"b":"Funny Dark Rabbit"},". ",{"b":"Perfect Toon World"}," was destroyed, and the new Veidos went to Bridges’s field, then Cielo went to Klein’s field. Klein chose not to use the effect of the Veidos that just went to his Graveyard. He drew a card with Cielo, then sent it to attack ",{"b":"Funny Dark Rabbit"},". He Set the last two cards from his hand in his back row."]
+    },
+    {
+      "t": "p",
+      "r": ["Bridges used ",{"b":"Animimicat"},"’s effect, but without a ",{"b":"Toon World"}," in play, he had to Tribute the cat itself to Special Summon ",{"b":"Evil Box"},". He used its effect to return ",{"b":"Mind Scan"}," from the Graveyard to his Deck, then used Faceless Mage to place ",{"b":"Mind Scan"}," on the field. That let him see Klein’s Set cards: Two copies of ",{"b":"Typhoon"},". Klein used one of them to destroy ",{"b":"Mind Scan"},". Bridges switched Veidos to Attack Position and moved to the Battle Phase. Klein first used Cielo to draw, and Special Summoned Lapi, which let him draw and Special Summon Kulshe. Bridges sent ",{"b":"Evil Box"}," to attack Cielo, and Klein used Lapi’s effect to Xyz Summon, using Kulshe and Lapi for Jackpot, which returned ",{"b":"Evil Box"}," and Veidos to the bottom of the Decks."]
+    },
+    {
+      "t": "p",
+      "r": ["Klein drew Lapi and Special Summoned it, drawing and Special Summoning Carol. He drew again, and the sequence ended. He stacked Carol and Lapi for ",{"b":"Number 76: Harmonizer Gradielle"},", and that for ",{"b":"Dark Ceruvim Irisfil"},". He used that for ",{"b":"Neo Galaxy-Eyes Photon Dragon – Photon Howling"},"! He drew with Cielo, then switched Jackpot to Attack Position. He had exactly 8000 total ATK on the field, and sent his monsters to claim his YCS victory!"]
+    },
+    {
+      "t": "p",
+      "r": [{"who":"Lennard Joakim Klein","t":"Lennard Klein"}," is your North & Latin America Remote Duel 2026 Advanced Champion!"]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
+  "https://yugiohblog.konami.com/2026/ycs/and-the-advanced-winner-is-3/": [
+    {
+      "t": "p",
+      "r": ["A new Advanced Champion has been crowned!"]
+    },
+    {
+      "t": "p",
+      "r": ["From 341 Duelists, ",{"who":"Lennard Joakim Klein","t":"Lennard Klein"}," has climbed to the top! After twelve Swiss rounds and a Top 8 cut, Klein took the all-new Raise Moon strategy to very end, becoming the North & Latin America Remote Duel YCS Advanced Champion!"]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
   "https://yugiohblog.konami.com/2026/ycs/vip-qualifier/ycs-santo-domingo-vip-qualifier-location-list/": [
     {
       "t": "p",
@@ -142,6 +547,35 @@
     {
       "t": "p",
       "r": ["The table below has each OTS seating capacity, address, and contact email. The table is sorted by location."]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
+  "https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-public-event-playoff-winners/": [
+    {
+      "t": "p",
+      "r": ["There are more Prize Cards to be had at the Remote Duel YCS!"]
+    },
+    {
+      "t": "p",
+      "r": ["Duelists who enter Public Events will have a shot at a special playoff, where they can win a Super Rare version of the current YCS Prize Card, ",{"b":"Black Luster Soldier – Envoy of the Beginning!"}]
+    },
+    {
+      "t": "p",
+      "r": ["The Duelists who earn the most Public Events points get their own playoff, and Yair Goldszeft has claimed his Prize Card!"]
+    },
+    {
+      "t": "p",
+      "r": ["There’s a second playoff where anyone who tried a Public Event has a shot to be randomly selected. For this one, we had ",{"who":"Alex David Mosquera Morales","t":"Alex Mosquera"}," Morales earning a Black Luster Soldier!"]
+    },
+    {
+      "t": "p",
+      "r": ["Congratulations, Duelists!"]
     },
     {
       "t": "hr"

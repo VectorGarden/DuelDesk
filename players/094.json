@@ -420,7 +420,7 @@
     {"e":"2026-ycs-houston","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced","cut":"Top 8","deck":"Angelechy"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced","cut":"Top 4","deck":"Raise Moon"},
+    {"e":"vip-qualifier","f":"Advanced","won":true,"cut":"Final","deck":"Raise Moon"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
   "rRamon Torres Ramirez": [
@@ -585,10 +585,10 @@
   "Fernando M.": {
     "as": "Fernando Massahiro Alves Murata"
   },
-  "Angel R.": {
-    "as": "Angel Rodriguez-Cruz"
-  },
   "Jamal J.": {
     "as": "Jamal James"
+  },
+  "Angel R.": {
+    "as": "Angel Rodriguez-Cruz"
   }
 }

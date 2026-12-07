@@ -12,7 +12,7 @@
       "entrant": "Duelist",
       "swissRounds": 12,
       "duelists": 341,
-      "champion": null,
+      "champion": "Lennard Joakim Klein",
       "rounds": [
         {
           "id": "1",
@@ -4148,10 +4148,26 @@
           "source": "https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-round-12-pairings/"
         },
         {
+          "id": "Top8",
+          "label": "Top 8",
+          "phase": "Top cut",
+          "state": "done",
+          "order": 160,
+          "tables": null,
+          "posted": null,
+          "standingsAfter": 12,
+          "pairings": [],
+          "standings": [],
+          "features": [
+            {"a":{"name":"Nicholas Boswell","deck":null,"record":null},"b":{"name":"Lennard Klein","deck":null,"record":null},"note":"Feature match coverage published by Konami.","source":"https://yugiohblog.konami.com/2026/ycs/remote-duel-ycs-2026-advanced-top-8-feature-match-nicholas-boswell-vs-lennard-klein/"}
+          ],
+          "source": null
+        },
+        {
           "id": "Top4",
           "label": "Top 4",
           "phase": "Top cut",
-          "state": "live",
+          "state": "done",
           "order": 161,
           "tables": 2,
           "posted": "15:59",
@@ -4163,6 +4179,22 @@
           "standings": [],
           "features": [],
           "source": "https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-top-4-pairings-and-deck-types/"
+        },
+        {
+          "id": "Final",
+          "label": "Final",
+          "phase": "Top cut",
+          "state": "live",
+          "order": 164,
+          "tables": 1,
+          "posted": "16:57",
+          "standingsAfter": 12,
+          "pairings": [
+            {"table":1,"a":"Tristan Daniel Bridges","aDeck":"Toons Angelechy","b":"Lennard Joakim Klein","bDeck":"Raise Moon"}
+          ],
+          "standings": [],
+          "features": [],
+          "source": "https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-advanced-final-match-with-deck-types/"
         }
       ]
     },
@@ -4171,7 +4203,7 @@
       "entrant": "Duelist",
       "swissRounds": 10,
       "duelists": 341,
-      "champion": null,
+      "champion": "Jeremy Ryan Glassman",
       "rounds": [
         {
           "id": "1",
@@ -5577,7 +5609,9 @@
             {"table":4,"a":"Jeremy Ryan Glassman","aDeck":"Ashtra Angelechy","b":"Yu Hao Ye","bDeck":"Magistus Witchcrafter"}
           ],
           "standings": [],
-          "features": [],
+          "features": [
+            {"a":{"name":"Henry Gullens","deck":null,"record":null},"b":{"name":"Yusif Kakar","deck":null,"record":null},"note":"Feature match coverage published by Konami.","source":"https://yugiohblog.konami.com/2026/ycs/remote-duel-ycs-2026-top-8-genesys-feature-match-henry-gullens-vs-yusif-kakar/"}
+          ],
           "source": "https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-genesys-top-8-pairings-and-deck-types/"
         },
         {
@@ -5616,5 +5650,5 @@
       ]
     }
   ],
-  "_unassigned": 2
+  "_unassigned": 3
 }
