@@ -567,7 +567,7 @@
     {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys","cut":"Final"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"vip-qualifier","f":"Genesys","cut":"Top 8","deck":"Magistus Witchcrafter"}
   ],
   "Delta-Force": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
