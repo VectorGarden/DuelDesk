@@ -5,7 +5,7 @@
   "coverageBy": "Konami",
   "drawsPossible": false,
   "ongoing": true,
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "formats": [
     {
       "format": "Advanced",
@@ -5650,5 +5650,5 @@
       ]
     }
   ],
-  "_unassigned": 3
+  "_unassigned": 5
 }
