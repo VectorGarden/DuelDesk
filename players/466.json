@@ -512,9 +512,6 @@
     {"e":"vip-qualifier","f":"Advanced"},
     {"e":"vip-qualifier","f":"Genesys"}
   ],
-  "Alexandre L.": {
-    "as": "Alexandre Lebel"
-  },
   "Jensen S.": {
     "as": "Jensen Ciara Smillie"
   },
@@ -523,5 +520,8 @@
   },
   "Owen L.": {
     "as": "Owen Quentin Love"
+  },
+  "Alexandre L.": {
+    "as": "Alexandre Lebel"
   }
 }
