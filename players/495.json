@@ -638,12 +638,6 @@
   "wins Stefano Sluis": [
     {"e":"wcs-2010","deck":"Infernity"}
   ],
-  "Adrian E.": {
-    "as": "Adrian Joshua Alas Echane"
-  },
-  "Abel S.": {
-    "as": "Abel Salgado"
-  },
   "Takuma C.": {
     "as": "Takuma Ken Chipman"
   },
@@ -652,5 +646,11 @@
   },
   "Tam N.": {
     "as": "Tam Thanh Nguyen"
+  },
+  "Abel S.": {
+    "as": "Abel Salgado"
+  },
+  "Adrian E.": {
+    "as": "Adrian Joshua Alas Echane"
   }
 }

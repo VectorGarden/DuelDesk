@@ -1610,6 +1610,60 @@
       "r": [{"i":"How did you like this content?"}]
     }
   ],
+  "https://yugiohblog.konami.com/2026/ycs/triple-ycs-roundup/": [
+    {
+      "t": "p",
+      "r": ["The results are in and we’re crunching the numbers! The next regular points update is on its way, but while we finish combing through the Deck Lists and looking at the numbers we also wanted to stop and smell the roses a bit and talk about YCS Santiago, YCS Bologna, and the Remote Duel YCS."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"YCS Santiago"}]
+    },
+    {
+      "t": "p",
+      "r": ["As has been the case for the last 6 or 7 weeks, Blitzclique and Angelechy were the most popular Decks in the tournament. After getting doubled up in Orlando by Angelechy, Blitzclique increased its share of the field to match and exceed Angelechy’s, hitting just over 20% while Angelechy was just under. While this event was much smaller than Orlando, it continued the trend of increasing adoption of these two strategies, from 1 in 10 Duelists playing them in Houston to now 1 in 5 over the course of 8 weeks of competition."]
+    },
+    {
+      "t": "p",
+      "r": ["Yuhao Ye won the event with Witchcrafter, in contrast with the “All the Spellcasters” Deck, though admittedly the Spellcaster-focused Decks as of late can blend together when you look at dozens of them per day, as every one of them is using the trio of ",{"b":"Empire of Endymion"},", ",{"b":"Regulus, the Prince of Endymion"},", and ",{"b":"Verre Magic – Lacrima of Light"},". You should expect those three, and other common engines powering multiple Decks, to pick up points. Keep in mind this is not “instead of” points added to specific strategies that vastly outperformed their peers."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"YCS Bologna"}]
+    },
+    {
+      "t": "p",
+      "r": ["The most shocking thing about this event wasn’t that a Deck with 3 ",{"b":"Pot of Greed"}," in it came out on top, it’s that it took this long for it to happen. In fact, barely anyone has even tried it. The ",{"b":"Pot of Greed"}," numbers in the events since the BIG Update reduced it to 20 points were: 6 Pots in Houston (copies of the card that is, not players playing it), 16 Pots in Orlando, 8 Pots in Santiago, 13 Pots total in the Remote Duel YCS that happened concurrently to this tournament, and then 32 Pots in this tournament including 10 players playing 3 each. This sudden jump would seem to indicate that a group or groups of players worked together to create a triple ",{"b":"Pot of Greed"}," Deck(s), though that’s not something that can be proved just by the numbers."]
+    },
+    {
+      "t": "p",
+      "r": ["What the overall data from the last 2 months shows is that the majority of Duelists who build Angelechy for Genesys are trying to play it just like the Advanced version of the Deck but without ",{"b":"Angelechy Opening to e4"},". But the most successful Angelechy Duelists are embracing builds that you either couldn’t or wouldn’t play in Advanced, like Fabio’s winning list, or the Ancient Fairy Angelechy Deck. It’s also worth noting that for this particular tournament, Angelechy and Blitzclique dropped back down to a bit over 10% representation and the usage rate of both strategies was surpassed by Witchcrafter (not to be confused with the “All the Spellcasters” Deck)."]
+    },
+    {
+      "t": "p",
+      "r": ["While the points update isn’t finalized, we can tell you that 1 copy each of the key Angelechy cards will end up (combined) costing over half your points. It will not be possible to recreate this specific version of the Deck, and most of the hybrid Decks will be either unavailable, or without the points they were using on Ash Blossom, Dominus cards, and things of that nature."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Remote Duel YCS"}]
+    },
+    {
+      "t": "p",
+      "r": ["The NA Remote Duel YCS looked a lot more like Orlando, with Angelechy pulling further ahead to 25% of the field while Blitzclique dropped to 15%. This event was far smaller though, and the rules aren’t quite the same due to being remote, so we take this data with a grain of salt."]
+    },
+    {
+      "t": "p",
+      "r": ["The key unique feature of ",{"who":"Jeremy Ryan Glassman","t":"Jeremy Glassman"},"’s winning list was the inclusion of ",{"b":"Synchro Overtake"},", ",{"b":"Kewl Tune Reco"},", and ",{"b":"Kewl Tune Mix"}," in the Main Deck along with their respective Synchro Monsters in the Extra Deck."]
+    },
+    {
+      "t": "p",
+      "r": [{"b":"Point Adjustment (planned for next week"},")"]
+    },
+    {
+      "t": "p",
+      "r": ["While we’re decided on which cards are going up, the exact numbers are not fixed. The list of cards going down is nearly done but the numbers are not. As always, just because we didn’t specifically mention one thing or another in this article doesn’t mean there are no adjustments coming to it, and conversely just because we did mention one thing or another in this article doesn’t mean it will be adjusted, unless we’ve specifically told you it would.\n\nAnd as always, keep using #YGOGenesys to share your thoughts online!"]
+    }
+  ],
   "https://yugiohblog.konami.com/2026/ycs/remote-duel-ycs-2026-round-11-advanced-feature-match-rafael-pemberton-vs-kevin-gao/": [
     {
       "t": "p",
@@ -3437,6 +3491,23 @@
       "r": [{"i":"How did you like this content?"}]
     }
   ],
+  "https://yugiohblog.konami.com/2026/ycs/and-the-advanced-winner-is-3/": [
+    {
+      "t": "p",
+      "r": ["A new Advanced Champion has been crowned!"]
+    },
+    {
+      "t": "p",
+      "r": ["From 341 Duelists, ",{"who":"Lennard Joakim Klein","t":"Lennard Klein"}," has climbed to the top! After twelve Swiss rounds and a Top 8 cut, Klein took the all-new Raise Moon strategy to very end, becoming the North & Latin America Remote Duel YCS Advanced Champion!"]
+    },
+    {
+      "t": "hr"
+    },
+    {
+      "t": "p",
+      "r": [{"i":"How did you like this content?"}]
+    }
+  ],
   "https://yugiohblog.konami.com/2026/ycs/welcome-to-day-3-of-the-2026-north-latin-america-remote-duel-ycs/": [
     {
       "t": "p",
@@ -3466,14 +3537,26 @@
       "r": [{"i":"How did you like this content?"}]
     }
   ],
-  "https://yugiohblog.konami.com/2026/ycs/and-the-advanced-winner-is-3/": [
+  "https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-public-event-playoff-winners/": [
     {
       "t": "p",
-      "r": ["A new Advanced Champion has been crowned!"]
+      "r": ["There are more Prize Cards to be had at the Remote Duel YCS!"]
     },
     {
       "t": "p",
-      "r": ["From 341 Duelists, ",{"who":"Lennard Joakim Klein","t":"Lennard Klein"}," has climbed to the top! After twelve Swiss rounds and a Top 8 cut, Klein took the all-new Raise Moon strategy to very end, becoming the North & Latin America Remote Duel YCS Advanced Champion!"]
+      "r": ["Duelists who enter Public Events will have a shot at a special playoff, where they can win a Super Rare version of the current YCS Prize Card, ",{"b":"Black Luster Soldier – Envoy of the Beginning!"}]
+    },
+    {
+      "t": "p",
+      "r": ["The Duelists who earn the most Public Events points get their own playoff, and Yair Goldszeft has claimed his Prize Card!"]
+    },
+    {
+      "t": "p",
+      "r": ["There’s a second playoff where anyone who tried a Public Event has a shot to be randomly selected. For this one, we had ",{"who":"Alex David Mosquera Morales","t":"Alex Mosquera"}," Morales earning a Black Luster Soldier!"]
+    },
+    {
+      "t": "p",
+      "r": ["Congratulations, Duelists!"]
     },
     {
       "t": "hr"
@@ -3519,35 +3602,6 @@
     {
       "t": "p",
       "r": [{"who":"Jeremy Ryan Glassman","t":"Jeremy Glassman"}," is the North & Latin America Remote Duel 2026 Genesys Champion!"]
-    },
-    {
-      "t": "hr"
-    },
-    {
-      "t": "p",
-      "r": [{"i":"How did you like this content?"}]
-    }
-  ],
-  "https://yugiohblog.konami.com/2026/ycs/2026-north-and-latin-america-rdycs-public-event-playoff-winners/": [
-    {
-      "t": "p",
-      "r": ["There are more Prize Cards to be had at the Remote Duel YCS!"]
-    },
-    {
-      "t": "p",
-      "r": ["Duelists who enter Public Events will have a shot at a special playoff, where they can win a Super Rare version of the current YCS Prize Card, ",{"b":"Black Luster Soldier – Envoy of the Beginning!"}]
-    },
-    {
-      "t": "p",
-      "r": ["The Duelists who earn the most Public Events points get their own playoff, and Yair Goldszeft has claimed his Prize Card!"]
-    },
-    {
-      "t": "p",
-      "r": ["There’s a second playoff where anyone who tried a Public Event has a shot to be randomly selected. For this one, we had ",{"who":"Alex David Mosquera Morales","t":"Alex Mosquera"}," Morales earning a Black Luster Soldier!"]
-    },
-    {
-      "t": "p",
-      "r": ["Congratulations, Duelists!"]
     },
     {
       "t": "hr"

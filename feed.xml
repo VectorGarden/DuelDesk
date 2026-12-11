@@ -6,9 +6,19 @@
     <atom:link href="https://dueldesk.reizu.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Round-by-round coverage of Yu-Gi-Oh! TCG events, indexed from Konami&#x27;s official event coverage. Every item links to the original post. Not affiliated with or endorsed by Konami.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:13:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:45:09 +0000</lastBuildDate>
     <generator>Duel Desk</generator>
     <copyright>Coverage is Konami&#x27;s. This feed indexes and links to it and claims no rights in it.</copyright>
+    <item>
+      <title>2026 North and Latin America RDYCS: Triple YCS Roundup!</title>
+      <link>https://yugiohblog.konami.com/2026/ycs/triple-ycs-roundup/</link>
+      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/triple-ycs-roundup/</guid>
+      <category>News</category>
+      <category domain="kind">news</category>
+      <category domain="event">vip-qualifier</category>
+      <pubDate>Fri, 11 Dec 2026 00:45:09 +0000</pubDate>
+      <description>News from 2026 North and Latin America RDYCS, published by Konami. Follow the link for the original post.</description>
+    </item>
     <item>
       <title>2026 North and Latin America RDYCS: 2026 North &amp; Latin America RDYCS Event Table of Contents</title>
       <link>https://yugiohblog.konami.com/2026/ycs/2026-north-latin-america-rdycs-event-table-of-contents/</link>
@@ -1188,7 +1198,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 20:34:41 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1199,7 +1209,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 20:34:41 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1210,7 +1220,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 20:32:55 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1221,7 +1231,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 20:32:55 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1232,7 +1242,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 20:29:56 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1243,7 +1253,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 20:29:56 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1254,7 +1264,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 20:28:22 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1265,7 +1275,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 20:28:22 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1276,7 +1286,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 18:23:01 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1287,7 +1297,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 18:23:01 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1298,7 +1308,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 18:21:12 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1309,7 +1319,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 18:21:12 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1330,7 +1340,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 17:13:12 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1341,7 +1351,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 17:13:12 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1352,7 +1362,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 17:08:54 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1363,7 +1373,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 17:08:54 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1374,7 +1384,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 16:13:10 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1385,7 +1395,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 16:13:10 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1396,7 +1406,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 15:24:15 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1407,7 +1417,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 15:24:15 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1418,7 +1428,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Sat, 28 Nov 2026 14:30:26 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1429,7 +1439,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Sat, 28 Nov 2026 14:30:26 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1439,7 +1449,7 @@
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/event-information/ycs-santiago-chile-2026-main-event-information/</guid>
       <category>News</category>
       <category domain="kind">news</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 20:42:20 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1449,7 +1459,7 @@
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/event-information/ycs-santiago-chile-2026-main-event-information/</guid>
       <category>News</category>
       <category domain="kind">news</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 20:42:20 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1460,7 +1470,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 18:56:13 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1471,7 +1481,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 18:56:13 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1482,7 +1492,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 18:53:30 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1493,7 +1503,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 18:53:30 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1504,7 +1514,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 18:41:18 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1515,7 +1525,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 18:41:18 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1526,7 +1536,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 18:00:45 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1537,7 +1547,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 18:00:45 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1548,7 +1558,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 17:45:38 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1559,7 +1569,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 17:45:38 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1570,7 +1580,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 17:44:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1581,7 +1591,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 17:44:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1592,7 +1602,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 16:26:53 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1603,7 +1613,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 16:26:53 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1614,7 +1624,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 16:20:50 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1625,7 +1635,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 16:20:50 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1636,7 +1646,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 15:06:44 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1647,7 +1657,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 15:06:44 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1658,7 +1668,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 15:04:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1669,7 +1679,7 @@
       <category>Standings</category>
       <category domain="kind">standings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 15:04:28 +0000</pubDate>
       <description>Standings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1680,7 +1690,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 14:20:38 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1691,7 +1701,7 @@
       <category>Pairings</category>
       <category domain="kind">pairings</category>
       <category domain="format">Genesys</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 14:20:38 +0000</pubDate>
       <description>Pairings from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1701,7 +1711,7 @@
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/welcome-to-ycs-santiago-chile-2/</guid>
       <category>News</category>
       <category domain="kind">news</category>
-      <category domain="event">2026-ycs-santiago-chile-genesys</category>
+      <category domain="event">2026-ycs-santiago-chile-advance</category>
       <pubDate>Fri, 27 Nov 2026 14:11:48 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -1711,7 +1721,7 @@
       <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/welcome-to-ycs-santiago-chile-2/</guid>
       <category>News</category>
       <category domain="kind">news</category>
-      <category domain="event">2026-ycs-santiago-chile-advance</category>
+      <category domain="event">2026-ycs-santiago-chile-genesys</category>
       <pubDate>Fri, 27 Nov 2026 14:11:48 +0000</pubDate>
       <description>News from YCS Santiago, published by Konami. Follow the link for the original post.</description>
     </item>
@@ -3272,17 +3282,6 @@
       <category domain="event">2026-ycs-houston</category>
       <pubDate>Sun, 18 Oct 2026 17:58:07 +0000</pubDate>
       <description>Pairings from YCS Houston, published by Konami. Follow the link for the original post.</description>
-    </item>
-    <item>
-      <title>YCS Houston: Standings After Round 12 (Advanced)</title>
-      <link>https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-12-advanced/</link>
-      <guid isPermaLink="true">https://yugiohblog.konami.com/2026/ycs/ycs-houston-standings-after-round-12-advanced/</guid>
-      <category>Standings</category>
-      <category domain="kind">standings</category>
-      <category domain="format">Advanced</category>
-      <category domain="event">2026-ycs-houston</category>
-      <pubDate>Sun, 18 Oct 2026 17:56:16 +0000</pubDate>
-      <description>Standings from YCS Houston, published by Konami. Follow the link for the original post.</description>
     </item>
   </channel>
 </rss>
