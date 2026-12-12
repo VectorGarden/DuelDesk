@@ -2434,6 +2434,24 @@ class TestProvenanceCheck(unittest.TestCase):
         return [r for r in d["formats"][0]["rounds"]
                 if r.get("phase") == "Top cut" and r.get("pairings")]
 
+    def first_cut_of(self, matches, record=False):
+        """A `needs` for an event whose first cut round can be broken.
+
+        Taking a match out of a cut round only makes it incoherent when there
+        are enough matches that the rest no longer halve: a Top 4 of two, cut
+        to its first three, is the same Top 4. The 2026 North and Latin
+        America Remote Duel YCS reached the head of the manifest with exactly
+        that, and two tests here passed it a file they had not broken -- the
+        lesson an_event_with_a_cut already learned for the same reason.
+        """
+        def needs(event):
+            cut = self.cut(event)
+            if not cut or len(cut[0]["pairings"]) < matches:
+                return False
+            seat = cut[0]["pairings"][0].get("aRec")
+            return not record or (isinstance(seat, dict) and seat.get("wins") is not None)
+        return needs
+
     def test_a_gap_in_the_published_cut_is_accepted(self):
         # The South America WCQ 2015 published a Top 64, a Top 32 and a Top 8,
         # and never a Top 16. Reading the two rounds either side of that gap as
@@ -2479,10 +2497,8 @@ class TestProvenanceCheck(unittest.TestCase):
         # nobody plays themselves.
         def merge_two(d):
             first = self.cut(d)[0]
-            if len(first["pairings"]) < 2:
-                self.skipTest("the subject's first cut round has one match")
             first["pairings"][1]["a"] = first["pairings"][0]["a"]
-        code, out = self.check(merge_two)
+        code, out = self.check(merge_two, needs=self.first_cut_of(4, record=True))
         self.assertEqual(code, 1)
         self.assertIn("is seated 2 times and has a record", out)
 
@@ -2636,7 +2652,7 @@ class TestProvenanceCheck(unittest.TestCase):
             fmt = d["formats"][0]
             cut = [r for r in fmt["rounds"] if r["phase"] == "Top cut"]
             cut[0]["pairings"] = (cut[0]["pairings"] or [])[:3]
-        code, out = self.check(three)
+        code, out = self.check(three, needs=self.first_cut_of(4))
         self.assertEqual(code, 1)
         self.assertIn("does not divide 8 into equal sides", out)
 
