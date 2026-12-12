@@ -11376,3 +11376,52 @@ class TestAnEventThatBecameAnother(unittest.TestCase):
         self.assertIn("Retired 2026-ycs-santiago-chile-genesys", out.getvalue())
         listed = [e["slug"] for e in json.loads(manifest.read_text())["events"]]
         self.assertEqual(listed, ["2026-ycs-santiago-chile-advance"])
+
+
+class TestANameSplitAnotherWay(unittest.TestCase):
+    """The tables and the prose do not agree where a name's words break.
+
+    YCS Santiago 2026's Genesys Final seats "Yu Hao Ye", and its winner post
+    says "Congratulations to Yuhao Ye". Read word by word only "Ye" was there,
+    and one word is not identification, so the event kept no champion.
+    """
+
+    LEAD = ("Congratulations to Yuhao Ye, from Ontario, Canada. Who used a Witchcrafter "
+            "Deck to become our YCS Santiago Genesys Champion!")
+
+    def crowned(self, finalists, text=None):
+        from winners import champion
+        return champion(finalists, [{"title": "YCS Santiago, Chile – Genesys Winner",
+                                     "text": text or self.LEAD, "kind": "result"}], "Genesys")
+
+    def test_two_words_of_a_name_written_as_one(self):
+        self.assertEqual(self.crowned(["Yu Hao Ye", "Jorge Luis Lengua Navarro"]), "Yu Hao Ye")
+
+    def test_one_word_of_a_name_written_as_two(self):
+        self.assertEqual(self.crowned(["Yuhao Ye", "Jorge Luis Lengua Navarro"],
+                                      "Congratulations to Yu Hao Ye, our Genesys Champion!"),
+                         "Yuhao Ye")
+
+    def test_a_joined_pair_is_still_only_two_words(self):
+        # "Yuhao" is two words of "Yu Hao Ye" and still needs a third beside it.
+        from winners import named_in
+        self.assertEqual(named_in("Yu Hao Ye", "Yuhao took the title"), -1)
+
+    def test_a_word_is_not_read_out_of_a_fragment(self):
+        # Split only into parts of two letters or more: "y uhao" is a letter
+        # and a fragment, not "Yuhao".
+        from winners import named_in
+        self.assertEqual(named_in("Yuhao Ye", "to y uhao ye"), -1)
+        self.assertGreaterEqual(named_in("Yuhao Ye", "to yu-hao ye"), 0)
+
+    def test_one_part_of_a_name_found_twice_is_still_one(self):
+        # "Yuhao" and "Yu" are the same part of "Yu Hao Ye", and "Yuhao" and
+        # "Hao" share one -- none of them is two different words beside each
+        # other.
+        from winners import named_in
+        self.assertEqual(named_in("Yu Hao Ye", "Yuhao, yu"), -1)
+        self.assertEqual(named_in("Yu Hao Ye", "Yuhao, hao"), -1)
+
+    def test_a_lone_forename_is_still_nobody(self):
+        from winners import named_in
+        self.assertEqual(named_in("Patrick Hoban", "Patrick wins"), -1)

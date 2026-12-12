@@ -170,19 +170,43 @@ def named_in(name: str, text: str) -> int:
     # Deck" -- "de" inside Deck, "la" inside Mementotlan, close enough together
     # to look like a name -- so YCS Mexico City's winner post named two
     # Duelists and could crown neither.
-    spots = [[m.start() for m in re.finditer(rf"\b{re.escape(w)}\b", low)]
-             for w in words]
-    seen = sorted((at, i) for i, places in enumerate(spots) for at in places)
+    seen = sorted((m.start(), covers) for pattern, covers in _spellings(words)
+                  for m in re.finditer(pattern, low))
     best = -1
     for a in range(len(seen)):
         for b in range(a + 1, len(seen)):
             if seen[b][0] - seen[a][0] > NEAR:
                 break
-            if seen[b][1] != seen[a][1]:      # two *different* words of the name
+            if not seen[b][1] & seen[a][1]:   # two *different* words of the name
                 if best < 0 or seen[a][0] < best:
                     best = seen[a][0]
                 break
     return best
+
+
+def _spellings(words: list[str]) -> list[tuple[str, frozenset]]:
+    """How a name's words can be written in prose, and which of them each is.
+
+    Each word as itself; and, because the blog and the tables do not agree on
+    where a name's words break, two neighbouring words written as one, and one
+    word written as two. YCS Santiago 2026's Genesys Final seats "Yu Hao Ye"
+    and its winner post says "Congratulations to Yuhao Ye": read word by word,
+    only "Ye" was there, one word is not identification, and the event kept no
+    champion. Konami writes the same Duelist "Yuhao Ye" in most events and "Yu
+    Hao Ye" in three.
+
+    A joined pair stands for both its words, so it is still two different words
+    of the name it has to be found beside -- "Yuhao" alone is not "Yu Hao Ye"
+    any more than "Yu" was. A word is split only into parts of two letters or
+    more, so it cannot be read out of an initial and a fragment.
+    """
+    out = [(rf"\b{re.escape(w)}\b", frozenset({i})) for i, w in enumerate(words)]
+    for i in range(len(words) - 1):
+        out.append((rf"\b{re.escape(words[i] + words[i + 1])}\b", frozenset({i, i + 1})))
+    for i, w in enumerate(words):
+        for k in range(2, len(w) - 1):
+            out.append((rf"\b{re.escape(w[:k])}[\s-]{re.escape(w[k:])}\b", frozenset({i})))
+    return out
 
 
 def about_format(title: str) -> str | None:
