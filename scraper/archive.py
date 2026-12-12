@@ -26,6 +26,7 @@ import copy
 import hashlib
 import json
 import re
+import shutil
 from collections import defaultdict
 from pathlib import Path
 
@@ -186,6 +187,53 @@ def scraped(root: str | Path) -> set[str]:
     if not root.is_dir():
         return set()
     return {d.name for d in root.iterdir() if (d / "rounds.json").is_file()}
+
+
+def moved_on(root: str | Path, held: dict[str, set[str]]) -> dict[str, str]:
+    """Events the archive holds that are now another event, and which one.
+
+    `held` is every event the coverage is assigned to today, with its posts'
+    URLs. An archived event missing from it can never be built again -- nothing
+    produces its slug -- and an event whose posts mostly belong to one other
+    archived event has become that event under another name.
+
+    It happens because a merged event is named after its bigger half, and
+    which half is bigger can change while it is being played. YCS Santiago
+    2026 was "...-genesys" on its first day and "...-advance" on its second,
+    and the first stayed in the archive: listed beside the second, holding one
+    day of it, in progress forever, and behind every builder version after,
+    which stalls the rebuild that cannot reach it. It happens too when an
+    event stops being misread: vip-qualifier, once #301 found the Remote Duel
+    YCS it held under its own name.
+
+    Most of its posts, and to one event already in the archive. An event whose
+    posts went nowhere is not this -- its coverage may simply be unreachable
+    today -- and is left where it is.
+    """
+    root = Path(root)
+    kept = scraped(root)
+    where = {url: slug for slug, urls in held.items() for url in urls}
+    out = {}
+    for slug in sorted(kept - set(held)):
+        try:
+            posts = json.loads((root / slug / "posts.json").read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        now = defaultdict(int)
+        for post in posts:
+            if (to := where.get(post.get("url"))) is not None:
+                now[to] += 1
+        if not now:
+            continue
+        to, n = max(now.items(), key=lambda kv: kv[1])
+        if to in kept and to != slug and n * 2 > len(posts):
+            out[slug] = to
+    return out
+
+
+def retire(root: str | Path, slug: str) -> None:
+    """Remove an event's directory -- see moved_on for when that is right."""
+    shutil.rmtree(Path(root) / slug)
 
 
 def count_posts(root: str | Path, slug: str) -> tuple[int, dict[str, int]]:

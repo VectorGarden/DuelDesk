@@ -581,9 +581,9 @@ def main() -> int:
     # The indexer reads a post only where a slug could not place it and an
     # event's window holds its date -- ten posts on the blog, and cached like
     # every other fetch after the first run.
-    chosen = plan(entries, done, args.backfill, args.rebuild, stale,
-                  read=lambda url: lead(f.get(url)),
-                  names=lambda url: seated(Source(url, parse_post(f.get(url), url))))
+    read = lambda url: lead(f.get(url))
+    names = lambda url: seated(Source(url, parse_post(f.get(url), url)))
+    chosen = plan(entries, done, args.backfill, args.rebuild, stale, read=read, names=names)
     if not chosen:
         print("No event with both pairings and standings could be identified.")
         return 0
@@ -649,6 +649,16 @@ def main() -> int:
         # the archive is the memory and nothing was written for it.
         print(f"{len(failed)} of {len(chosen)} events could not be built: "
               + ", ".join(failed))
+
+    # An event the coverage is now filed as another, retired before anything is
+    # listed. After the builds, so the event that took its posts is in the
+    # archive first -- see archive.moved_on.
+    held = {slug: {p["url"] for p in posts}
+            for slug, posts, _ in events_by_recency(entries, read, names)}
+    for slug, to in archive.moved_on(args.archive, held).items():
+        archive.retire(args.archive, slug)
+        print(f"Retired {slug}: its coverage is {to} now")
+        report.append(f"- Retired `{slug}`: its coverage is `{to}` now.")
 
     manifest = archive.build_manifest(args.archive)
     Path(args.manifest).write_text(archive.dumps(manifest, depth=2), encoding="utf-8")

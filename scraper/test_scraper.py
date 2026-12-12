@@ -9256,7 +9256,8 @@ class TestTheRebuildIsWiredUp(unittest.TestCase):
             archive.write_event(root, slug, {"event": slug, "sample": False,
                                              "coverageBy": "Konami", "built": built,
                                              "updated": "2026-01-01", "formats": []}, [])
-        ranked = [(s, [{"kind": "pairings"}, {"kind": "standings"}], "2026-01-01")
+        ranked = [(s, [{"kind": "pairings", "url": f"https://x/{s}/pairings/"},
+                       {"kind": "standings", "url": f"https://x/{s}/standings/"}], "2026-01-01")
                   for s in ("newest", "stale")]
         built = []
         def fake_build_one(f, slug, posts, ended, limit, known=None):
@@ -11222,3 +11223,106 @@ class TestANameWrittenWithAnAmpersand(unittest.TestCase):
         from naming import event_name
         self.assertEqual(event_name(["D&D Kittens Round %d Pairings" % i for i in range(1, 6)],
                                     "Fallback"), "D&D Kittens")
+
+
+class TestAnEventThatBecameAnother(unittest.TestCase):
+    """A merged event is named after its bigger half, and that can change while
+    it is played. YCS Santiago 2026 was "...-genesys" on its first day and
+    "...-advance" on its second; the first stayed in the archive, one day of
+    the event, in progress forever, and behind every builder version after.
+    """
+
+    def setUp(self):
+        import tempfile
+        self.root = Path(tempfile.mkdtemp()) / "events"
+
+    def event(self, slug, urls):
+        import archive
+        archive.write_event(self.root, slug, {"event": slug, "sample": False, "coverageBy": "Konami",
+                                              "built": 1, "updated": "2026-11-28", "formats": []},
+                            [{"url": u, "title": u, "kind": "pairings"} for u in urls])
+
+    def moved(self, held):
+        import archive
+        return archive.moved_on(self.root, held)
+
+    DAY1 = [f"https://x/santiago-genesys-round-{i}/" for i in range(1, 8)]
+    DAY2 = [f"https://x/santiago-advance-round-{i}/" for i in range(1, 12)]
+
+    def test_the_first_name_is_retired_for_the_second(self):
+        self.event("2026-ycs-santiago-chile-genesys", self.DAY1)
+        self.event("2026-ycs-santiago-chile-advance", self.DAY1 + self.DAY2)
+        got = self.moved({"2026-ycs-santiago-chile-advance": set(self.DAY1 + self.DAY2)})
+        self.assertEqual(got, {"2026-ycs-santiago-chile-genesys": "2026-ycs-santiago-chile-advance"})
+
+    def test_an_event_still_found_is_kept(self):
+        self.event("2026-ycs-santiago-chile-genesys", self.DAY1)
+        self.event("2026-ycs-santiago-chile-advance", self.DAY2)
+        got = self.moved({"2026-ycs-santiago-chile-genesys": set(self.DAY1),
+                          "2026-ycs-santiago-chile-advance": set(self.DAY2)})
+        self.assertEqual(got, {})
+
+    def test_an_event_whose_posts_went_nowhere_is_kept(self):
+        # Coverage that cannot be placed today may be unreachable, not moved.
+        self.event("2026-ycs-santiago-chile-genesys", self.DAY1)
+        self.assertEqual(self.moved({}), {})
+
+    def test_only_when_most_of_it_went_to_one_event(self):
+        self.event("2026-ycs-santiago-chile-genesys", self.DAY1)
+        self.event("2026-ycs-santiago-chile-advance", self.DAY2)
+        half = set(self.DAY1[:3])
+        got = self.moved({"2026-ycs-santiago-chile-advance": set(self.DAY2) | half})
+        self.assertEqual(got, {})
+
+    def test_an_event_still_built_is_kept_whatever_it_lost(self):
+        # Most of what it held went elsewhere, but its slug is still produced,
+        # so the next build rewrites it with what it has now.
+        self.event("2026-ycs-santiago-chile-genesys", self.DAY1)
+        self.event("2026-ycs-santiago-chile-advance", self.DAY2)
+        got = self.moved({"2026-ycs-santiago-chile-genesys": set(self.DAY1[:2]),
+                          "2026-ycs-santiago-chile-advance": set(self.DAY2) | set(self.DAY1[2:])})
+        self.assertEqual(got, {})
+
+    def test_exactly_half_is_not_most(self):
+        self.event("2026-ycs-santiago-chile-genesys", self.DAY1[:6])
+        self.event("2026-ycs-santiago-chile-advance", self.DAY2)
+        got = self.moved({"2026-ycs-santiago-chile-advance": set(self.DAY2) | set(self.DAY1[:3])})
+        self.assertEqual(got, {})
+
+    def test_not_to_an_event_the_archive_does_not_hold_yet(self):
+        # Retired after the builds, so the one that took its posts is there
+        # first. If its build failed, the old one stays rather than nothing.
+        self.event("2026-ycs-santiago-chile-genesys", self.DAY1)
+        self.assertEqual(self.moved({"2026-ycs-santiago-chile-advance": set(self.DAY1)}), {})
+
+    def test_a_run_removes_it_and_lists_what_remains(self):
+        import io, sys, types, json, archive, run
+        from contextlib import redirect_stdout
+        from unittest import mock
+        self.event("2026-ycs-santiago-chile-genesys", self.DAY1)
+        self.event("2026-ycs-santiago-chile-advance", self.DAY1 + self.DAY2)
+        # Pairings and standings, or plan() finds nothing worth building and
+        # the run stops before it gets this far.
+        posts = [{"kind": "pairings" if i % 2 else "standings", "url": u}
+                 for i, u in enumerate(self.DAY1 + self.DAY2)]
+        ranked = [("2026-ycs-santiago-chile-advance", posts, "2026-11-29")]
+
+        def fake_build_one(f, slug, posts, ended, limit, known=None):
+            return ({"event": slug, "sample": False, "coverageBy": "Konami",
+                     "built": 1, "updated": ended, "formats": []}, [], {}, [])
+        manifest = self.root.parent / "events.json"
+        argv = ["run.py", "--cache", str(self.root.parent / "cache"), "--archive", str(self.root),
+                "--manifest", str(manifest)]
+        with mock.patch.object(sys, "argv", argv), \
+             mock.patch.object(run, "Fetcher",
+                               lambda **kw: types.SimpleNamespace(get=lambda u, **k: "<urlset/>")), \
+             mock.patch.object(run, "parse_sitemap_index", lambda x: []), \
+             mock.patch.object(run, "events_by_recency", lambda *a: ranked), \
+             mock.patch.object(run, "coherence_problem", lambda *a: None), \
+             mock.patch.object(run, "build_one", fake_build_one), \
+             redirect_stdout(io.StringIO()) as out:
+            run.main()
+        self.assertFalse((self.root / "2026-ycs-santiago-chile-genesys").exists())
+        self.assertIn("Retired 2026-ycs-santiago-chile-genesys", out.getvalue())
+        listed = [e["slug"] for e in json.loads(manifest.read_text())["events"]]
+        self.assertEqual(listed, ["2026-ycs-santiago-chile-advance"])
