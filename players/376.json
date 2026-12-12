@@ -563,9 +563,6 @@
   "Juan Pablo Vera": [
     {"e":"wcs-2010","deck":"Frog OTK"}
   ],
-  "Khoakevin V.": {
-    "as": "Khoakevin Quoc Vo"
-  },
   "Riley W.": {
     "as": "Riley Michael Wilhelm"
   },
@@ -574,5 +571,8 @@
   },
   "Ethan M.": {
     "as": "Ethan Douglass Mammen"
+  },
+  "Khoakevin V.": {
+    "as": "Khoakevin Quoc Vo"
   }
 }
