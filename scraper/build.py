@@ -384,7 +384,15 @@ def round_key(post) -> tuple[str, Any]:
 #     its posts no event's coverage, and the Remote Duel YCS is found under
 #     its own name. Which also had to stop reading "&" and "and" as different
 #     words, or it would have been named "2026 North".
-BUILD_VERSION = 70
+#  71 A name broken into words another way is that name. YCS Santiago 2026's
+#     Genesys Final seats "Yu Hao Ye", and its winner post says
+#     "Congratulations to Yuhao Ye": read word by word, only "Ye" was there,
+#     one word is not identification, and the event had no champion. Two of a
+#     name's words written as one, or one written as two, are found now --
+#     still as the words they are, so "Yuhao" alone is not "Yu Hao Ye". Every
+#     champion in the archive was recomputed with the old and new matching and
+#     this is the one that changes.
+BUILD_VERSION = 71
 
 
 @dataclass
