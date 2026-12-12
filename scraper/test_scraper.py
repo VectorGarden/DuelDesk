@@ -8246,6 +8246,56 @@ class TestOneDuelistOneName(unittest.TestCase):
     def test_a_different_surname_is_a_different_Duelist(self):
         self.assertEqual(self.fold(Steven_Trifunoski=["a"], Steven_Trifunovic=["b"]), {})
 
+    def test_a_name_broken_into_words_another_way_is_one_Duelist(self):
+        # Konami writes "Yuhao Ye" in most events and "Yu Hao Ye" in three.
+        # The page kept is the spelling the coverage mostly uses.
+        self.assertEqual(self.fold(Yu_Hao_Ye=["a", "b"], Yuhao_Ye=["c", "d", "e"]),
+                         {"Yu Hao Ye": "Yuhao Ye"})
+        self.assertEqual(self.fold(Jin_Wei_Liu=["a", "b"], Jinwei_Liu=["c"]),
+                         {"Jinwei Liu": "Jin Wei Liu"})
+
+    def test_the_same_letters_in_one_event_are_still_one_Duelist(self):
+        # YCS Hartford's pairings say "Jamarious Duane Watkins" and its
+        # standings "jamarious duane watkins". Sharing an event is what proves
+        # two spellings are two people when a word differs; when every letter
+        # is the same it is one person typed twice. And mixed case is kept over
+        # a form filled in all lower case.
+        self.assertEqual(self.fold(Jamarious_Duane_Watkins=["hartford"],
+                                   jamarious_duane_watkins=["hartford"]),
+                         {"jamarious duane watkins": "Jamarious Duane Watkins"})
+        self.assertEqual(self.fold(Shaquille_Carlton_Payne=["hartford"],
+                                   Shaquille_Carlton_payne=["hartford"]),
+                         {"Shaquille Carlton payne": "Shaquille Carlton Payne"})
+
+    def test_a_digit_is_not_a_spelling(self):
+        # Teams are told apart by them: Brick Squad 1 and Brick Squad 2 entered
+        # the same event.
+        self.assertEqual(self.fold(Brick_Squad_1=["vegas"], Brick_Squad_2=["vegas"]), {})
+
+    def test_both_folds_together(self):
+        # A spelling folded onto a name that is itself a dropped initial goes
+        # all the way to the fuller name, not to a page that no longer exists.
+        self.assertEqual(
+            self.fold(Steven_trifunoski=["a"], Steven_Trifunoski=["b", "c"],
+                      **{"Steven_J._Trifunoski": ["d"]}),
+            {"Steven trifunoski": "Steven J. Trifunoski",
+             "Steven Trifunoski": "Steven J. Trifunoski"})
+
+    def test_a_folded_spelling_still_finds_its_Duelist(self):
+        import archive, tempfile
+        tmp = Path(tempfile.mkdtemp())
+        def event(who, other):
+            return {"event": "YCS", "updated": "2026-01-01", "sample": False,
+                    "ongoing": False, "coverageBy": "Konami",
+                    "formats": [{"format": "Genesys", "champion": None, "rounds": [
+                        {"id": "r1", "label": "R1", "pairings": [{"table": 1, "a": who, "b": other}]}]}]}
+        archive.write_event(tmp, "quebec", event("Yu Hao Ye", "Bo Peep"), [])
+        archive.write_event(tmp, "toronto", event("Yuhao Ye", "Ada Lovelace"), [])
+        archive.write_event(tmp, "denver", event("Yuhao Ye", "Cy Young"), [])
+        held = {k: v for s in archive.build_players(tmp).values() for k, v in s.items()}
+        self.assertEqual(sorted(r["e"] for r in held["Yuhao Ye"]), ["denver", "quebec", "toronto"])
+        self.assertEqual(held["Yu Hao Ye"], {"as": "Yuhao Ye"})
+
     def test_the_manifest_counts_a_champion_under_one_name(self):
         import archive, json, tempfile
         tmp = Path(tempfile.mkdtemp())
