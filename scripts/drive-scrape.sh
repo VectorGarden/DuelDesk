@@ -17,8 +17,8 @@
 # run at.
 #
 # Halts on: a fresh self-contradicting record, a round carrying nothing, the
-# archive losing an event, a batch that makes no progress, or a failed run. The
-# point of batches is to have somewhere to stop.
+# archive losing an event the run did not retire, a batch that makes no
+# progress, or a failed run. The point of batches is to have somewhere to stop.
 set -u
 
 MODE=${1:-rebuild}
@@ -32,6 +32,23 @@ esac
 STATE=$(mktemp -d)
 trap 'rm -rf "$STATE"' EXIT
 state(){ python3 scripts/archive-state.py; }
+
+# What a run retired, as "slug successor" lines, read off its own log.
+#
+# A run removes an event the coverage has become another event under a new
+# name (archive.moved_on), and says so: "Retired X: its coverage is Y now".
+# That is an event leaving the archive on purpose, and the halt below for an
+# event leaving it was the first thing to fail when it happened -- on YCS
+# Santiago's leftover, the run that retired it on its last batch.
+#
+# Nothing is excused that the run did not announce, and nothing whose
+# successor is not in the archive after it. A log that cannot be read excuses
+# nothing, which is the halt as it was.
+retired_in() {
+  gh run view "$1" --log 2>/dev/null | awk -F'\t' '{print $NF}' \
+    | sed -E 's/^[0-9TZ:.-]+ //' \
+    | sed -nE 's/^Retired ([^:]+): its coverage is ([^ ]+) now$/\1 \2/p' | sort -u
+}
 
 before=$(state)
 echo "$before" > "$STATE/0.json"
@@ -129,7 +146,19 @@ while true; do
 
   [ "$bad"  -gt 0 ] && { echo "HALT: contradicting records"; jq -r '.badRecords[]' <<<"$after"; break; }
   [ "$empt" -gt 0 ] && { echo "HALT: empty rounds";          jq -r '.emptyRounds[]' <<<"$after"; break; }
-  [ -n "$lost" ]    && { echo "HALT: archive lost $lost"; break; }
+  if [ -n "$lost" ]; then
+    retired="$(retired_in "$id")"
+    still=""
+    for slug in ${lost//,/ }; do
+      to=$(awk -v s="$slug" '$1 == s {print $2}' <<<"$retired")
+      if [ -n "$to" ] && jq -e --arg t "$to" '.slugs | index($t)' <<<"$after" >/dev/null; then
+        echo "    retired $slug: its coverage is $to now"
+      else
+        still="${still:+$still, }$slug"
+      fi
+    done
+    [ -n "$still" ] && { echo "HALT: archive lost $still"; break; }
+  fi
   if [ "$MODE" = rebuild ]; then
     [ "$nb" -ge "$behind" ] && { echo "HALT: no progress ($behind -> $nb)"; break; }
   else
