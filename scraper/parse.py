@@ -251,7 +251,9 @@ def split_team(cell: str) -> dict[str, Any]:
     a team called "TCG Masters" would otherwise lose half of itself to a rule
     for stripping province codes.
     """
-    name, _, rest = cell.partition(":")
+    # The last colon, not the first: a team's own name can hold one --
+    # "Degeneracy: Black Ops" -- and a Duelist's never does.
+    name, _, rest = cell.rpartition(":")
     members = [m.strip() for m in rest.split(",") if m.strip()]
     return {"name": name.strip() or cell.strip(), "members": members}
 
@@ -932,8 +934,16 @@ def parse_table(doc: str) -> Table | None:
                 # Electric Boogaloo", "Lift Yourself 1:58" -- and those come
                 # through team_row rather than here, but the comma keeps this
                 # off them whatever route they take.
+                #
+                # And at the last colon, not the first, for the same reason:
+                # the team is everything up to where the Duelist starts, and a
+                # team's name can hold a colon where a Duelist's never does.
+                # Split at the first, "Team Ninja Cats :): Yu, Ryan Linus" gave
+                # a team called "Team Ninja Cats" and a Duelist called "Ryan
+                # Linus ): Yu" -- and "Team: VACAYSHON: Lee, Zhen Hao" a team
+                # called "Team" and a Duelist "Zhen Hao VACAYSHON: Lee".
                 if ":" in text:
-                    before, _, after = text.partition(":")
+                    before, _, after = text.rpartition(":")
                     if before.strip() and "," in after:
                         team, text = before.strip(), after.strip()
                 text, spelt, played = read_annotation(text)

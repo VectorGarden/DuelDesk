@@ -6345,6 +6345,26 @@ class TestTheHeadersTheBlogActuallyWrites(unittest.TestCase):
         self.assertEqual(duel["a"]["name"], "Connor Joseph Lozano")
         self.assertEqual(duel["b"]["name"], "Adriane Earl Sun Suangco")
 
+    def test_a_team_whose_name_has_a_colon_of_its_own(self):
+        # The team is everything up to where the Duelist starts, which is the
+        # last colon, not the first. Read at the first, TEAM YCS Las Vegas
+        # 2020's "Team Ninja Cats :): Yu, Ryan Linus" was a team called "Team
+        # Ninja Cats" and a Duelist called "Ryan Linus ): Yu".
+        html = ("<html><head><title>Round 1 Pairings</title></head><body>"
+                "<table><tbody>"
+                "<tr><td>Table</td><td>Player 1</td><td>vs.</td><td>Player 2</td></tr>"
+                "<tr><td>298</td><td>TrifSamuraiXI: Arunnaveesiri, Ittipat</td><td>vs.</td>"
+                "<td>Team Ninja Cats :): Yu, Ryan Linus</td></tr>"
+                "</tbody></table></body></html>")
+        row = parse_post(html).table.rows[0]
+        self.assertEqual(row["b"]["name"], "Team Ninja Cats :)")
+        self.assertEqual(row["duels"][0]["b"]["name"], "Ryan Linus Yu")
+
+    def test_a_standings_team_whose_name_has_a_colon_of_its_own(self):
+        from parse import split_team
+        self.assertEqual(split_team("Degeneracy: Black Ops: Ada B., Bo C."),
+                         {"name": "Degeneracy: Black Ops", "members": ["Ada B.", "Bo C."]})
+
     def test_three_rows_of_one_team_pair_are_one_match(self):
         # TEAM YCS Las Vegas 2020 writes its cut with the team on every
         # Duelist and no announcement row at all. Read a row at a time, its
