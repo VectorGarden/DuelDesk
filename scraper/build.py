@@ -376,7 +376,15 @@ def round_key(post) -> tuple[str, Any]:
 #     being the older, was not rebuilt after the morning of its last day. One
 #     event with both formats now -- not counting the booster set Duelist's
 #     Advance, the one other thing the word names on the blog.
-BUILD_VERSION = 69
+#  70 A folder is not an event. Konami filed two VIP qualifier location lists
+#     under /2026/ycs/vip-qualifier/, the path was read as an event's slug,
+#     and the 2026 North and Latin America Remote Duel YCS, played inside that
+#     folder's dates, went to the site as vip-qualifier. Every event folder
+#     Konami has used carries a date, and this one did not; it is a topic now,
+#     its posts no event's coverage, and the Remote Duel YCS is found under
+#     its own name. Which also had to stop reading "&" and "and" as different
+#     words, or it would have been named "2026 North".
+BUILD_VERSION = 70
 
 
 @dataclass
