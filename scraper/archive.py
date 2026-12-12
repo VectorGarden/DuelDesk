@@ -466,6 +466,13 @@ def one_person(seated: dict[str, set[str]]) -> dict[str, str]:
     only for counting a Duelist across events: what each event published is
     what it published, and this does not touch it.
     """
+    spelt = same_letters(seated)
+    if spelt:
+        merged: dict[str, set[str]] = defaultdict(set)
+        for name, events in seated.items():
+            merged[spelt.get(name, name)] |= events
+        seated = merged
+
     ends: dict[tuple[str, str], list[str]] = defaultdict(list)
     for name in seated:
         if len(words := name.split()) >= 2:
@@ -493,7 +500,52 @@ def one_person(seated: dict[str, set[str]]) -> dict[str, str]:
         if seated[short] & seated[long_]:
             continue
         folded[short] = long_
-    return folded
+    return {**{name: folded.get(to, to) for name, to in spelt.items()}, **folded}
+
+
+# A name's letters and digits and nothing else, in one case: what two spellings
+# of it have in common when they disagree only about spaces, hyphens, full
+# stops and capitals. Digits are kept, because they are how teams differ --
+# "Brick Squad 1" and "Brick Squad 2" entered the same event.
+_LETTERS = re.compile(r"[\W_]+")
+
+
+def same_letters(seated: dict[str, set[str]]) -> dict[str, str]:
+    """Names that are one name written with its words broken another way.
+
+    Konami writes "Yuhao Ye" in most events and "Yu Hao Ye" in three; "Kamal
+    Derrick El Crooks-Valdez" in 42 and "Kamal Derrick El Crooks Valdez" in 27;
+    "Jamarious Duane Watkins" in the pairings of YCS Hartford and "jamarious
+    duane watkins" in its standings. Each was two pages, each with part of one
+    Duelist's record.
+
+    Every letter the same and in the same order is a far stronger likeness than
+    the inserted initial one_person otherwise folds on, so this does not ask
+    what that asks. Above all it does not ask that the two never share an
+    event: they often do, because the pairings and the standings of one event
+    are typed apart, and of the 121 spellings in this archive that share one,
+    every one is a person written twice -- a capital, a full stop, a hyphen --
+    or a team, which a digit keeps apart.
+
+    The spelling kept is the one seated in the most events, so a Duelist's page
+    is under the name the coverage mostly uses; then one in mixed case, since
+    "MARK W REID" and "mark w reid" are how a form was filled in rather than
+    how a name is written; then the one with more of its words capitalised,
+    "Shaquille Carlton Payne" over "Shaquille Carlton payne".
+    """
+    groups: dict[str, list[str]] = defaultdict(list)
+    for name in seated:
+        if key := _LETTERS.sub("", name.casefold()):
+            groups[key].append(name)
+    out: dict[str, str] = {}
+    for names in groups.values():
+        if len(names) < 2:
+            continue
+        keep = max(names, key=lambda n: (len(seated[n]),
+                                         n not in (n.lower(), n.upper()),
+                                         sum(w[:1].isupper() for w in n.split()), n))
+        out.update({n: keep for n in names if n != keep})
+    return out
 
 
 PLAYERS = "players"
