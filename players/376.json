@@ -296,8 +296,6 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Andre Vincenzo Castro Bonelli": [
@@ -566,13 +564,13 @@
   "Riley W.": {
     "as": "Riley Michael Wilhelm"
   },
-  "Thomas P.": {
-    "as": "Thomas Dang Pham"
+  "Khoakevin V.": {
+    "as": "Khoakevin Quoc Vo"
   },
   "Ethan M.": {
     "as": "Ethan Douglass Mammen"
   },
-  "Khoakevin V.": {
-    "as": "Khoakevin Quoc Vo"
+  "Thomas P.": {
+    "as": "Thomas Dang Pham"
   }
 }

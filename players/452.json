@@ -190,7 +190,6 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-team-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 64"}
   ],
   "Omar Garcia Salcedo": [
@@ -598,12 +597,10 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Mariano Arnoldo Haroldo Moreno Proboste": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Gaston Ezequiel Gimenez": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Adolfo de Jesus Aquino Saravia": [
     {"e":"uds-2016-elsalvador"}
@@ -617,11 +614,11 @@
   "Rafael C.": {
     "as": "Rafael Andres Fernando Hernandez Canales"
   },
-  "Christopher Y.": {
-    "as": "Christopher Henry Yu"
-  },
   "Zhufeng L.": {
     "as": "Zhufeng Liu"
+  },
+  "Christopher Y.": {
+    "as": "Christopher Henry Yu"
   },
   "Dawson B.": {
     "as": "Dawson Kristopher Boger"

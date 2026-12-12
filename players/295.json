@@ -584,8 +584,7 @@
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Esteban Eduardo Ramirez": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Yajun Yan": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
@@ -596,11 +595,8 @@
   "Jefferson P.": {
     "as": "Jefferson Alves de Oliveira Pires"
   },
-  "Thaddeus B.": {
-    "as": "Thaddeus Thomas Bingham"
-  },
-  "Aaron F.": {
-    "as": "Aaron Chase Furman"
+  "Chester H.": {
+    "as": "Chester Hawk Henson"
   },
   "Marcellus T.": {
     "as": "Marcellus James Thiry"
@@ -608,7 +604,10 @@
   "Rick W.": {
     "as": "Rick William Winspear"
   },
-  "Chester H.": {
-    "as": "Chester Hawk Henson"
+  "Thaddeus B.": {
+    "as": "Thaddeus Thomas Bingham"
+  },
+  "Aaron F.": {
+    "as": "Aaron Chase Furman"
   }
 }

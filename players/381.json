@@ -389,7 +389,6 @@
   "Cristopher Alexander Madariaga Nunez": [
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Jan Rayden Tasarra": [
@@ -511,17 +510,16 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Isaias Alexis Lorca": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Brad Harol Ore Mallma": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Johny V.": {
-    "as": "Johny Tran Vu"
-  },
   "Julie T.": {
     "as": "Julie Jin Tomanio"
+  },
+  "Johny V.": {
+    "as": "Johny Tran Vu"
   },
   "Kennedy L.": {
     "as": "Kennedy Le"

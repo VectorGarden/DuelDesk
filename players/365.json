@@ -260,7 +260,6 @@
   "Leonardo Alexi Lopez Pezo": [
     {"e":"2018-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Juan Pablo Asenjo Riquelme": [
@@ -549,10 +548,10 @@
   "Jovani P.": {
     "as": "Jovani Joel Perea"
   },
-  "Lucas H.": {
-    "as": "Lucas James Henigan"
-  },
   "Vishnu P.": {
     "as": "Vishnu Pandian"
+  },
+  "Lucas H.": {
+    "as": "Lucas James Henigan"
   }
 }

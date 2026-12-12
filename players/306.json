@@ -540,8 +540,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Joaquin Andres Fuentes Hernandez": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Austin Edward Cintron": [
     {"e":"na-ygoc-2022"}
@@ -555,11 +554,11 @@
   "Gianfranco Pedro Aguilar Castro": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Felipe A.": {
-    "as": "Felipe Dias Antunes"
-  },
   "Jefferson C.": {
     "as": "Jefferson Henrique De Castro"
+  },
+  "Felipe A.": {
+    "as": "Felipe Dias Antunes"
   },
   "Danny T.": {
     "as": "Danny Paul Trevino"

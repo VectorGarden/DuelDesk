@@ -514,8 +514,7 @@
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
   "Francisco Javier Torres Anabalon": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Andrew Umana Quiros": [
     {"e":"remote-duel-ycs-january-2026"}
@@ -526,10 +525,10 @@
   "Alfonso O.": {
     "as": "Alfonso Alonso Ocampo"
   },
-  "Salvador L.": {
-    "as": "Salvador Alexander Lopez"
-  },
   "Nikolas R.": {
     "as": "Nikolas Antonio Rincon"
+  },
+  "Salvador L.": {
+    "as": "Salvador Alexander Lopez"
   }
 }

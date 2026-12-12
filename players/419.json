@@ -123,8 +123,7 @@
   ],
   "Enzo Balboni Perez": [
     {"e":"201603-santiago-chile"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Pedro Nicolas Gamboa Minio": [
     {"e":"201603-santiago-chile"}
@@ -489,11 +488,11 @@
   "Stephen D.": {
     "as": "Stephen Albert DeNise"
   },
-  "Ian U.": {
-    "as": "Ian Christopher Delacruz Ulep"
-  },
   "Rodriquis E.": {
     "as": "Rodriquis Ramone Evans"
+  },
+  "Ian U.": {
+    "as": "Ian Christopher Delacruz Ulep"
   },
   "Shaun L.": {
     "as": "Shaun Christopher Lopez"

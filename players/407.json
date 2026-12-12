@@ -278,8 +278,6 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025","cut":"Top 8"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
@@ -709,10 +707,10 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
-  "Angel L.": {
-    "as": "Angel Alexander Lucas"
-  },
   "Ondrae M.": {
     "as": "Ondrae Charles Mathews"
+  },
+  "Angel L.": {
+    "as": "Angel Alexander Lucas"
   }
 }

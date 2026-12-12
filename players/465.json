@@ -650,8 +650,7 @@
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Joao Gustavo padilha Hoff": [
     {"e":"2026-south-america-wcq"}
@@ -674,8 +673,11 @@
   "Juan Carlos Jesus Jramillo Yupanqui": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Yucheng L.": {
-    "as": "Yucheng Li"
+  "Vivek S.": {
+    "as": "Vivek Naresh Sreenivasan"
+  },
+  "Wyatt B.": {
+    "as": "Wyatt Leland Brannock"
   },
   "Max C.": {
     "as": "Max Cardenas"
@@ -683,13 +685,10 @@
   "Brandon F.": {
     "as": "Brandon Bryan Ferrell"
   },
-  "Wyatt B.": {
-    "as": "Wyatt Leland Brannock"
-  },
-  "Vivek S.": {
-    "as": "Vivek Naresh Sreenivasan"
-  },
   "Kyle N.": {
     "as": "Kyle Aidan Nance"
+  },
+  "Yucheng L.": {
+    "as": "Yucheng Li"
   }
 }

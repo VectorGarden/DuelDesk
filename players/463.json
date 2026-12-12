@@ -335,8 +335,7 @@
   ],
   "Vicente Marcelo Mazuela Villarroel": [
     {"e":"2023-ycs-santiago-chile"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Francisco Hernan Castro Concha": [
     {"e":"2023-ycs-santiago-chile"},
@@ -448,8 +447,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Benjamin Alexis Rivera San Martin": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Pavel Enmanuel Tripul Olano": [
     {"e":"remote-duel-ycs-january-2024"}
@@ -466,11 +464,11 @@
   "Ethan S.": {
     "as": "Ethan Robert Senecal"
   },
-  "Gerardo R.": {
-    "as": "Gerardo Isaac Rubalcava"
-  },
   "Blake J.": {
     "as": "Blake Michael Jones"
+  },
+  "Gerardo R.": {
+    "as": "Gerardo Isaac Rubalcava"
   },
   "Aiden G.": {
     "as": "Aiden Gastelum"

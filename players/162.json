@@ -622,8 +622,7 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Hernan Felipe Godoy Rojas": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Chris M. Ruderschmidt": [
     {"e":"na-ygoc-2022"}
@@ -631,10 +630,10 @@
   "Shogo Tanaka": [
     {"e":"wcs-2010","deck":"Frog Monarch"}
   ],
-  "Nicholas N.": {
-    "as": "Nicholas Paul Natalello"
-  },
   "Ittipat A.": {
     "as": "Ittipat Arunnaveesiri"
+  },
+  "Nicholas N.": {
+    "as": "Nicholas Paul Natalello"
   }
 }

@@ -46,7 +46,6 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
   "Ari Fletcher Bredbenner": [
@@ -575,11 +574,11 @@
   "Diego M.": {
     "as": "Diego Teodoro Medeiros"
   },
-  "Brian G.": {
-    "as": "Brian Jesus Garcia"
-  },
   "Tyriq H.": {
     "as": "Tyriq Marquis Dewonye Hayes"
+  },
+  "Brian G.": {
+    "as": "Brian Jesus Garcia"
   },
   "Fernando L.": {
     "as": "Fernando Miguel Lucas"

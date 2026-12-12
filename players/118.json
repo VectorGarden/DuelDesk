@@ -348,7 +348,6 @@
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-january-2024"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
@@ -455,7 +454,6 @@
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Lucas John Gauthier": [
@@ -524,11 +522,11 @@
   "Dany Sebastian Narvaez Quispe": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Omar R.": {
-    "as": "Omar R. Ramos"
-  },
   "Sidney E.": {
     "as": "Sidney Theodore Elias"
+  },
+  "Omar R.": {
+    "as": "Omar R. Ramos"
   },
   "Nicholas B.": {
     "as": "Nicholas Alexander Boswell"

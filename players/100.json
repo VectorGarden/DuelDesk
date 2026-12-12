@@ -460,8 +460,7 @@
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-south-america-wcq"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Andres Vinicio Rivadeneira Zapata": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -643,8 +642,7 @@
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Ral Enrique Arevalo Calderon": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Matheus A.": {
     "as": "Matheus Daniel Alves"

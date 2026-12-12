@@ -307,8 +307,6 @@
     {"e":"2026-ycs-houston","f":"Genesys","cut":"Final","deck":"Angelechy"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024","cut":"Top 32"},
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
@@ -448,8 +446,6 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025","cut":"Top 16"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
@@ -767,7 +763,6 @@
   ],
   "Halton Meyer Lescano Lazaro": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Jean Pierre Salcedo Ramirez": [

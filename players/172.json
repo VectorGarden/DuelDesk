@@ -474,8 +474,7 @@
   ],
   "Pedro Rafael Level Rondon": [
     {"e":"2024-team-ycs-santiago-chile"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Samuel Ignacio Napanga": [
     {"e":"2024-team-ycs-santiago-chile"}
@@ -563,9 +562,7 @@
   "Bernardo Evaristo Fernandez Penilla": [
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"}
   ],
   "Luis Humberto Presuel Camelo": [
     {"e":"2025-ycs-merida-mexico"}

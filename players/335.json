@@ -443,7 +443,6 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-february-2025","cut":"Top 4"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
@@ -566,8 +565,7 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys","cut":"Top 8","deck":"Magistus Witchcrafter"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys","cut":"Final"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys","cut":"Final"}
   ],
   "Delta-Force": [
     {"e":"2026-team-ycs-la-paz-bolivia"}

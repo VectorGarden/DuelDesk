@@ -476,7 +476,6 @@
   "Jose Ignacio Parada Irulao": [
     {"e":"2023-team-ycs-sao-paulo"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Carmini Lucio Dos Santos Scarpelli": [
@@ -512,8 +511,6 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Manuel Sebastian Meza Varela": [
@@ -662,14 +659,13 @@
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Leonardo Esteban Guerrero Ormeno": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
-  "Nicolo M.": {
-    "as": "Nicolo Matela Magallanes"
-  },
   "Isacc Z.": {
     "as": "Isacc Aaron Zepeda"
+  },
+  "Nicolo M.": {
+    "as": "Nicolo Matela Magallanes"
   },
   "Mohammad S.": {
     "as": "Mohammad Ishaq Sumaira"

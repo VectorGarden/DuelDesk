@@ -304,7 +304,6 @@
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Peter Herbert Mitchell": [
@@ -648,8 +647,7 @@
   ],
   "Jesus Sebastian Salvucci": [
     {"e":"2025-ycs-buenos-aires-argentina"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Cristian Nahuel Nieva Fonseca": [
     {"e":"2025-ycs-buenos-aires-argentina"}
@@ -690,13 +688,10 @@
   ],
   "Nicolas Alexander Doddis Heinz": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"}
   ],
   "Rodrigo Tomas Mendez Torres": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Pedro Henrique Abrahao Dos Santos": [
     {"e":"remote-duel-ycs-february-2025"}

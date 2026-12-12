@@ -535,8 +535,7 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
   ],
   "Ramses Maximiliano Salazar More": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Victor Armando Valenzuela": [
     {"e":"na-ygoc-2022"}
@@ -547,11 +546,11 @@
   "Mitzy Ormeño Soria": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Emanuel R.": {
-    "as": "Emanuel Ramirez"
-  },
   "Ronald Y.": {
     "as": "Ronald Do Young"
+  },
+  "Emanuel R.": {
+    "as": "Emanuel Ramirez"
   },
   "Shaun M.": {
     "as": "Shaun Bruce McDonald"

@@ -82,7 +82,6 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced","cut":"Top 4","deck":"Power Patron Elfnote Ars Magna"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"na-ygoc-2022"},
     {"e":"remote-duel-ycs-february-2025","cut":"Top 32"},
     {"e":"ycs-lima-peru-2023"},
@@ -783,18 +782,16 @@
   ],
   "Jose Pablo Rieutord Izquierdo": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"}
   ],
   "Luahn De Souza Pereira": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Kelvin Y.": {
-    "as": "Kelvin Ye"
-  },
   "Ariel D.": {
     "as": "Ariel Steven Davis"
+  },
+  "Kelvin Y.": {
+    "as": "Kelvin Ye"
   },
   "Dylan I.": {
     "as": "Dylan Nasem Issak"

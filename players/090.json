@@ -654,12 +654,10 @@
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Renato Alonso Acevedo Jaramillo": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Jenny Beatriz Diaz Carrasco": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"}
   ],
   "Marci Miguel Perez Garcia": [
     {"e":"remote-duel-ycs-january-2026"}
@@ -670,10 +668,10 @@
   "Gabriel Netz": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
-  "Deylan P.": {
-    "as": "Deylan James Pitkin"
-  },
   "Raleigh J.": {
     "as": "Raleigh John Jungemann"
+  },
+  "Deylan P.": {
+    "as": "Deylan James Pitkin"
   }
 }

@@ -66,8 +66,7 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-south-america-wcq"},
     {"e":"2024-team-ycs-santiago-chile"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Omar Santiago Leon Perez": [
     {"e":"2013-south-american-wcq-championships"},
@@ -683,13 +682,13 @@
   "Georgiy K.": {
     "as": "Georgiy Andreyevich Kachurin"
   },
+  "Kyle R.": {
+    "as": "Kyle Alan Rohrer"
+  },
   "Jesus C.": {
     "as": "Jesus Chavez Campas"
   },
   "Francis N.": {
     "as": "Francis Huy Nguyen"
-  },
-  "Kyle R.": {
-    "as": "Kyle Alan Rohrer"
   }
 }
