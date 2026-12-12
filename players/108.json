@@ -185,8 +185,11 @@
     {"e":"2015-ycs-chicago"},
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
   ],
-  "Charly Sandoval-Montes": [
-    {"e":"2015-north-american-wcq"}
+  "Charly Sandoval Montes": [
+    {"e":"2015-north-american-wcq"},
+    {"e":"2016-ycs-minneapolis"},
+    {"e":"201611-anaheim-ca"},
+    {"e":"201703-uds-winter-invitational-las-vegas"}
   ],
   "Stephen Wayne Borden-Cluett": [
     {"e":"2015-north-american-wcq"}
@@ -221,11 +224,6 @@
   "Luis Mario Sustaita Arrieta": [
     {"e":"2016-ycs-mexico-city"},
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
-  ],
-  "Charly Sandoval Montes": [
-    {"e":"2016-ycs-minneapolis"},
-    {"e":"201611-anaheim-ca"},
-    {"e":"201703-uds-winter-invitational-las-vegas"}
   ],
   "Alistair Phililp": [
     {"e":"2016-ycs-minneapolis"}
@@ -569,6 +567,9 @@
   "Javier Esteban Villegas Uribe": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Charly Sandoval-Montes": {
+    "as": "Charly Sandoval Montes"
+  },
   "Sara S.": {
     "as": "Sara Sarao"
   },

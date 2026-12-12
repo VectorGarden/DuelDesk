@@ -263,8 +263,12 @@
   "Steven Jonathan Dingus": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
-  "Petervu Nguyen": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
+  "Peter Vu Nguyen": [
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2019-03-atlanta-ga"},
+    {"e":"2019-ycs-chicago"},
+    {"e":"2022-ycs-minneapolis"},
+    {"e":"na-ygoc-2022"}
   ],
   "Kristin Edith Anderson": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -319,11 +323,6 @@
     {"e":"2025-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
-  "Peter Vu Nguyen": [
-    {"e":"2019-03-atlanta-ga"},
-    {"e":"2022-ycs-minneapolis"},
-    {"e":"na-ygoc-2022"}
-  ],
   "Antonio WV Mari": [
     {"e":"2019-03-atlanta-ga"},
     {"e":"2020-team-ycs-las-vegas"}
@@ -348,9 +347,6 @@
   ],
   "Jose Paniel Cantuta Canaviri": [
     {"e":"2019-south-america-wcq"}
-  ],
-  "PeterVu Nguyen": [
-    {"e":"2019-ycs-chicago"}
   ],
   "Luke Griffen Oliver": [
     {"e":"2019-ycs-chicago"},
@@ -411,9 +407,12 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
-  "Andy-Nghia Trong Nguyen": [
+  "Andy Nghia Trong Nguyen": [
     {"e":"2022-11-ycs-pasadena"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2026-04-team-ycs-las-vegas"}
   ],
   "Draven Michael Chapple": [
     {"e":"2022-11-ycs-pasadena"},
@@ -558,11 +557,6 @@
     {"e":"2025-04-ycs-houston"},
     {"e":"2025-05-ycs-providence"}
   ],
-  "Andy Nghia Trong Nguyen": [
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2026-04-team-ycs-las-vegas"}
-  ],
   "Luis Fernando Bogantes Zamora": [
     {"e":"2024-team-ycs-san-jose-costa-rica"}
   ],
@@ -657,13 +651,22 @@
   "Jeanpiere Heli Leon Leon": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Petervu Nguyen": {
+    "as": "Peter Vu Nguyen"
+  },
+  "PeterVu Nguyen": {
+    "as": "Peter Vu Nguyen"
+  },
+  "Andy-Nghia Trong Nguyen": {
+    "as": "Andy Nghia Trong Nguyen"
+  },
   "Christian P.": {
     "as": "Christian Paul Gregorio Pascua"
   },
-  "Solomon S.": {
-    "as": "Solomon Grant Skuljicak"
-  },
   "Jose G.": {
     "as": "Jose Francisco Ramirez Gonzalez"
+  },
+  "Solomon S.": {
+    "as": "Solomon Grant Skuljicak"
   }
 }

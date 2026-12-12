@@ -73,14 +73,25 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Brendan Michael O’Hearn": [
+  "Brendan Michael OHearn": [
     {"e":"2014-ycs-philadelphia-pa"},
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2016-north-american-wcq"},
     {"e":"2016-ycs-minneapolis"},
     {"e":"2017-north-american-wcq"},
     {"e":"2018-09-200th-ycs-columbus-oh"},
-    {"e":"2018-ycs-memphis"}
+    {"e":"2018-ycs-memphis"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2025-ycs-vancouver"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Genesys"},
+    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Robert Merwin Miller": [
     {"e":"2014-ycs-philadelphia-pa"},
@@ -358,19 +369,6 @@
   "Jonathan Michael Kelly": [
     {"e":"2023-ycs-indianapolis"}
   ],
-  "Brendan Michael OHearn": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2025-ycs-vancouver"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Genesys"},
-    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Anthony Stephen Pototzky": [
     {"e":"2023-ycs-richmond"},
     {"e":"2025-north-america-wcq"},
@@ -519,6 +517,9 @@
   "Kevin Wing Yu": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Brendan Michael O’Hearn": {
+    "as": "Brendan Michael OHearn"
+  },
   "Gustavo R.": {
     "as": "Gustavo Bordon Ribeiro"
   },

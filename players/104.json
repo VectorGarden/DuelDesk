@@ -308,9 +308,14 @@
   "Teresa Ngoc Pham": [
     {"e":"2019-north-america-wcq"}
   ],
-  "Austin Micheal-Paul Moore": [
+  "Austin Micheal Paul Moore": [
     {"e":"2019-north-america-wcq"},
-    {"e":"2022-02-north-america-remote-duel-ycs"}
+    {"e":"2022-02-north-america-remote-duel-ycs"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Juan Adolfo Artica Reina": [
     {"e":"2019-team-ycs-lima-peru"},
@@ -479,13 +484,6 @@
     {"e":"2023-north-america-wcq"},
     {"e":"2024-north-america-wcq"}
   ],
-  "Austin Micheal Paul Moore": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Harold Geramie Stallings": [
     {"e":"2023-north-america-wcq"},
     {"e":"2023-ycs-indianapolis"},
@@ -631,6 +629,9 @@
   "Jin Woo Park": [
     {"e":"yu-gi-oh-world-championship-2013"}
   ],
+  "Austin Micheal-Paul Moore": {
+    "as": "Austin Micheal Paul Moore"
+  },
   "Ralph L.": {
     "as": "Ralph Youngjin Lee"
   },

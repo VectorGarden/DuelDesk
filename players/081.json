@@ -377,8 +377,9 @@
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
-  "Jonathan Jossue Mendez-Dondiego": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
+  "Jonathan Jossue Mendez Dondiego": [
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-12-ycs-anaheim"}
   ],
   "Ian Mitchell Pabito": [
     {"e":"2023-250th-ycs-in-los-angeles"}
@@ -438,9 +439,6 @@
   "Ryan L.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2026-04-team-ycs-las-vegas"}
-  ],
-  "Jonathan Jossue Mendez Dondiego": [
-    {"e":"2024-12-ycs-anaheim"}
   ],
   "Benjamin Joseph Wing Nabours": [
     {"e":"2024-north-america-wcq"},
@@ -530,6 +528,9 @@
   "Iker Matias Ramirez Villacorta": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Jonathan Jossue Mendez-Dondiego": {
+    "as": "Jonathan Jossue Mendez Dondiego"
+  },
   "Edward Vargas": {
     "as": "Edward J. Vargas"
   },

@@ -116,7 +116,8 @@
   ],
   "Rodrigo Cortez Tapia": [
     {"e":"2014-ycs-mexico-d-f"},
-    {"e":"2024-central-america-wcq"}
+    {"e":"2024-central-america-wcq"},
+    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Juan Pablo Munoz Trujillo": [
     {"e":"2014-ycs-mexico-d-f"}
@@ -538,9 +539,6 @@
   "Sergio David Saracho": [
     {"e":"2025-ycs-buenos-aires-argentina"}
   ],
-  "Rodrigo Cortez tapia": [
-    {"e":"2025-ycs-mexico-city-mexico"}
-  ],
   "Oscar Omar Escobar": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
@@ -550,6 +548,9 @@
   "Tyler Tran": [
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
+  "Rodrigo Cortez tapia": {
+    "as": "Rodrigo Cortez Tapia"
+  },
   "Guilherme V.": {
     "as": "Guilherme De Campos Vieira"
   },

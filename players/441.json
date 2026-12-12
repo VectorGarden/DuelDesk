@@ -599,7 +599,8 @@
     {"e":"2024-ycs-guadalajara-mexico"}
   ],
   "Ivan Arfaxad De Jesus Moreno Garcia": [
-    {"e":"2024-ycs-guadalajara-mexico"}
+    {"e":"2024-ycs-guadalajara-mexico"},
+    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Luis Carlos Castro": [
     {"e":"2024-ycs-guayaquil-ecuador"}
@@ -664,9 +665,6 @@
   "Ariel Armando Mendoza Lopez": [
     {"e":"2025-ycs-merida-mexico"}
   ],
-  "Ivan Arfaxad de Jesus Moreno Garcia": [
-    {"e":"2025-ycs-mexico-city-mexico"}
-  ],
   "Angel Zoe Nunez Rodriguez": [
     {"e":"2026-02-300th-na"}
   ],
@@ -720,6 +718,9 @@
   "Eduardo Cortes": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
+  "Ivan Arfaxad de Jesus Moreno Garcia": {
+    "as": "Ivan Arfaxad De Jesus Moreno Garcia"
+  },
   "Nathanial O.": {
     "as": "Nathanial Adam Oftana"
   }

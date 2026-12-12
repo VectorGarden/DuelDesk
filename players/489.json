@@ -173,7 +173,8 @@
     {"e":"2026-02-300th-na"}
   ],
   "Juan Cruz Vallebona": [
-    {"e":"201603-santiago-chile"}
+    {"e":"201603-santiago-chile"},
+    {"e":"2025-ycs-buenos-aires-argentina"}
   ],
   "Ed Elton Devera Paleozoic Acepcion": [
     {"e":"201611-anaheim-ca","cut":"Top 4"}
@@ -574,9 +575,6 @@
   "Daniela Chetri": [
     {"e":"2025-ycs-buenos-aires-argentina"}
   ],
-  "Juan cruz Vallebona": [
-    {"e":"2025-ycs-buenos-aires-argentina"}
-  ],
   "Juan Carlos Araujo Ortega": [
     {"e":"2025-ycs-lima-peru"}
   ],
@@ -626,6 +624,9 @@
   "Renzo Alfieri Delfino Urquiaga": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Juan cruz Vallebona": {
+    "as": "Juan Cruz Vallebona"
+  },
   "Tej Amin": {
     "as": "Tej C. Amin"
   },

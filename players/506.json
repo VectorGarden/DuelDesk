@@ -338,6 +338,7 @@
   ],
   "Delshaun Adrian Mitchell": [
     {"e":"2019-north-america-wcq"},
+    {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-ycs-richmond"},
     {"e":"2026-02-300th-na","f":"Advanced"}
@@ -429,9 +430,6 @@
   "Thomas John": [
     {"e":"2022-ycs-charlotte"}
   ],
-  "DelShaun Adrian Mitchell": [
-    {"e":"202205-ycs-hartford-ct"}
-  ],
   "Lucas P Verrecchia": [
     {"e":"202205-ycs-hartford-ct"}
   ],
@@ -470,8 +468,10 @@
   "Claudio U.": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
-  "BBcitas": [
-    {"e":"2023-team-ycs-sao-paulo"}
+  "BBCITAS": [
+    {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
   "Alan Humberto Parra Quintero": [
     {"e":"2023-ycs-cancun-mexico"},
@@ -529,10 +529,6 @@
   ],
   "Luis Esteban Bogantes Montero": [
     {"e":"2024-team-ycs-san-jose-costa-rica"}
-  ],
-  "BBCITAS": [
-    {"e":"2024-team-ycs-santiago-chile"},
-    {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
   "Louis Elin Macias Carbajal": [
     {"e":"2024-ycs-guadalajara-mexico"}
@@ -617,6 +613,15 @@
   "Jefferson Varas": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "DelShaun Adrian Mitchell": {
+    "as": "Delshaun Adrian Mitchell"
+  },
+  "BBcitas": {
+    "as": "BBCITAS"
+  },
+  "Bbcitas": {
+    "as": "BBCITAS"
+  },
   "Brenno M.": {
     "as": "Brenno Machado Maciel"
   },

@@ -45,6 +45,7 @@
   ],
   "Jorge Jesus Trujillo Aranda": [
     {"e":"2014-ycs-lima-peru"},
+    {"e":"2025-ycs-lima-peru"},
     {"e":"ycs-lima-peru-2023"}
   ],
   "Jesus Antonio Gutierrez Diaz": [
@@ -170,7 +171,8 @@
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
   "Ruan Everton De Silveira Azevedo": [
-    {"e":"2017-south-american-wcq","cut":"Top 64"}
+    {"e":"2017-south-american-wcq","cut":"Top 64"},
+    {"e":"2022-ycs-rio-de-janeiro"}
   ],
   "Daniel Smith": [
     {"e":"2017-ycs-atlanta"}
@@ -354,9 +356,6 @@
     {"e":"2022-ycs-minneapolis"},
     {"e":"2023-ycs-indianapolis"}
   ],
-  "Ruan Everton de Silveira Azevedo": [
-    {"e":"2022-ycs-rio-de-janeiro"}
-  ],
   "Nathaniel William Benner": [
     {"e":"2023-05-ycs-philadelphia"}
   ],
@@ -469,9 +468,6 @@
   "Facundo Maximiliano Villalobo": [
     {"e":"2025-ycs-buenos-aires-argentina"}
   ],
-  "JORGE JESUS TRUJILLO ARANDA": [
-    {"e":"2025-ycs-lima-peru"}
-  ],
   "Diego Alonso Sanchez Parra": [
     {"e":"2025-ycs-lima-peru"}
   ],
@@ -502,6 +498,12 @@
   "Felipe Sartore Perez De Azevedo": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
+  "JORGE JESUS TRUJILLO ARANDA": {
+    "as": "Jorge Jesus Trujillo Aranda"
+  },
+  "Ruan Everton de Silveira Azevedo": {
+    "as": "Ruan Everton De Silveira Azevedo"
+  },
   "Stephen Roach": {
     "as": "Stephen D. Roach"
   },

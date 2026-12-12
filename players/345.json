@@ -429,8 +429,9 @@
     {"e":"2023-ycs-richmond"},
     {"e":"2024-ycs-raleigh"}
   ],
-  "Thomas Anthony Monti-Schultz": [
-    {"e":"2022-ycs-charlotte"}
+  "Thomas Anthony Monti Schultz": [
+    {"e":"2022-ycs-charlotte"},
+    {"e":"2024-ycs-raleigh"}
   ],
   "Sam Michael": [
     {"e":"2022-ycs-charlotte"},
@@ -569,9 +570,6 @@
   "Moises Israel Valtierrez Gaytan": [
     {"e":"2024-ycs-indianapolis"}
   ],
-  "Thomas Anthony Monti Schultz": [
-    {"e":"2024-ycs-raleigh"}
-  ],
   "Carlos Gabriel Baez Velez": [
     {"e":"2024-ycs-raleigh"},
     {"e":"2025-02-ycs-orlando","cut":"Top 64","deck":"Fiendsmith Maliss"},
@@ -639,6 +637,9 @@
   "Zhen Pei Teoh": [
     {"e":"yu-gi-oh-world-championship-2013"}
   ],
+  "Thomas Anthony Monti-Schultz": {
+    "as": "Thomas Anthony Monti Schultz"
+  },
   "Samuel B.": {
     "as": "Samuel Scott Blair"
   },

@@ -139,6 +139,7 @@
   ],
   "Jose de Jesus Dantes Garcia": [
     {"e":"2016-ycs-mexico-city"},
+    {"e":"2017-central-american-wcq"},
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
     {"e":"2018-central-america-wcq"}
   ],
@@ -210,9 +211,6 @@
   ],
   "Andres Josue Morales Salazar": [
     {"e":"2016-yu-gi-oh-championship-series-san-jose-costa-rica"}
-  ],
-  "Jose De Jesus Dantes Garcia": [
-    {"e":"2017-central-american-wcq"}
   ],
   "Santos G. Garcia": [
     {"e":"2017-north-american-wcq"}
@@ -494,9 +492,6 @@
   "Kuan-Lin Kuo": [
     {"e":"2022-ycs-niagara-falls"}
   ],
-  "jamarious duane watkins": [
-    {"e":"202205-ycs-hartford-ct"}
-  ],
   "Allec Robert Anand": [
     {"e":"202205-ycs-hartford-ct"}
   ],
@@ -546,10 +541,8 @@
   "Clayton S.": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
-  "Joo-Ho Ahn": [
-    {"e":"2023-ycs-cancun-mexico"}
-  ],
   "Joo Ho Ahn": [
+    {"e":"2023-ycs-cancun-mexico"},
     {"e":"2023-ycs-indianapolis","cut":"Top 32","deck":"Tearlaments"},
     {"e":"2023-ycs-vancouver","cut":"Top 8","deck":"Unchained"},
     {"e":"2024-02-team-ycs-las-vegas-nv","cut":"Top 16","deck":"Snake-Eye"},
@@ -664,17 +657,26 @@
   "Atsushi Fujiwara": [
     {"e":"yu-gi-oh-world-championship-2013"}
   ],
+  "Jose De Jesus Dantes Garcia": {
+    "as": "Jose de Jesus Dantes Garcia"
+  },
+  "jamarious duane watkins": {
+    "as": "Jamarious Duane Watkins"
+  },
+  "Joo-Ho Ahn": {
+    "as": "Joo Ho Ahn"
+  },
   "Joao C.": {
     "as": "Joao Pedro Queroga Caldas"
   },
   "Cameron N.": {
     "as": "Cameron Taylor Neal"
   },
-  "Benito G.": {
-    "as": "Benito Enrique Garcia"
-  },
   "Kolton S.": {
     "as": "Kolton Allan Schroeder"
+  },
+  "Benito G.": {
+    "as": "Benito Enrique Garcia"
   },
   "Nathan K.": {
     "as": "Nathan Yongjin Kim"

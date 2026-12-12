@@ -507,8 +507,9 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-north-america-wcq"}
   ],
-  "Arturo Navarro Jr": [
-    {"e":"2024-12-ycs-anaheim"}
+  "Arturo Navarro Jr.": [
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-10-ycs-anaheim"}
   ],
   "Gean Carlos Quintanilla Huaman": [
     {"e":"2024-south-america-wcq"}
@@ -547,9 +548,6 @@
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
-  ],
-  "Arturo Navarro Jr.": [
-    {"e":"2025-10-ycs-anaheim"}
   ],
   "Kyle Scott Mann": [
     {"e":"2025-10-ycs-anaheim"}
@@ -592,10 +590,13 @@
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Robby F.": {
-    "as": "Robby William Fish"
+  "Arturo Navarro Jr": {
+    "as": "Arturo Navarro Jr."
   },
   "Bryan C.": {
     "as": "Bryan Dejesus Collazo"
+  },
+  "Robby F.": {
+    "as": "Robby William Fish"
   }
 }

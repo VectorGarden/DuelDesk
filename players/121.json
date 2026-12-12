@@ -470,7 +470,8 @@
     {"e":"2023-05-ycs-philadelphia"}
   ],
   "Erin Dawn O’Neal": [
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-ycs-richmond"}
   ],
   "David Uriel Garcia Ordaz": [
     {"e":"2023-250th-ycs-in-los-angeles"}
@@ -488,9 +489,6 @@
   "Dillon Lee Wright": [
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-indianapolis"}
-  ],
-  "Erin Dawn ONeal": [
-    {"e":"2023-ycs-richmond"}
   ],
   "Simon Hall Goodall": [
     {"e":"2023-ycs-vancouver"},
@@ -606,16 +604,19 @@
   "Alejandro Jose Rodriguez Loayza": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Leonard C.": {
-    "as": "Leonard Chun Yi Chu"
+  "Erin Dawn ONeal": {
+    "as": "Erin Dawn O’Neal"
   },
   "Kevin H.": {
     "as": "Kevin Hsu Ping Huang"
   },
-  "Avery M.": {
-    "as": "Avery Moreno"
+  "Leonard C.": {
+    "as": "Leonard Chun Yi Chu"
   },
   "Colby T.": {
     "as": "Colby James Taylor"
+  },
+  "Avery M.": {
+    "as": "Avery Moreno"
   }
 }

@@ -276,6 +276,7 @@
     {"e":"201712-buenos-aires-argentina","cut":"Top 16","deck":"SPYRAL"},
     {"e":"2019-south-america-wcq"},
     {"e":"2023-ycs-santiago-chile"},
+    {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 32"}
   ],
   "Michael A. Alvarez Jr.": [
@@ -292,7 +293,8 @@
   "Jefferson Gabriel Paez Itanare": [
     {"e":"201704-ycs-bogota-colombia"},
     {"e":"2022-ycs-bogota-colombia"},
-    {"e":"2023-250th-ycs-in-bogota-colombia"}
+    {"e":"2023-250th-ycs-in-bogota-colombia"},
+    {"e":"2025-ycs-lima-peru"}
   ],
   "Cristian David Palacios": [
     {"e":"201711-san-diego-ca"}
@@ -542,9 +544,11 @@
   "Matheus Braz Oenning da Silva": [
     {"e":"2023-team-ycs-sao-paulo","cut":"Top 16"}
   ],
-  "Matheus Vieira da Silva": [
+  "Matheus Vieira Da Silva": [
     {"e":"2023-team-ycs-sao-paulo"},
-    {"e":"2026-south-america-genesys-championship","f":"Genesys"}
+    {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-south-america-wcq"}
   ],
   "Contratantes": [
     {"e":"2023-team-ycs-sao-paulo"}
@@ -615,22 +619,11 @@
   "Fernando Gonzalez Amarillo": [
     {"e":"2025-ycs-buenos-aires-argentina"}
   ],
-  "Matias sebastian Perez": [
-    {"e":"2025-ycs-buenos-aires-argentina"}
-  ],
   "Rodolfo Claudio Gonzalez": [
     {"e":"2025-ycs-buenos-aires-argentina"}
   ],
   "Leonardo Sanchez": [
     {"e":"2025-ycs-buenos-aires-argentina"}
-  ],
-  "jefferson gabriel paez itanare": [
-    {"e":"2025-ycs-lima-peru"}
-  ],
-  "Matheus Vieira Da Silva": [
-    {"e":"2025-ycs-sao-paulo-brazil"},
-    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-south-america-wcq"}
   ],
   "Jose Carlos Villegas Ocampo": [
     {"e":"2026-02-300th-na"}
@@ -650,6 +643,15 @@
   "Alvaro Javier Barrientos Poggi": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Matias sebastian Perez": {
+    "as": "Matias Sebastian Perez"
+  },
+  "jefferson gabriel paez itanare": {
+    "as": "Jefferson Gabriel Paez Itanare"
+  },
+  "Matheus Vieira da Silva": {
+    "as": "Matheus Vieira Da Silva"
+  },
   "Ethan N.": {
     "as": "Ethan Nguyen Nash"
   }

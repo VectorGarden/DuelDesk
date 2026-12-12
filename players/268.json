@@ -262,8 +262,12 @@
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
     {"e":"2019-central-america-wcq"}
   ],
-  "Arturo de Jesus Arellano Ponce De Leon": [
-    {"e":"2018-09-200th-ycs-mexico-city-mexico"}
+  "Arturo de Jesus Arellano Ponce de Leon": [
+    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2022-ycs-guadalajara-mexico"},
+    {"e":"2024-central-america-wcq"},
+    {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Luis Abel Santiaguillo Juarez": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
@@ -278,6 +282,7 @@
     {"e":"2018-11-sao-paulo-brazil"},
     {"e":"2019-ycs-pasadena"},
     {"e":"2022-11-ycs-pasadena"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2025-north-america-wcq"}
   ],
   "Saul Alberto Hernandez": [
@@ -359,12 +364,6 @@
   "Amir Rafael Kreimer": [
     {"e":"2022-latin-america-remote-duel-ycs"}
   ],
-  "Arturo de Jesus Arellano Ponce de Leon": [
-    {"e":"2022-latin-america-remote-duel-ycs"},
-    {"e":"2022-ycs-guadalajara-mexico"},
-    {"e":"2024-central-america-wcq"},
-    {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
-  ],
   "Richard Clark Huey IV": [
     {"e":"2022-remote-duel-ycs-north-america"},
     {"e":"2023-05-ycs-philadelphia"},
@@ -384,9 +383,6 @@
   ],
   "Zachary Yocum": [
     {"e":"202205-ycs-hartford-ct"}
-  ],
-  "Gerard Laurenz Gawaran Laconsay": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Kyusuh Oh": [
     {"e":"2023-250th-ycs-in-los-angeles"},
@@ -431,9 +427,15 @@
   "18 Handtraps e 1 sonho": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
-  "Carlos Enrique Del Rio Macias": [
+  "Carlos Enrique del Rio Macias": [
     {"e":"2023-ycs-cancun-mexico"},
     {"e":"2024-central-america-wcq"},
+    {"e":"2024-ycs-guadalajara-mexico"},
+    {"e":"2025-ycs-merida-mexico"},
+    {"e":"2025-ycs-mexico-city-mexico"},
+    {"e":"2026-02-300th-na"},
+    {"e":"2026-central-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-central-america-wcq"},
     {"e":"remote-duel-ycs-january-2024"}
   ],
   "Omar Carrillo Teran": [
@@ -490,9 +492,6 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Carlos Enrique Del rio Macias": [
-    {"e":"2024-ycs-guadalajara-mexico"}
-  ],
   "Javier Alfonso Nuques": [
     {"e":"2024-ycs-guayaquil-ecuador"}
   ],
@@ -528,13 +527,6 @@
     {"e":"2025-ycs-lima-peru"},
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Carlos Enrique del Rio Macias": [
-    {"e":"2025-ycs-merida-mexico"},
-    {"e":"2025-ycs-mexico-city-mexico"},
-    {"e":"2026-02-300th-na"},
-    {"e":"2026-central-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-central-america-wcq"}
-  ],
   "Ernesto Cruz Campos": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
@@ -562,6 +554,18 @@
   "Javier Fortun Escobar": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
+  "Arturo de Jesus Arellano Ponce De Leon": {
+    "as": "Arturo de Jesus Arellano Ponce de Leon"
+  },
+  "Gerard Laurenz Gawaran Laconsay": {
+    "as": "Gerard Laurenz Gawaran LaConsay"
+  },
+  "Carlos Enrique Del Rio Macias": {
+    "as": "Carlos Enrique del Rio Macias"
+  },
+  "Carlos Enrique Del rio Macias": {
+    "as": "Carlos Enrique del Rio Macias"
+  },
   "Micheal S.": {
     "as": "Micheal Thomas Sizelove"
   },

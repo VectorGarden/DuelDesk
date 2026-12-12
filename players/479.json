@@ -219,6 +219,7 @@
     {"e":"2017-north-american-wcq"},
     {"e":"2018-north-america-wcq"},
     {"e":"2019-north-america-wcq"},
+    {"e":"2019-ycs-niagara-falls"},
     {"e":"2022-ycs-niagara-falls"},
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-north-america-wcq"}
@@ -371,9 +372,6 @@
   "Elijah Mathias Buscho": [
     {"e":"2019-ycs-ft-worth"}
   ],
-  "Charles-Etienne Ruel": [
-    {"e":"2019-ycs-niagara-falls"}
-  ],
   "David T Whitfield": [
     {"e":"2019-ycs-niagara-falls"}
   ],
@@ -499,8 +497,9 @@
     {"e":"2024-ycs-indianapolis"},
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Mario Medina Jr": [
-    {"e":"2023-ycs-indianapolis"}
+  "Mario Medina Jr.": [
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2024-ycs-indianapolis"}
   ],
   "Bradley Peter Brenes": [
     {"e":"2023-ycs-indianapolis"}
@@ -543,9 +542,6 @@
     {"e":"2025-05-ycs-providence"}
   ],
   "Eric Kent Meyer": [
-    {"e":"2024-ycs-indianapolis"}
-  ],
-  "Mario Medina Jr.": [
     {"e":"2024-ycs-indianapolis"}
   ],
   "Hung Phan Nguyan": [
@@ -620,6 +616,15 @@
   "Mario Cesar Teixeira De Souza Junior": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "Charles-Etienne Ruel": {
+    "as": "Charles Etienne Ruel"
+  },
+  "X-3 Gaming": {
+    "as": "X3 Gaming"
+  },
+  "Mario Medina Jr": {
+    "as": "Mario Medina Jr."
+  },
   "Jacob M.": {
     "as": "Jacob William Moore"
   },

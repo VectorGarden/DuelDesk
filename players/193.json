@@ -444,8 +444,9 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-12-rdycs-na"}
   ],
-  "Samuel Kam-Sum Wong": [
-    {"e":"2022-ycs-niagara-falls"}
+  "Samuel Kam Sum Wong": [
+    {"e":"2022-ycs-niagara-falls"},
+    {"e":"2024-10-ycs-niagara-falls"}
   ],
   "Carlos Dias Silva": [
     {"e":"2022-ycs-rio-de-janeiro"}
@@ -556,9 +557,6 @@
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-08-quebec","f":"Advanced"}
-  ],
-  "Samuel Kam Sum Wong": [
-    {"e":"2024-10-ycs-niagara-falls"}
   ],
   "Arash William Moradi": [
     {"e":"2024-10-ycs-niagara-falls"},
@@ -679,10 +677,13 @@
   "Dalvinhg Enrique Villaverde Oliva": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Cristian C.": {
-    "as": "Cristian Jared Cloud"
+  "Samuel Kam-Sum Wong": {
+    "as": "Samuel Kam Sum Wong"
   },
   "Luis P.": {
     "as": "Luis Manuel Perez"
+  },
+  "Cristian C.": {
+    "as": "Cristian Jared Cloud"
   }
 }

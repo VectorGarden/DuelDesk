@@ -224,7 +224,8 @@
     {"e":"2019-uds-invitational-las-vegas-nv"},
     {"e":"2019-ycs-pasadena"},
     {"e":"2020-team-ycs-las-vegas"},
-    {"e":"2022-11-ycs-pasadena"}
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Alexander Micheal Flatos": [
     {"e":"201611-anaheim-ca"},
@@ -465,9 +466,6 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-north-america-wcq"}
   ],
-  "Shaunpatrick Nato Porto": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
   "Aaron Cristofer Cruz Ramirez": [
     {"e":"2023-central-america-wcq"},
     {"e":"2024-central-america-wcq"},
@@ -629,6 +627,9 @@
   "Thanin Siripojanakul": [
     {"e":"wcs-2010","deck":"Blackwings"}
   ],
+  "Shaunpatrick Nato Porto": {
+    "as": "Shaun Patrick Nato Porto"
+  },
   "Joao B.": {
     "as": "Joao Pedro Lina Barbosa"
   },

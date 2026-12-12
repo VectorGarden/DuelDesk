@@ -248,9 +248,15 @@
     {"e":"2019-ycs-pasadena"},
     {"e":"2020-team-ycs-las-vegas"}
   ],
-  "BrianYu Burlaza": [
+  "Brian Yu Burlaza": [
     {"e":"2018-11-sao-paulo-brazil"},
-    {"e":"2019-ycs-chicago"}
+    {"e":"2019-ycs-chicago"},
+    {"e":"2023-ycs-vancouver"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-ycs-vancouver"},
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Genesys"}
   ],
   "Antonio Christopher Lopez": [
     {"e":"2018-11-sao-paulo-brazil"},
@@ -422,14 +428,6 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-team-ycs-santiago-chile"}
   ],
-  "Brian Yu Burlaza": [
-    {"e":"2023-ycs-vancouver"},
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-ycs-vancouver"},
-    {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Genesys"}
-  ],
   "Daniel Marcial De Leon": [
     {"e":"2023-ycs-vancouver"}
   ],
@@ -571,6 +569,9 @@
   "Tomas Dughera Tomas Dughera": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "BrianYu Burlaza": {
+    "as": "Brian Yu Burlaza"
+  },
   "Diego M.": {
     "as": "Diego Teodoro Medeiros"
   },

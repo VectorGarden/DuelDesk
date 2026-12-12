@@ -375,8 +375,9 @@
   "Christian Emmanuel TX Garcia": [
     {"e":"2020-team-ycs-las-vegas"}
   ],
-  "Leif Ji-Woon Lee": [
-    {"e":"2022-11-ycs-pasadena"}
+  "Leif Ji Woon Lee": [
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2025-10-ycs-anaheim"}
   ],
   "Jonathan J. Wouters": [
     {"e":"2022-11-ycs-pasadena"}
@@ -559,9 +560,6 @@
   "Joseph Michael DiCioccio": [
     {"e":"2025-05-ycs-providence"}
   ],
-  "Leif Ji Woon Lee": [
-    {"e":"2025-10-ycs-anaheim"}
-  ],
   "Zachary Shearrer": [
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
@@ -624,6 +622,9 @@
   "Cody James Calbreath Larson": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Leif Ji-Woon Lee": {
+    "as": "Leif Ji Woon Lee"
+  },
   "Guilherme M.": {
     "as": "Guilherme Vital Machado"
   },

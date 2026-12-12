@@ -39,8 +39,14 @@
   "Matthew Thomas Lyttle": [
     {"e":"2014-north-american-wcq"}
   ],
-  "Fernando Barraza De La Pena": [
+  "Fernando Barraza de la Pena": [
     {"e":"2014-wcq-ca"},
+    {"e":"201509-monterrey"},
+    {"e":"2017-central-american-wcq"},
+    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2018-central-america-wcq"},
+    {"e":"2018-uds-invitational-monterrey-mexico"},
+    {"e":"2019-central-america-wcq"},
     {"e":"wcq-2016-mexico"}
   ],
   "Albano Gonzalez-Garcia": [
@@ -124,14 +130,6 @@
   ],
   "Daniel Yepez": [
     {"e":"201504-bogota-d-c-colombia"}
-  ],
-  "Fernando Barraza de la Pena": [
-    {"e":"201509-monterrey"},
-    {"e":"2017-central-american-wcq"},
-    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
-    {"e":"2018-central-america-wcq"},
-    {"e":"2018-uds-invitational-monterrey-mexico"},
-    {"e":"2019-central-america-wcq"}
   ],
   "Jesus Palafox Salinas": [
     {"e":"201509-monterrey"}
@@ -617,6 +615,9 @@
   "Christian Antonio Salazar Martin Del Campo": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Fernando Barraza De La Pena": {
+    "as": "Fernando Barraza de la Pena"
+  },
   "Ian S.": {
     "as": "Ian Matthew Stockton"
   }

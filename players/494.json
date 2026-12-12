@@ -46,7 +46,8 @@
     {"e":"na-ygoc-2022"}
   ],
   "Gilford Velez Jo": [
-    {"e":"2013-yu-gi-oh-championship-series-san-diego-california"}
+    {"e":"2013-yu-gi-oh-championship-series-san-diego-california"},
+    {"e":"201711-san-diego-ca"}
   ],
   "Ryan J. Jones": [
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"}
@@ -361,9 +362,6 @@
   ],
   "Robert Joseph Ragazzo": [
     {"e":"2017-ycs-toronto"}
-  ],
-  "Gilford Velezjo": [
-    {"e":"201711-san-diego-ca"}
   ],
   "Ivan Michel Rodriguez": [
     {"e":"201711-san-diego-ca"}
@@ -749,6 +747,9 @@
   "Soichiro Kajihara": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"Japan","cut":"Top 4"}
   ],
+  "Gilford Velezjo": {
+    "as": "Gilford Velez Jo"
+  },
   "Michael C.": {
     "as": "Michael Angel Campos"
   },

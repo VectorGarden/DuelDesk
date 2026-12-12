@@ -114,6 +114,7 @@
     {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2023-central-america-wcq"},
     {"e":"2024-ycs-guadalajara-mexico"},
+    {"e":"2025-ycs-mexico-city-mexico"},
     {"e":"2026-02-300th-na"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
@@ -170,7 +171,8 @@
     {"e":"2017-north-american-wcq"},
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2019-north-america-wcq"},
-    {"e":"2020-uds-invitational-tulsa-ok"}
+    {"e":"2020-uds-invitational-tulsa-ok"},
+    {"e":"2025-04-ycs-houston"}
   ],
   "Joaquin Fernando Leites": [
     {"e":"2017-south-american-wcq"},
@@ -458,7 +460,8 @@
     {"e":"2025-south-america-wcq"},
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-south-america-wcq"}
+    {"e":"2026-south-america-wcq"},
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "William S.": [
     {"e":"2023-team-ycs-sao-paulo"}
@@ -549,9 +552,6 @@
   "Kimchi Tacos": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
-  "Roberto Nemesio Gijon Luevano": [
-    {"e":"2025-04-ycs-houston"}
-  ],
   "Varun Reddy Jonnalagadda": [
     {"e":"2025-04-ycs-houston"}
   ],
@@ -574,19 +574,12 @@
   "Victor Arturo Torres": [
     {"e":"2025-south-america-wcq"}
   ],
-  "Matheus Barbosa Da Silva": [
-    {"e":"2025-south-america-wcq"},
-    {"e":"remote-duel-ycs-january-2026"}
-  ],
   "Jafeth Vladimir Lara Rendon": [
     {"e":"2025-ycs-merida-mexico"}
   ],
   "Steven Ignacio Marquez Rodriguez": [
     {"e":"2025-ycs-merida-mexico"},
     {"e":"2026-02-300th-na"}
-  ],
-  "Luis Alberto Mendez guzman": [
-    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Lenin Hernandez Murillo": [
     {"e":"2025-ycs-mexico-city-mexico"}
@@ -625,13 +618,22 @@
   "Sebastian Julio Cesar Sanchez Quispe": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Luis Alberto Mendez guzman": {
+    "as": "Luis Alberto Mendez Guzman"
+  },
+  "Roberto Nemesio Gijon Luevano": {
+    "as": "Roberto Nemesio Gijon-Luevano"
+  },
+  "Matheus Barbosa Da Silva": {
+    "as": "Matheus Barbosa da Silva"
+  },
   "Cristian U.": {
     "as": "Cristian Rafael Urena"
   },
-  "Bestoor S.": {
-    "as": "Bestoor Soroosh Sedghi"
-  },
   "Dalvin U.": {
     "as": "Dalvin Singh Uppal"
+  },
+  "Bestoor S.": {
+    "as": "Bestoor Soroosh Sedghi"
   }
 }

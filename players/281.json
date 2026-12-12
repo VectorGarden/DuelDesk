@@ -255,7 +255,8 @@
   "Jacob Leon-Michael Perry": [
     {"e":"2017-ycs-seattle"},
     {"e":"2019-03-atlanta-ga"},
-    {"e":"2019-ycs-chicago"}
+    {"e":"2019-ycs-chicago"},
+    {"e":"2023-north-america-wcq"}
   ],
   "Shane Phillip Callahan": [
     {"e":"2017-ycs-seattle"}
@@ -378,8 +379,9 @@
     {"e":"2026-central-america-wcq"},
     {"e":"wcq-2016-mexico"}
   ],
-  "Oscar Andres de Leon Fernandez": [
-    {"e":"2019-ycs-guatemala-city-guatemala"}
+  "Oscar Andres De Leon Fernandez": [
+    {"e":"2019-ycs-guatemala-city-guatemala"},
+    {"e":"2022-latin-america-remote-duel-ycs"}
   ],
   "Mehdi Boussekkine": [
     {"e":"2019-ycs-niagara-falls"}
@@ -418,9 +420,6 @@
     {"e":"na-ygoc-2022"}
   ],
   "Flores Cruz Alfredo": [
-    {"e":"2022-latin-america-remote-duel-ycs"}
-  ],
-  "Oscar Andres De Leon Fernandez": [
     {"e":"2022-latin-america-remote-duel-ycs"}
   ],
   "Dominic Lee Whalawitsa": [
@@ -491,9 +490,6 @@
   "Ashley Corey Fitchpatrick": [
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-team-ycs-las-vegas"}
-  ],
-  "Jacob Leon Michael Perry": [
-    {"e":"2023-north-america-wcq"}
   ],
   "Rolando Penate Jr.": [
     {"e":"2023-north-america-wcq"}
@@ -639,6 +635,12 @@
   "Edwin Nunez Rosas": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Jacob Leon Michael Perry": {
+    "as": "Jacob Leon-Michael Perry"
+  },
+  "Oscar Andres de Leon Fernandez": {
+    "as": "Oscar Andres De Leon Fernandez"
+  },
   "Christian Z.": {
     "as": "Christian Zavala"
   }

@@ -281,9 +281,11 @@
   "Viliam Kubik": [
     {"e":"2018-11-sao-paulo-brazil"}
   ],
-  "Timothy James Richmond Jeffers-Walter": [
+  "Timothy James Richmond Jeffers Walter": [
     {"e":"2018-north-america-wcq"},
-    {"e":"2019-ycs-chicago"}
+    {"e":"2019-ycs-chicago"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-indianapolis"}
   ],
   "Darren Carnil Humble": [
     {"e":"2018-ycs-memphis"}
@@ -448,10 +450,6 @@
     {"e":"2026-central-america-genesys-championship","f":"Genesys"},
     {"e":"2026-central-america-wcq"}
   ],
-  "Timothy James Richmond Jeffers Walter": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-indianapolis"}
-  ],
   "Michael Constantinou": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
@@ -582,7 +580,8 @@
     {"e":"2025-10-ycs-anaheim"}
   ],
   "Jean Carlos Arroyo Quinones": [
-    {"e":"2025-10-ycs-anaheim"}
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"na-ygoc-2022"}
   ],
   "Tony Alexander Piedra Fernandez": [
     {"e":"2025-central-america-wcq"}
@@ -634,9 +633,6 @@
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"wcq-2016-mexico"}
   ],
-  "Jean Carlos Arroyo-Quinones": [
-    {"e":"na-ygoc-2022"}
-  ],
   "Alexis Eduardo Garcia Sanchez": [
     {"e":"wcq-2016-mexico","cut":"Top 16","deck":"Kozmos"}
   ],
@@ -646,17 +642,23 @@
   "Franco Jhonbairo Huaman Vargas": [
     {"e":"ycs-lima-peru-2023","cut":"Top 32"}
   ],
+  "Timothy James Richmond Jeffers-Walter": {
+    "as": "Timothy James Richmond Jeffers Walter"
+  },
+  "Jean Carlos Arroyo-Quinones": {
+    "as": "Jean Carlos Arroyo Quinones"
+  },
   "Rhuan M.": {
     "as": "Rhuan Pablo Mineiro"
   },
   "Kagan B.": {
     "as": "Kagan Michael Bragg"
   },
-  "Gavin B.": {
-    "as": "Gavin Christopher Brosowske"
-  },
   "Esgar P.": {
     "as": "Esgar Perez"
+  },
+  "Gavin B.": {
+    "as": "Gavin Christopher Brosowske"
   },
   "Xavier Z.": {
     "as": "Xavier Scott Zimmerman"

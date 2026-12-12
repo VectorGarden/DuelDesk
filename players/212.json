@@ -298,8 +298,9 @@
   "Mauricio Joel Mercado Rocha": [
     {"e":"2019-03-atlanta-ga"}
   ],
-  "Josh Dylan Muy-Sanchez": [
-    {"e":"2019-north-america-wcq","f":"Dragon Duel"}
+  "Josh Dylan Muy Sanchez": [
+    {"e":"2019-north-america-wcq","f":"Dragon Duel"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Eric Richard McCarthy": [
     {"e":"2019-north-america-wcq"},
@@ -593,9 +594,6 @@
   "Alexander Michael Ray": [
     {"e":"2026-north-america-wcq"}
   ],
-  "Josh Dylan Muy Sanchez": [
-    {"e":"2026-north-america-wcq"}
-  ],
   "David Wanye Rigstad": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
@@ -613,6 +611,9 @@
   "Lorenzo Salvatore Roma": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"Italy"}
   ],
+  "Josh Dylan Muy-Sanchez": {
+    "as": "Josh Dylan Muy Sanchez"
+  },
   "Darien L.": {
     "as": "Darien Michael Laird"
   }

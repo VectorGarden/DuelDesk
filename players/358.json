@@ -419,8 +419,9 @@
   "The Cream Team": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
-  "Lucas Aguiar de Oliveira": [
+  "Lucas Aguiar De Oliveira": [
     {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024"}
   ],
   "Elvi Stofella": [
@@ -599,15 +600,15 @@
   "Piero Delgado": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
-  "Lucas Aguiar De Oliveira": [
-    {"e":"remote-duel-ycs-february-2025"}
-  ],
   "Rodolfo Rodrigo Da Silva": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
   "Braulio Bedoya Villon": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Lucas Aguiar de Oliveira": {
+    "as": "Lucas Aguiar De Oliveira"
+  },
   "Micheal C.": {
     "as": "Micheal Anthony Chadwick"
   }

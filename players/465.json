@@ -418,8 +418,10 @@
   "Justin Dizazzo": [
     {"e":"2022-ycs-niagara-falls"}
   ],
-  "Hossein El-Akhras": [
-    {"e":"2022-ycs-niagara-falls"}
+  "Hossein El Akhras": [
+    {"e":"2022-ycs-niagara-falls"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-north-america-wcq"}
   ],
   "Jorge Luiz Mont Alvao De Oliveira": [
     {"e":"2022-ycs-rio-de-janeiro"}
@@ -448,10 +450,6 @@
   "Kevin Darby Lewis": [
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-team-ycs-las-vegas"}
-  ],
-  "Hossein El Akhras": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-north-america-wcq"}
   ],
   "Nathan Anez Lagrone": [
     {"e":"2023-north-america-wcq"},
@@ -673,22 +671,25 @@
   "Juan Carlos Jesus Jramillo Yupanqui": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Hossein El-Akhras": {
+    "as": "Hossein El Akhras"
+  },
+  "Max C.": {
+    "as": "Max Cardenas"
+  },
+  "Yucheng L.": {
+    "as": "Yucheng Li"
+  },
   "Vivek S.": {
     "as": "Vivek Naresh Sreenivasan"
   },
   "Wyatt B.": {
     "as": "Wyatt Leland Brannock"
   },
-  "Max C.": {
-    "as": "Max Cardenas"
-  },
-  "Brandon F.": {
-    "as": "Brandon Bryan Ferrell"
-  },
   "Kyle N.": {
     "as": "Kyle Aidan Nance"
   },
-  "Yucheng L.": {
-    "as": "Yucheng Li"
+  "Brandon F.": {
+    "as": "Brandon Bryan Ferrell"
   }
 }

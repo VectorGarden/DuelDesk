@@ -33,8 +33,9 @@
     {"e":"2015-north-american-wcq"},
     {"e":"2016-north-american-wcq"}
   ],
-  "Jorge Omar De la Torre Marquez": [
-    {"e":"2014-wcq-ca"}
+  "Jorge Omar De La Torre Marquez": [
+    {"e":"2014-wcq-ca"},
+    {"e":"2026-02-300th-na"}
   ],
   "Herbert Rafael Carrilo Roca": [
     {"e":"2014-ycs-mexico-d-f"}
@@ -452,9 +453,6 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
-  "Jorge Omar De La Torre Marquez": [
-    {"e":"2026-02-300th-na"}
-  ],
   "David Abelardo Pillor": [
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
@@ -475,6 +473,9 @@
   "Jesus Barrientos Cano": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Jorge Omar De la Torre Marquez": {
+    "as": "Jorge Omar De La Torre Marquez"
+  },
   "Coltin C.": {
     "as": "Coltin Tyler Chatain"
   }

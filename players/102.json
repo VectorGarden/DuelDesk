@@ -297,10 +297,13 @@
   "Kelvin Lakenyon Howard": [
     {"e":"2019-03-atlanta-ga"}
   ],
-  "Brett Rodney Coleman-Monteiro": [
+  "Brett Rodney Coleman Monteiro": [
     {"e":"2019-north-america-wcq"},
     {"e":"2019-ycs-niagara-falls"},
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Diane Phuong Thy Nguyen": [
     {"e":"2019-ycs-chicago"}
@@ -420,7 +423,8 @@
     {"e":"2023-team-ycs-mexico-city"}
   ],
   "Satisfaction": [
-    {"e":"2023-team-ycs-sao-paulo"}
+    {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
   "Kung Fukuda": [
     {"e":"2023-team-ycs-sao-paulo"}
@@ -526,11 +530,6 @@
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Purrely"},
     {"e":"2026-05-ycs-columbus","f":"Genesys"}
   ],
-  "Brett Rodney Coleman Monteiro": [
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "William DiMarco Martin": [
     {"e":"2025-10-ycs-anaheim"}
   ],
@@ -568,9 +567,6 @@
   "Micah Aaron Gonzales": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "SATISFACTION": [
-    {"e":"2026-team-ycs-la-paz-bolivia"}
-  ],
   "Estuardo Antonio Sandoval": [
     {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
@@ -599,25 +595,31 @@
   "Marcos Alonzo Pacheco Pichilingue": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Brett Rodney Coleman-Monteiro": {
+    "as": "Brett Rodney Coleman Monteiro"
+  },
+  "SATISFACTION": {
+    "as": "Satisfaction"
+  },
   "Hao Nguyen": {
     "as": "Hao D. Nguyen"
   },
   "Gabriel O.": {
     "as": "Gabriel Kenzo Ogawa Oda"
   },
-  "Anthony E.": {
-    "as": "Anthony William Eckroth"
-  },
   "Estefan L.": {
     "as": "Estefan Nicolas Dario Lopez"
+  },
+  "Anthony E.": {
+    "as": "Anthony William Eckroth"
   },
   "Panagiotis M.": {
     "as": "Panagiotis Mitrothanasis"
   },
-  "Thomas H.": {
-    "as": "Thomas Michael Hinde"
-  },
   "Kent N.": {
     "as": "Kent Bao Uy Long Nguyen"
+  },
+  "Thomas H.": {
+    "as": "Thomas Michael Hinde"
   }
 }

@@ -402,7 +402,8 @@
   ],
   "Thaddeus LeShawn Doyle-Franklin": [
     {"e":"202205-ycs-hartford-ct"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2025-05-ycs-providence"}
   ],
   "Bryce William Walker": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -521,9 +522,6 @@
   "Saxton Trace Porter": [
     {"e":"2025-04-ycs-houston"}
   ],
-  "Thaddeus LeShawn Doyle Franklin": [
-    {"e":"2025-05-ycs-providence"}
-  ],
   "Timothy Justin Crane": [
     {"e":"2025-05-ycs-providence"}
   ],
@@ -593,10 +591,13 @@
   "Jordy Ariel Cifuentes Chamorro": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
-  "Bradley M.": {
-    "as": "Bradley Wayne McLean"
+  "Thaddeus LeShawn Doyle Franklin": {
+    "as": "Thaddeus LeShawn Doyle-Franklin"
   },
   "Richard T.": {
     "as": "Richard Lee Tipton"
+  },
+  "Bradley M.": {
+    "as": "Bradley Wayne McLean"
   }
 }

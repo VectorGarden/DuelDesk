@@ -126,7 +126,8 @@
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
     {"e":"2018-ycs-memphis"},
     {"e":"2019-03-atlanta-ga"},
-    {"e":"2019-north-america-wcq"}
+    {"e":"2019-north-america-wcq"},
+    {"e":"2020-uds-invitational-tulsa-ok"}
   ],
   "Andres Sanchez Barriga": [
     {"e":"2015-south-american-wcq"}
@@ -251,6 +252,9 @@
     {"e":"2019-ycs-ft-worth"},
     {"e":"2019-ycs-knoxville"},
     {"e":"2020-uds-invitational-tulsa-ok"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-ycs-indianapolis"},
     {"e":"na-ygoc-2022"}
   ],
   "Derek Davis Rogers": [
@@ -274,6 +278,7 @@
   ],
   "Jefferson Davis DuLaney V": [
     {"e":"2017-north-american-wcq"},
+    {"e":"2017-ycs-atlanta"},
     {"e":"2017-ycs-dallas"},
     {"e":"2017-ycs-denver"},
     {"e":"201711-san-diego-ca"},
@@ -299,9 +304,6 @@
   "Luis Angel Gasca-Aguilera": [
     {"e":"2017-ycs-atlanta"}
   ],
-  "Jefferson Davis Dulaney V": [
-    {"e":"2017-ycs-atlanta"}
-  ],
   "Jeremy David Frederick": [
     {"e":"2017-ycs-dallas"},
     {"e":"2019-ycs-knoxville"}
@@ -319,8 +321,9 @@
   "Noah Ezra Zeldin Clark": [
     {"e":"2017-ycs-toronto"}
   ],
-  "Andrew Dong-Hwan Lee": [
-    {"e":"2017-ycs-toronto"}
+  "Andrew Dong Hwan Lee": [
+    {"e":"2017-ycs-toronto"},
+    {"e":"2024-10-ycs-niagara-falls"}
   ],
   "Artemnio Gersain Flores Portillo": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
@@ -419,9 +422,6 @@
   "Hunter Chapman": [
     {"e":"2020-team-ycs-las-vegas"}
   ],
-  "Steven Michael Dawson Weathers": [
-    {"e":"2020-uds-invitational-tulsa-ok"}
-  ],
   "Luka Georgios Kapsachilis": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
     {"e":"2022-remote-duel-ycs-north-america"}
@@ -486,11 +486,6 @@
   "Scarlett Larisa Rodriguez Guerra": [
     {"e":"2023-ycs-cancun-mexico"}
   ],
-  "Delaney": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-ycs-indianapolis"}
-  ],
   "Bernie W. Carranza": [
     {"e":"2023-ycs-richmond"},
     {"e":"2024-ycs-raleigh"}
@@ -506,9 +501,6 @@
   ],
   "Shawn S.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
-  ],
-  "Andrew Dong Hwan Lee": [
-    {"e":"2024-10-ycs-niagara-falls"}
   ],
   "Serkan German Eker": [
     {"e":"2024-11-north-america-remote-duel-ycs"}
@@ -629,6 +621,18 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"}
   ],
+  "Steven Michael Dawson Weathers": {
+    "as": "Steven Michael Dawson-Weathers"
+  },
+  "Delaney": {
+    "as": "DeLaney"
+  },
+  "Jefferson Davis Dulaney V": {
+    "as": "Jefferson Davis DuLaney V"
+  },
+  "Andrew Dong-Hwan Lee": {
+    "as": "Andrew Dong Hwan Lee"
+  },
   "Charlie A.": {
     "as": "Charlie Willam Arias"
   },

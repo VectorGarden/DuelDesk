@@ -273,7 +273,8 @@
     {"e":"2018-ycs-memphis"},
     {"e":"2022-ycs-minneapolis"},
     {"e":"2023-05-ycs-philadelphia"},
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-ycs-raleigh"}
   ],
   "Nicholas Jon McGurk": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -499,9 +500,6 @@
     {"e":"2024-ycs-guadalajara-mexico"},
     {"e":"2026-02-300th-na"}
   ],
-  "Michael Edward Baker Waizenhofer": [
-    {"e":"2024-ycs-raleigh"}
-  ],
   "Reyes – Del Real – Mei": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
@@ -569,6 +567,9 @@
   "Koki Kosaka": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
+  "Michael Edward Baker Waizenhofer": {
+    "as": "Michael Edward Baker-Waizenhofer"
+  },
   "Skyler T.": {
     "as": "Skyler Bradley Thomas"
   },

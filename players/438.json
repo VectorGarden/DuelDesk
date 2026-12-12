@@ -37,6 +37,7 @@
   ],
   "Braden Isaiah Vant Hof": [
     {"e":"2014-north-american-wcq","f":"Dragon Duel"},
+    {"e":"2015-north-american-wcq"},
     {"e":"2017-ycs-denver"}
   ],
   "Nicholas Peter Lindgren": [
@@ -123,9 +124,6 @@
     {"e":"2019-03-atlanta-ga"},
     {"e":"2019-north-america-wcq"},
     {"e":"2020-team-ycs-las-vegas"}
-  ],
-  "Braden Isaiah Van’thof": [
-    {"e":"2015-north-american-wcq"}
   ],
   "Matthew Lee Sheldon": [
     {"e":"2015-north-american-wcq"},
@@ -416,7 +414,9 @@
   "Paul William Gleason Jr": [
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-ycs-richmond"},
-    {"e":"2024-ycs-raleigh"}
+    {"e":"2024-north-america-wcq"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-02-ycs-orlando"}
   ],
   "Ciro Salvatore Saldarelli 3rd": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -513,10 +513,6 @@
   "Alejandro Flores de la Cruz": [
     {"e":"2024-central-america-wcq"}
   ],
-  "Paul William Gleason Jr.": [
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-02-ycs-orlando"}
-  ],
   "Jacob Connors McPherson": [
     {"e":"2024-north-america-wcq"}
   ],
@@ -549,9 +545,6 @@
   ],
   "Jimarous Marquez Mainor": [
     {"e":"2025-02-ycs-orlando"}
-  ],
-  "Chase?N A lil 2 bands": [
-    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Chase’N A lil 2 bands": [
     {"e":"2025-03-team-ycs-las-vegas"}
@@ -634,6 +627,15 @@
   "Hanson Virto Varon": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "Braden Isaiah Van’thof": {
+    "as": "Braden Isaiah Vant Hof"
+  },
+  "Paul William Gleason Jr.": {
+    "as": "Paul William Gleason Jr"
+  },
+  "Chase?N A lil 2 bands": {
+    "as": "Chase’N A lil 2 bands"
+  },
   "Tom M.": {
     "as": "Tom Luca Menzel"
   }

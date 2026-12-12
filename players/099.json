@@ -312,6 +312,7 @@
   ],
   "Robby Lee Donatucci": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2018-ycs-memphis"},
     {"e":"2019-03-atlanta-ga"},
     {"e":"2019-ycs-knoxville"},
     {"e":"2022-ycs-charlotte"}
@@ -347,9 +348,6 @@
   ],
   "Alexander Gibson McCullogh": [
     {"e":"2018-ycs-atlanta"}
-  ],
-  "Robby lee Donatucci": [
-    {"e":"2018-ycs-memphis"}
   ],
   "Francisco Esteban Gonzalez Miranda": [
     {"e":"2018-ycs-santiago-chile"}
@@ -482,9 +480,6 @@
   ],
   "Lucas Vanderlei Fernandes": [
     {"e":"2022-ycs-rio-de-janeiro"}
-  ],
-  "tyler mckenzie patterson": [
-    {"e":"202205-ycs-hartford-ct"}
   ],
   "Manh Pham": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -660,9 +655,6 @@
   "Tristan Anthony Dean": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "MARK W REID": [
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "Mark W. Reid": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
@@ -693,6 +685,15 @@
   "Miguel Angel Marroquin Lopez": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Robby lee Donatucci": {
+    "as": "Robby Lee Donatucci"
+  },
+  "tyler mckenzie patterson": {
+    "as": "Tyler McKenzie Patterson"
+  },
+  "MARK W REID": {
+    "as": "Mark W. Reid"
+  },
   "Forbes K.": {
     "as": "Forbes Elliot Ku"
   },

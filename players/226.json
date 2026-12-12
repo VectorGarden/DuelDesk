@@ -493,6 +493,7 @@
   ],
   "Miguel Jesus Villena Lopez": [
     {"e":"2024-south-america-wcq"},
+    {"e":"2025-ycs-lima-peru"},
     {"e":"ycs-lima-peru-2023"}
   ],
   "Francisco Daniel Benavides": [
@@ -572,9 +573,6 @@
   "Luis Alfredo Flores Guillen": [
     {"e":"2025-ycs-lima-peru"}
   ],
-  "miguel jesus Villena lopez": [
-    {"e":"2025-ycs-lima-peru"}
-  ],
   "David Aguirre Segovia": [
     {"e":"2025-ycs-merida-mexico"}
   ],
@@ -609,16 +607,19 @@
   "Jose Juan Arias Coronado": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Aaron J.": {
-    "as": "Aaron Xavier Jarrett"
+  "miguel jesus Villena lopez": {
+    "as": "Miguel Jesus Villena Lopez"
   },
   "Sterling F.": {
     "as": "Sterling Lathe Burke Flesner"
   },
-  "Tyson D.": {
-    "as": "Tyson Matthew Darn"
+  "Aaron J.": {
+    "as": "Aaron Xavier Jarrett"
   },
   "Eduardo G.": {
     "as": "Eduardo Enrique May Gomez"
+  },
+  "Tyson D.": {
+    "as": "Tyson Matthew Darn"
   }
 }

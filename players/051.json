@@ -43,6 +43,7 @@
     {"e":"2014-ycs-lima-peru"},
     {"e":"2015-south-american-wcq","cut":"Top 8","deck":"Burning Abyss"},
     {"e":"2016-sa-wcq","cut":"Top 32"},
+    {"e":"2016-ycs-mexico-city"},
     {"e":"201603-santiago-chile"},
     {"e":"2017-south-american-wcq","cut":"Top 64"},
     {"e":"2017-uds-invitational-kissimmee-fl"},
@@ -54,6 +55,7 @@
     {"e":"2018-south-america-wcq","cut":"Top 64"},
     {"e":"2018-uds-invitational-monterrey-mexico","cut":"Final"},
     {"e":"2018-uds-invitational-sacramento-ca"},
+    {"e":"2018-ycs-atlanta"},
     {"e":"2018-ycs-san-jose-costa-rica","cut":"Top 16","deck":"Dark Pendulum"},
     {"e":"2018-ycs-santiago-chile"},
     {"e":"2018-ycs-secaucus"},
@@ -161,7 +163,13 @@
     {"e":"2017-ycs-pittsburgh"},
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2019-north-america-wcq"},
-    {"e":"202205-ycs-hartford-ct"}
+    {"e":"202205-ycs-hartford-ct"},
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"na-ygoc-2022"}
   ],
   "Stephen Scott Klaus": [
     {"e":"2014-north-american-wcq","cut":"Top 32"},
@@ -223,6 +231,7 @@
   "Jesus Rodriguez Jr.": [
     {"e":"2015-ycs-chicago"},
     {"e":"2016-ycs-houston-texas"},
+    {"e":"2017-ycs-dallas"},
     {"e":"2019-ycs-ft-worth"}
   ],
   "Jarrod Michael Roth": [
@@ -279,10 +288,6 @@
   ],
   "Martin Cardenas Castillo": [
     {"e":"2016-ycs-houston-texas"}
-  ],
-  "Paulo Roberto Goncalves Da Silva": [
-    {"e":"2016-ycs-mexico-city"},
-    {"e":"2018-ycs-atlanta"}
   ],
   "Omar Bravo Estrada": [
     {"e":"2016-ycs-mexico-city"}
@@ -366,9 +371,6 @@
   "Timothy Shane Boyce": [
     {"e":"2017-ycs-atlanta"}
   ],
-  "Jesus Rodriguez Jr": [
-    {"e":"2017-ycs-dallas"}
-  ],
   "Jimmy Johnson Quach": [
     {"e":"2017-ycs-dallas"},
     {"e":"2019-ycs-ft-worth"}
@@ -395,14 +397,18 @@
   ],
   "David Bejarano-Garcia": [
     {"e":"201711-san-diego-ca"},
+    {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2018-11-sao-paulo-brazil"},
+    {"e":"2018-ycs-salt-lake-city"},
     {"e":"2019-uds-invitational-las-vegas-nv"},
     {"e":"2019-ycs-pasadena"},
     {"e":"2019-ycs-portland"},
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2022-11-ycs-pasadena"},
     {"e":"2022-ycs-minneapolis"},
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-north-america-wcq"}
   ],
   "Charlie Tomas Morales": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
@@ -415,12 +421,6 @@
   ],
   "Allen Christopher Tobey": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
-  ],
-  "David Bejarano Garcia": [
-    {"e":"2018-09-200th-ycs-columbus-oh"},
-    {"e":"2018-ycs-salt-lake-city"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-north-america-wcq"}
   ],
   "Andres Isaac Montes Lopez": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
@@ -541,14 +541,6 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Advanced"}
-  ],
-  "Paul Edwin Leroy Johnston Jr.": [
-    {"e":"2023-05-ycs-philadelphia"},
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-richmond"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"na-ygoc-2022"}
   ],
   "Pedro Domingo Sanana": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -735,6 +727,18 @@
   "Robert Allan San Martin Palma": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "Paulo Roberto Goncalves Da Silva": {
+    "as": "Paulo Roberto Goncalves da Silva"
+  },
+  "Paul Edwin Leroy Johnston Jr.": {
+    "as": "Paul Edwin LeRoy Johnston Jr."
+  },
+  "Jesus Rodriguez Jr": {
+    "as": "Jesus Rodriguez Jr."
+  },
+  "David Bejarano Garcia": {
+    "as": "David Bejarano-Garcia"
+  },
   "Minh P.": {
     "as": "Minh Le Pham"
   },

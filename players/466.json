@@ -201,8 +201,10 @@
   "Guillermo Josue Bolanos Aguilar": [
     {"e":"2018-ycs-san-jose-costa-rica"}
   ],
-  "Robert W Doolittle": [
-    {"e":"2018-ycs-secaucus"}
+  "Robert W. Doolittle": [
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2019-ycs-niagara-falls"},
+    {"e":"202205-ycs-hartford-ct"}
   ],
   "Charlie T Morales": [
     {"e":"2018-ycs-secaucus"}
@@ -229,10 +231,6 @@
   "Bryan Esau Martinez Perez": [
     {"e":"2019-ycs-guatemala-city-guatemala"},
     {"e":"2020-uds-invitational-bogota"}
-  ],
-  "Robert W. Doolittle": [
-    {"e":"2019-ycs-niagara-falls"},
-    {"e":"202205-ycs-hartford-ct"}
   ],
   "Javier Aripez Franco": [
     {"e":"2019-ycs-pasadena"},
@@ -403,8 +401,9 @@
   "Jonathan Uriel Dominguez Caballero": [
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "Carlos de Jesus Tejero Fernandez": [
-    {"e":"2024-10-cancun-mexico"}
+  "Carlos De Jesus Tejero Fernandez": [
+    {"e":"2024-10-cancun-mexico"},
+    {"e":"2025-ycs-merida-mexico"}
   ],
   "Adam Christopher Miller": [
     {"e":"2024-11-north-america-remote-duel-ycs"},
@@ -476,9 +475,6 @@
   "Hector Sergio Pereyra": [
     {"e":"2025-ycs-buenos-aires-argentina"}
   ],
-  "Carlos De Jesus Tejero Fernandez": [
-    {"e":"2025-ycs-merida-mexico"}
-  ],
   "Manuel Jesus Valencia Camelo": [
     {"e":"2025-ycs-merida-mexico"}
   ],
@@ -511,16 +507,22 @@
   "Fabian Tabilo": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Robert W Doolittle": {
+    "as": "Robert W. Doolittle"
+  },
+  "Carlos de Jesus Tejero Fernandez": {
+    "as": "Carlos De Jesus Tejero Fernandez"
+  },
   "Alexandre L.": {
     "as": "Alexandre Lebel"
   },
-  "Jensen S.": {
-    "as": "Jensen Ciara Smillie"
+  "Owen L.": {
+    "as": "Owen Quentin Love"
   },
   "Alex R.": {
     "as": "Alex Bryan Ramirez"
   },
-  "Owen L.": {
-    "as": "Owen Quentin Love"
+  "Jensen S.": {
+    "as": "Jensen Ciara Smillie"
   }
 }

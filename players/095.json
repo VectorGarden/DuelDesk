@@ -202,7 +202,8 @@
     {"e":"2024-ycs-indianapolis"}
   ],
   "Kyle Carlos Degraaf": [
-    {"e":"2015-ycs-charleston"}
+    {"e":"2015-ycs-charleston"},
+    {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
   "Yobel Antonio Medina": [
     {"e":"2015-ycs-charleston"}
@@ -321,9 +322,6 @@
     {"e":"201712-buenos-aires-argentina"}
   ],
   "Charles Michael Reynolds": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
-  ],
-  "Kyle Carlos DeGraaf": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
   "Christian Ivan Morales Bartolo": [
@@ -613,16 +611,19 @@
   "Oscar Azael Jimenez Gonzales": [
     {"e":"uds-2016-elsalvador"}
   ],
+  "Kyle Carlos DeGraaf": {
+    "as": "Kyle Carlos Degraaf"
+  },
   "Maycon C.": {
     "as": "Maycon Roberto Caiado"
+  },
+  "Chancellor M.": {
+    "as": "Chancellor Lon Anthony James Mezzaroba"
   },
   "Chaz C.": {
     "as": "Chaz Braydon Chinery"
   },
   "Paul R.": {
     "as": "Paul Michael Rigg"
-  },
-  "Chancellor M.": {
-    "as": "Chancellor Lon Anthony James Mezzaroba"
   }
 }

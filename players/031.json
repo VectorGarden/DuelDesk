@@ -295,7 +295,8 @@
     {"e":"2019-north-america-wcq","f":"Dragon Duel"},
     {"e":"2019-ycs-chicago"},
     {"e":"2019-ycs-knoxville"},
-    {"e":"2019-ycs-niagara-falls"}
+    {"e":"2019-ycs-niagara-falls"},
+    {"e":"2024-10-ycs-niagara-falls"}
   ],
   "Mason Kyle Farmer": [
     {"e":"2019-north-america-wcq"},
@@ -486,9 +487,6 @@
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "Levi Oscar Baloch McQuade": [
-    {"e":"2024-10-ycs-niagara-falls"}
-  ],
   "Raven Tristan Anthony Robles": [
     {"e":"2024-11-north-america-remote-duel-ycs"}
   ],
@@ -614,6 +612,9 @@
   "Nate Joseph Chastain": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Levi Oscar Baloch McQuade": {
+    "as": "Levi Oscar Baloch-McQuade"
+  },
   "Ayden P.": {
     "as": "Ayden Chase Patricelli"
   },

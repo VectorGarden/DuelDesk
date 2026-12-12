@@ -310,8 +310,10 @@
     {"e":"2024-central-america-wcq"},
     {"e":"wcq-2016-mexico"}
   ],
-  "Esteban Javier Diazgranados": [
-    {"e":"2018-ycs-atlanta"}
+  "Esteban Javier Diaz Granados": [
+    {"e":"2018-ycs-atlanta"},
+    {"e":"2019-03-atlanta-ga"},
+    {"e":"2019-ycs-knoxville"}
   ],
   "Luke Kristopher Kempe": [
     {"e":"2018-ycs-salt-lake-city"}
@@ -330,10 +332,6 @@
   ],
   "Randy Ray Dorn": [
     {"e":"2019-03-atlanta-ga"}
-  ],
-  "Esteban Javier Diaz Granados": [
-    {"e":"2019-03-atlanta-ga"},
-    {"e":"2019-ycs-knoxville"}
   ],
   "Hyuk D. Chang": [
     {"e":"2019-north-america-wcq"},
@@ -380,7 +378,10 @@
     {"e":"2019-ycs-portland"},
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2024-ycs-indianapolis"}
   ],
   "Richardo Cardozo": [
     {"e":"2020-team-ycs-las-vegas"}
@@ -578,11 +579,6 @@
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
-  "Loan Cite Mielle": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2024-ycs-indianapolis"}
-  ],
   "Brandon L.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2026-04-team-ycs-las-vegas"}
@@ -721,6 +717,12 @@
   "Francisco Horacio Baza": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "Esteban Javier Diazgranados": {
+    "as": "Esteban Javier Diaz Granados"
+  },
+  "Loan Cite Mielle": {
+    "as": "Loan Cite-Mielle"
+  },
   "Olivier Desrosiers": {
     "as": "Olivier D. Desrosiers"
   },
@@ -730,10 +732,10 @@
   "Gonzalo L.": {
     "as": "Gonzalo Magallon Lopez"
   },
-  "Johnathon T.": {
-    "as": "Johnathon Keith Taylor"
-  },
   "Derrick F.": {
     "as": "Derrick Lee Fox"
+  },
+  "Johnathon T.": {
+    "as": "Johnathon Keith Taylor"
   }
 }

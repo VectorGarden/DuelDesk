@@ -71,7 +71,7 @@
   "Michael Joseph Hosmer Stimac": [
     {"e":"2015-150th-ycs-in-columbus"}
   ],
-  "Francisco Shawnte Brown-Santos": [
+  "Francisco Shawnte Brown Santos": [
     {"e":"2015-north-american-wcq"},
     {"e":"2015-ycs-chicago"},
     {"e":"2016-north-american-wcq","cut":"Top 32"},
@@ -79,7 +79,14 @@
     {"e":"2018-ycs-secaucus"},
     {"e":"2019-north-america-wcq"},
     {"e":"2020-team-ycs-las-vegas"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-04-team-ycs-las-vegas","deck":"Tenpai"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Aaron Peyton Janes": [
     {"e":"2015-north-american-wcq"},
@@ -478,15 +485,6 @@
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
-  "Francisco Shawnte Brown Santos": [
-    {"e":"2023-ycs-richmond"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-04-team-ycs-las-vegas","deck":"Tenpai"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
-  ],
   "Jose Ernesto Andia Castellon": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"}
   ],
@@ -629,6 +627,9 @@
   "wins Alivin Lim": [
     {"e":"wcs-2010","deck":"Machina Gadgets"}
   ],
+  "Francisco Shawnte Brown-Santos": {
+    "as": "Francisco Shawnte Brown Santos"
+  },
   "Riccardo M.": {
     "as": "Riccardo Poo Siam Morri"
   }

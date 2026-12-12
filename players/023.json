@@ -297,6 +297,12 @@
     {"e":"2022-02-north-america-remote-duel-ycs"},
     {"e":"2022-remote-duel-ycs-north-america"},
     {"e":"2022-ycs-minneapolis"},
+    {"e":"2023-ycs-indianapolis","cut":"Top 16","deck":"Horus Bystial"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
   "Daniela Yoseline Colin Ruiz": [
@@ -472,14 +478,6 @@
   "Paulo R.": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
-  "Kailyn Cage Cooksey Garcia": [
-    {"e":"2023-ycs-indianapolis","cut":"Top 16","deck":"Horus Bystial"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
-  ],
   "Theodore James Myers": [
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-indianapolis"}
@@ -509,8 +507,10 @@
   "Domenic Joseph Romeo": [
     {"e":"2024-north-america-wcq"}
   ],
-  "Luciano Jeronimo Bregion Jr.": [
-    {"e":"2024-south-america-wcq","cut":"Top 16"}
+  "Luciano Jeronimo Bregion Jr": [
+    {"e":"2024-south-america-wcq","cut":"Top 16"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-ycs-sao-paulo-brazil"}
   ],
   "Jeremy Rafael Cespedes Castillo": [
     {"e":"2024-team-ycs-san-jose-costa-rica"}
@@ -547,10 +547,6 @@
   ],
   "Christian Alejandro Diaz Manzo": [
     {"e":"2025-10-ycs-anaheim"}
-  ],
-  "Luciano Jeronimo Bregion Jr": [
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-ycs-sao-paulo-brazil"}
   ],
   "Ryan Scott Wolfgang": [
     {"e":"2025-11-ycs-pittsburgh-pa"}
@@ -596,6 +592,12 @@
   "Andrew Edwards": [
     {"e":"na-ygoc-2022"}
   ],
+  "Kailyn Cage Cooksey Garcia": {
+    "as": "Kailyn Cage Cooksey-Garcia"
+  },
+  "Luciano Jeronimo Bregion Jr.": {
+    "as": "Luciano Jeronimo Bregion Jr"
+  },
   "Brandon R.": {
     "as": "Brandon Xavier Ramos"
   },

@@ -148,7 +148,8 @@
   ],
   "Sean Christopher York-Finn": [
     {"e":"2014-ycs-toronto"},
-    {"e":"2022-ycs-niagara-falls"}
+    {"e":"2022-ycs-niagara-falls"},
+    {"e":"2024-10-ycs-niagara-falls"}
   ],
   "Manuel Juarez Ochoa": [
     {"e":"2015-central-american-wcq"}
@@ -239,8 +240,16 @@
     {"e":"201711-san-diego-ca"},
     {"e":"2018-ycs-salt-lake-city"}
   ],
-  "Brandon Michael LaddHannoush": [
-    {"e":"201711-san-diego-ca"}
+  "Brandon Michael Ladd-Hannoush": [
+    {"e":"201711-san-diego-ca"},
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2026-04-team-ycs-las-vegas"},
+    {"e":"na-ygoc-2022"}
   ],
   "Tekle Okbamicael Yousef": [
     {"e":"201711-san-diego-ca"},
@@ -380,10 +389,6 @@
     {"e":"2022-ycs-charlotte"},
     {"e":"na-ygoc-2022"}
   ],
-  "Brandon Michael Ladd-Hannoush": [
-    {"e":"2022-11-ycs-pasadena"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
   "Justin Robert Hernandez": [
     {"e":"2022-january-remote-duel-ycs"},
     {"e":"2025-03-team-ycs-las-vegas"}
@@ -459,10 +464,6 @@
     {"e":"2023-ycs-richmond"},
     {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
-  "Brandon Michael Laddhannoush": [
-    {"e":"2023-team-ycs-las-vegas"},
-    {"e":"na-ygoc-2022"}
-  ],
   "Gabriel S.": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
@@ -493,12 +494,6 @@
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
-  "Brandon Michael Ladd Hannoush": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2026-04-team-ycs-las-vegas"}
-  ],
   "John Taylor Williamson": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
@@ -510,9 +505,6 @@
     {"e":"2024-10-cancun-mexico"},
     {"e":"2025-ycs-merida-mexico"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"}
-  ],
-  "Sean Christopher York Finn": [
-    {"e":"2024-10-ycs-niagara-falls"}
   ],
   "Ferrnando Garcia": [
     {"e":"2024-central-america-wcq"}
@@ -610,5 +602,17 @@
   ],
   "Oscar Marcelo Muñoz Serrano": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
-  ]
+  ],
+  "Sean Christopher York Finn": {
+    "as": "Sean Christopher York-Finn"
+  },
+  "Brandon Michael LaddHannoush": {
+    "as": "Brandon Michael Ladd-Hannoush"
+  },
+  "Brandon Michael Ladd Hannoush": {
+    "as": "Brandon Michael Ladd-Hannoush"
+  },
+  "Brandon Michael Laddhannoush": {
+    "as": "Brandon Michael Ladd-Hannoush"
+  }
 }

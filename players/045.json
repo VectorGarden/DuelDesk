@@ -173,7 +173,14 @@
     {"e":"2018-ycs-salt-lake-city"},
     {"e":"2019-north-america-wcq"},
     {"e":"2019-ycs-chicago"},
-    {"e":"2019-ycs-ft-worth"}
+    {"e":"2019-ycs-ft-worth"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-04-team-ycs-las-vegas","deck":"Fiendsmith Yummy"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Edenilson Pinto da Silva Jr.": [
     {"e":"2016-sa-wcq"},
@@ -430,15 +437,6 @@
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2025-10-ycs-anaheim"}
   ],
-  "Nicholas David Fantus Reininger": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-04-team-ycs-las-vegas","deck":"Fiendsmith Yummy"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
-  ],
   "Kevin Kenneth Bundang": [
     {"e":"2024-08-ycs-sacramento"},
     {"e":"2025-03-team-ycs-las-vegas"}
@@ -512,11 +510,14 @@
   "Miguel Enrique Chevez": [
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
   ],
-  "Sean D.": {
-    "as": "Sean Gary Mollyneaux Dean"
+  "Nicholas David Fantus Reininger": {
+    "as": "Nicholas David Fantus-Reininger"
   },
   "Mason B.": {
     "as": "Mason William Blake"
+  },
+  "Sean D.": {
+    "as": "Sean Gary Mollyneaux Dean"
   },
   "Manuel M.": {
     "as": "Manuel Alejandro Meza"

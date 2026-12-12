@@ -419,8 +419,10 @@
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"remote-duel-ycs-february-2025"}
   ],
-  "Ayden Russell Collins-Peterson": [
-    {"e":"2022-ycs-charlotte"}
+  "Ayden Russell Collins Peterson": [
+    {"e":"2022-ycs-charlotte"},
+    {"e":"202205-ycs-hartford-ct"},
+    {"e":"2023-ycs-richmond"}
   ],
   "Kunal Agrawal": [
     {"e":"2022-ycs-charlotte"}
@@ -434,10 +436,6 @@
   "Flavio Henrique Barbosa Nunes Da Silva": [
     {"e":"2022-ycs-rio-de-janeiro"}
   ],
-  "Ayden Russell Collins Peterson": [
-    {"e":"202205-ycs-hartford-ct"},
-    {"e":"2023-ycs-richmond"}
-  ],
   "Quinn Haven Landry": [
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-ycs-richmond"},
@@ -446,7 +444,8 @@
   "G Preston Davis III": [
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2025-05-ycs-providence"},
-    {"e":"2025-north-america-wcq"}
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Luis Alejandro Cortes Triana": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
@@ -489,8 +488,9 @@
   "Fabio D.": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
-  "X 3 Drop": [
-    {"e":"2023-team-ycs-sao-paulo"}
+  "X-3 Drop": [
+    {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"2025-team-ycs-san-salvador-el-salvador"}
   ],
   "Oscar Burgos": [
     {"e":"2023-ycs-indianapolis","cut":"Top 32","deck":"Tri-Brigade Spright"},
@@ -613,9 +613,6 @@
   "Javier Humberto Velez": [
     {"e":"2025-south-america-wcq"}
   ],
-  "X-3 DROP": [
-    {"e":"2025-team-ycs-san-salvador-el-salvador"}
-  ],
   "Raul Gonzalo Padilla Cortes": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
@@ -639,9 +636,6 @@
   ],
   "Staker Derlin Holt": [
     {"e":"2026-04-team-ycs-las-vegas"}
-  ],
-  "G. Preston Davis III": [
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Andrew Pexton Armstrong": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
@@ -668,6 +662,18 @@
   "Cesar Alberto Acuña Ascencio": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "X 3 Drop": {
+    "as": "X-3 Drop"
+  },
+  "X-3 DROP": {
+    "as": "X-3 Drop"
+  },
+  "Ayden Russell Collins-Peterson": {
+    "as": "Ayden Russell Collins Peterson"
+  },
+  "G. Preston Davis III": {
+    "as": "G Preston Davis III"
+  },
   "Andres M.": {
     "as": "Andres Ernesto Mello"
   }

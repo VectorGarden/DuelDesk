@@ -53,8 +53,10 @@
   "Graham Willis Maxwell": [
     {"e":"2014-ycs-philadelphia-pa"}
   ],
-  "Alexandre Larocque Charlebois": [
-    {"e":"2014-ycs-toronto"}
+  "Alexandre LaRocque Charlebois": [
+    {"e":"2014-ycs-toronto"},
+    {"e":"2016-ycs-toronto"},
+    {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
   "Alexis Pilon": [
     {"e":"2014-ycs-toronto"}
@@ -143,8 +145,10 @@
   "Qi Zheng Danny Hansen": [
     {"e":"2015-ycs-tacoma"}
   ],
-  "Alexander RusselL Simpson": [
-    {"e":"2016-north-american-wcq"}
+  "Alexander Russell Simpson": [
+    {"e":"2016-north-american-wcq"},
+    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
+    {"e":"2018-uds-invitational-kansas-city-mo"}
   ],
   "Rudolph Alexander Samsel": [
     {"e":"2016-north-american-wcq"}
@@ -190,16 +194,8 @@
   "Marcelo Rodrigues Da Cruz": [
     {"e":"2016-ycs-rio-de-janeiro"}
   ],
-  "Alexandre LaRocque Charlebois": [
-    {"e":"2016-ycs-toronto"},
-    {"e":"2018-09-200th-ycs-columbus-oh"}
-  ],
   "Alexandre Louis Doiron": [
     {"e":"2016-ycs-toronto"}
-  ],
-  "Alexander Russell Simpson": [
-    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
-    {"e":"2018-uds-invitational-kansas-city-mo"}
   ],
   "Desi Alvarez": [
     {"e":"201611-anaheim-ca"}
@@ -618,5 +614,11 @@
   ],
   "Kai Sato": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"Japan"}
-  ]
+  ],
+  "Alexandre Larocque Charlebois": {
+    "as": "Alexandre LaRocque Charlebois"
+  },
+  "Alexander RusselL Simpson": {
+    "as": "Alexander Russell Simpson"
+  }
 }

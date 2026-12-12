@@ -211,7 +211,10 @@
     {"e":"2019-ycs-chicago"},
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2022-11-ycs-pasadena"},
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Zachary William Dougherty": [
     {"e":"2019-ycs-chicago"}
@@ -361,11 +364,6 @@
   "Kendrick William Hebert": [
     {"e":"2023-ycs-vancouver"}
   ],
-  "James Romeo Martinez Burney": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-11-ycs-pittsburgh-pa"}
-  ],
   "Giovanni G.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
@@ -458,10 +456,13 @@
   "Gerald Alexis Castaneda Lozano": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Travis L.": {
-    "as": "Travis James Ludd"
+  "James Romeo Martinez Burney": {
+    "as": "James Romeo Martinez-Burney"
   },
   "Issac P.": {
     "as": "Issac Javier Peralez"
+  },
+  "Travis L.": {
+    "as": "Travis James Ludd"
   }
 }

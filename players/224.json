@@ -289,12 +289,10 @@
     {"e":"2019-ycs-pasadena"},
     {"e":"2020-team-ycs-las-vegas"}
   ],
-  "Joseph M Arriola": [
-    {"e":"2018-ycs-secaucus"}
-  ],
   "Joseph M. Arriola": [
     {"e":"2018-ycs-secaucus"},
-    {"e":"2024-12-ycs-anaheim"}
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-10-ycs-anaheim"}
   ],
   "John Van Nguyen": [
     {"e":"2019-03-atlanta-ga"}
@@ -304,7 +302,8 @@
   ],
   "Alex Fue-Kong Xiong": [
     {"e":"2019-north-america-wcq"},
-    {"e":"2019-ycs-niagara-falls"}
+    {"e":"2019-ycs-niagara-falls"},
+    {"e":"2023-ycs-indianapolis"}
   ],
   "Moises Morales De la Cruz": [
     {"e":"2019-north-america-wcq"}
@@ -475,9 +474,6 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-indianapolis"}
   ],
-  "Alex Fue Kong Xiong": [
-    {"e":"2023-ycs-indianapolis"}
-  ],
   "Sage Forest Duke": [
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-02-team-ycs-las-vegas-nv"},
@@ -589,6 +585,12 @@
   "Alexis Mora Camacho": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
+  "Joseph M Arriola": {
+    "as": "Joseph M. Arriola"
+  },
+  "Alex Fue Kong Xiong": {
+    "as": "Alex Fue-Kong Xiong"
+  },
   "Daniel B.": {
     "as": "Daniel Orlando Banks"
   },

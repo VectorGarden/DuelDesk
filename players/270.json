@@ -3,7 +3,8 @@
     {"e":"2011-ycs-kansas-city"}
   ],
   "John Eric Wayne Arney": [
-    {"e":"2013-north-american-wcq"}
+    {"e":"2013-north-american-wcq"},
+    {"e":"2015-ycs-chicago"}
   ],
   "Bryce A. Stroyek": [
     {"e":"2013-north-american-wcq"}
@@ -82,9 +83,6 @@
   ],
   "Julian Andre Johnson": [
     {"e":"2015-ycs-charleston"}
-  ],
-  "John-Eric Wayne Arney": [
-    {"e":"2015-ycs-chicago"}
   ],
   "Jeffrey Matthew Kraszewski": [
     {"e":"2015-ycs-chicago"}
@@ -304,13 +302,15 @@
     {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2023-central-america-wcq"},
     {"e":"2024-central-america-wcq"},
+    {"e":"2025-ycs-mexico-city-mexico"},
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-genesys-championship","f":"Genesys"},
     {"e":"2026-central-america-wcq"}
   ],
   "Felipe Da Cunha Santos": [
     {"e":"2022-ycs-rio-de-janeiro"},
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2026-south-america-wcq"}
   ],
   "Filippe Vieira": [
     {"e":"2022-ycs-rio-de-janeiro"}
@@ -432,9 +432,6 @@
   "Jorge Armando Chavez Serrato": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
-  "Usbaldo Adan Almendariz jalomo": [
-    {"e":"2025-ycs-mexico-city-mexico"}
-  ],
   "Matheus Souza Ferrer Parra": [
     {"e":"2025-ycs-sao-paulo-brazil"}
   ],
@@ -467,9 +464,6 @@
   "Brayan Isaac Trejo Valadez": [
     {"e":"2026-central-america-wcq"}
   ],
-  "Felipe da Cunha Santos": [
-    {"e":"2026-south-america-wcq"}
-  ],
   "Kevin Brayan Alave Mendoza": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -482,6 +476,15 @@
   "Alexander Isaias Iribarren Valencia": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "John-Eric Wayne Arney": {
+    "as": "John Eric Wayne Arney"
+  },
+  "Usbaldo Adan Almendariz jalomo": {
+    "as": "Usbaldo Adan Almendariz Jalomo"
+  },
+  "Felipe da Cunha Santos": {
+    "as": "Felipe Da Cunha Santos"
+  },
   "Christopher Jativa": {
     "as": "Christopher D. Jativa"
   },

@@ -20,10 +20,13 @@
     {"e":"2015-north-american-wcq"},
     {"e":"2016-north-american-wcq"}
   ],
-  "Guanfa Huang": [
+  "Guan Fa Huang": [
     {"e":"2013-north-american-wcq"},
     {"e":"2014-north-american-wcq"},
-    {"e":"2015-ycs-chicago"}
+    {"e":"2015-north-american-wcq"},
+    {"e":"2015-ycs-chicago"},
+    {"e":"2016-ycs-minneapolis"},
+    {"e":"2017-north-american-wcq"}
   ],
   "Narongrith J. J. Kaysavang": [
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"},
@@ -151,11 +154,6 @@
   "Adam Joseph Horn": [
     {"e":"2015-north-american-wcq"},
     {"e":"2016-north-american-wcq"}
-  ],
-  "Guan Fa Huang": [
-    {"e":"2015-north-american-wcq"},
-    {"e":"2016-ycs-minneapolis"},
-    {"e":"2017-north-american-wcq"}
   ],
   "Kyree Tayquan Nock": [
     {"e":"2015-north-american-wcq"},
@@ -572,13 +570,16 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
+  "Guanfa Huang": {
+    "as": "Guan Fa Huang"
+  },
+  "Pansheng L.": {
+    "as": "Pansheng Li"
+  },
   "Rafael J.": {
     "as": "Rafael Ausberto Jacinto"
   },
   "Donald M.": {
     "as": "Donald Eugene Miller"
-  },
-  "Pansheng L.": {
-    "as": "Pansheng Li"
   }
 }

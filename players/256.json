@@ -441,8 +441,9 @@
   "Benjamin Tran": [
     {"e":"2019-ycs-portland"}
   ],
-  "Rafael Gonzalez-Resendiz": [
-    {"e":"2019-ycs-portland"}
+  "Rafael Gonzalez Resendiz": [
+    {"e":"2019-ycs-portland"},
+    {"e":"2024-08-ycs-sacramento"}
   ],
   "Patrick Yinan Li": [
     {"e":"2022-11-ycs-pasadena"}
@@ -567,9 +568,6 @@
   "Baiwei Huang": [
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "Rafael Gonzalez Resendiz": [
-    {"e":"2024-08-ycs-sacramento"}
-  ],
   "Mohamed Ali Jayzeh Al Hallak": [
     {"e":"2024-10-ycs-niagara-falls"}
   ],
@@ -673,11 +671,14 @@
   "Cielo Alban Merino": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Raymond G.": {
-    "as": "Raymond Ignacio Gonzales"
+  "Rafael Gonzalez-Resendiz": {
+    "as": "Rafael Gonzalez Resendiz"
   },
   "Nicolas C.": {
     "as": "Nicolas Fiore Colella"
+  },
+  "Raymond G.": {
+    "as": "Raymond Ignacio Gonzales"
   },
   "Yandi R.": {
     "as": "Yandi Sebastian Rodriguez Rios"

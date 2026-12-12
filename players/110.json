@@ -110,8 +110,10 @@
   "Lucus Shane McBryar": [
     {"e":"2015-north-american-wcq"}
   ],
-  "jhon fredy restrepo virguez": [
-    {"e":"201504-bogota-d-c-colombia"}
+  "Jhon Fredy Restrepo Virguez": [
+    {"e":"201504-bogota-d-c-colombia"},
+    {"e":"2016-sa-wcq"},
+    {"e":"2026-ycs-cartagena-colombia"}
   ],
   "Diego Rosales": [
     {"e":"2016-north-american-wcq"},
@@ -120,10 +122,6 @@
     {"e":"2022-11-ycs-pasadena"},
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-team-ycs-las-vegas"}
-  ],
-  "Jhon Fredy Restrepo Virguez": [
-    {"e":"2016-sa-wcq"},
-    {"e":"2026-ycs-cartagena-colombia"}
   ],
   "Laura Ann Mokelke": [
     {"e":"2016-ycs-minneapolis"},
@@ -584,8 +582,9 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
-  "Ariel Chiming Lee Carballo": [
-    {"e":"2025-central-america-wcq"}
+  "Ariel Chi Ming Lee Carballo": [
+    {"e":"2025-central-america-wcq"},
+    {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
   "Erick David Velasquez Picado": [
     {"e":"2025-central-america-wcq"},
@@ -644,19 +643,22 @@
   "Brooke Mahlman": [
     {"e":"2026-north-america-wcq"}
   ],
-  "Ariel Chi Ming Lee Carballo": [
-    {"e":"2026-ycs-guatemala-city-guatemala"}
-  ],
   "Timothy Charles Bowden": [
     {"e":"na-ygoc-2022"}
   ],
   "Gianpierre Manuel Perez Aguilar": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Grant S.": {
-    "as": "Grant Anthony Squires"
+  "jhon fredy restrepo virguez": {
+    "as": "Jhon Fredy Restrepo Virguez"
+  },
+  "Ariel Chiming Lee Carballo": {
+    "as": "Ariel Chi Ming Lee Carballo"
   },
   "Jonathan V.": {
     "as": "Jonathan Scott Volberding"
+  },
+  "Grant S.": {
+    "as": "Grant Anthony Squires"
   }
 }

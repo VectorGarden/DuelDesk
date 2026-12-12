@@ -415,7 +415,9 @@
     {"e":"2018-ycs-memphis"}
   ],
   "Lamarcus O’Brien Adkins": [
-    {"e":"2018-ycs-secaucus"}
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "William Lam": [
     {"e":"2018-ycs-secaucus"},
@@ -473,8 +475,9 @@
   "Brandon John Whitmyre": [
     {"e":"2022-02-north-america-remote-duel-ycs"}
   ],
-  "Dwight Ivan Soria-Callupe": [
-    {"e":"2022-02-north-america-remote-duel-ycs"}
+  "Dwight Ivan Soria Callupe": [
+    {"e":"2022-02-north-america-remote-duel-ycs"},
+    {"e":"2024-08-ycs-sacramento"}
   ],
   "Adrian Joshua Alas Echane": [
     {"e":"2022-11-ycs-pasadena"},
@@ -583,9 +586,6 @@
   "Patricia Ann Margrette Mcvey": [
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "Dwight Ivan Soria Callupe": [
-    {"e":"2024-08-ycs-sacramento"}
-  ],
   "Raymond Francis Hernandez Sapida": [
     {"e":"2024-08-ycs-sacramento"}
   ],
@@ -690,13 +690,15 @@
   "Jason Vikison Andre": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Lamarcus OBrien Adkins": [
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
-  ],
   "Jose Javier Puello Cruz": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
+  "Lamarcus OBrien Adkins": {
+    "as": "Lamarcus O’Brien Adkins"
+  },
+  "Dwight Ivan Soria-Callupe": {
+    "as": "Dwight Ivan Soria Callupe"
+  },
   "Alex Rivera": {
     "as": "Alex C. Rivera"
   },

@@ -185,6 +185,9 @@
     {"e":"2017-north-american-wcq"},
     {"e":"2017-ycs-pittsburgh"},
     {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
   "Jeremy Akeem Rashaad Scott": [
@@ -240,13 +243,21 @@
   "Aaron Paul Cooper": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
-  "Ryan Kevin O’Keefe": [
+  "Ryan Kevin OKeefe": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2018-ycs-secaucus"},
     {"e":"2019-03-atlanta-ga"},
     {"e":"2019-08-uds-summer-invitational-2019-indianapolis-in"},
     {"e":"2019-ycs-niagara-falls"},
-    {"e":"2022-ycs-charlotte"}
+    {"e":"2022-ycs-charlotte"},
+    {"e":"2024-10-ycs-niagara-falls"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Victor Manuel Espinosa Arellano": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
@@ -465,11 +476,6 @@
   "Arturo Irwins Acevedo Borja": [
     {"e":"2023-central-america-wcq"}
   ],
-  "Keegan Christopher Musselman Geiger": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
-  ],
   "Daniel Curtis Stites": [
     {"e":"2023-north-america-wcq"}
   ],
@@ -532,16 +538,6 @@
     {"e":"2024-10-cancun-mexico"},
     {"e":"2025-ycs-merida-mexico"},
     {"e":"2026-02-300th-na"}
-  ],
-  "Ryan Kevin OKeefe": [
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Christopher Anthony Euresti": [
     {"e":"2024-12-ycs-anaheim"}
@@ -634,16 +630,25 @@
   "Alvaro Janssen Pereira Da Silva": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
+  "Keegan Christopher Musselman Geiger": {
+    "as": "Keegan Christopher Musselman-Geiger"
+  },
+  "Ryan Kevin O’Keefe": {
+    "as": "Ryan Kevin OKeefe"
+  },
+  "CardCar D Lab": {
+    "as": "Cardcar D Lab"
+  },
+  "Vince H.": {
+    "as": "Vince Gabriel Suarez Hernandez"
+  },
+  "Tristan B.": {
+    "as": "Tristan Daniel Bridges"
+  },
   "Ritchie M.": {
     "as": "Ritchie L. Martinez"
   },
   "Leonardo P.": {
     "as": "Leonardo Daniel Palacio"
-  },
-  "Tristan B.": {
-    "as": "Tristan Daniel Bridges"
-  },
-  "Vince H.": {
-    "as": "Vince Gabriel Suarez Hernandez"
   }
 }

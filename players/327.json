@@ -41,7 +41,8 @@
   ],
   "Waldon Alexander Dedeaux II": [
     {"e":"2013-north-american-wcq"},
-    {"e":"2014-ycs-dallas"}
+    {"e":"2014-ycs-dallas"},
+    {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
   "Victor Andres Henriquez Duran": [
     {"e":"2013-south-american-wcq-championships"},
@@ -187,7 +188,10 @@
     {"e":"2017-south-american-wcq"},
     {"e":"2022-ycs-rio-de-janeiro"},
     {"e":"2023-team-ycs-sao-paulo"},
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-south-america-wcq"}
   ],
   "Noa Leo Martelleto": [
     {"e":"2016-ycs-rio-de-janeiro"}
@@ -295,9 +299,6 @@
     {"e":"201711-san-diego-ca"},
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Waldon Alexander DeDeaux II": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
-  ],
   "Michael Anthony Rouda Jr.": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2019-north-america-wcq","f":"Dragon Duel"}
@@ -392,8 +393,10 @@
   "Eduardo Fabian Chiquete": [
     {"e":"2022-11-ycs-pasadena"}
   ],
-  "Tobias Roland Edge-Campbell": [
-    {"e":"2022-january-remote-duel-ycs"}
+  "Tobias Roland Edge Campbell": [
+    {"e":"2022-january-remote-duel-ycs"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2024-11-north-america-remote-duel-ycs"}
   ],
   "Devon Scarpella": [
     {"e":"2022-january-remote-duel-ycs"}
@@ -552,10 +555,6 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-indianapolis"}
   ],
-  "Tobias Roland Edge Campbell": [
-    {"e":"2023-ycs-richmond"},
-    {"e":"2024-11-north-america-remote-duel-ycs"}
-  ],
   "Isaac Michael Pollert": [
     {"e":"2023-ycs-richmond"},
     {"e":"2025-11-ycs-pittsburgh-pa"}
@@ -682,11 +681,6 @@
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
-  "Alexandre Baptista Da Silva": [
-    {"e":"2025-ycs-sao-paulo-brazil"},
-    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-south-america-wcq"}
-  ],
   "Davi Da Conceicao": [
     {"e":"2025-ycs-sao-paulo-brazil"}
   ],
@@ -724,6 +718,15 @@
   "Chris Arantes": [
     {"e":"wcs-2010","deck":"Blackwings"}
   ],
+  "Waldon Alexander DeDeaux II": {
+    "as": "Waldon Alexander Dedeaux II"
+  },
+  "Alexandre Baptista Da Silva": {
+    "as": "Alexandre Baptista da Silva"
+  },
+  "Tobias Roland Edge-Campbell": {
+    "as": "Tobias Roland Edge Campbell"
+  },
   "Loren B.": {
     "as": "Loren Caleb Benally"
   }

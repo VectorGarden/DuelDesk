@@ -201,7 +201,9 @@
     {"e":"2022-ycs-rio-de-janeiro","cut":"Top 32","deck":"Dinomorphia"},
     {"e":"2023-south-america-wcq","cut":"Top 16"},
     {"e":"2023-team-ycs-sao-paulo","cut":"Top 16"},
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"2026-south-america-wcq"}
   ],
   "Bruno Zolin Rodrigues": [
     {"e":"2017-south-american-wcq"}
@@ -326,8 +328,9 @@
   "Raphael Barak Socher": [
     {"e":"2022-january-remote-duel-ycs"}
   ],
-  "Gabriel Antonio Albarran-Perea": [
-    {"e":"2022-january-remote-duel-ycs"}
+  "Gabriel Antonio Albarran Perea": [
+    {"e":"2022-january-remote-duel-ycs"},
+    {"e":"2025-04-ycs-houston"}
   ],
   "Julio Adolfo Rendon Penaherrera": [
     {"e":"2022-latin-america-remote-duel-ycs"},
@@ -476,9 +479,6 @@
   "Gabriel Pedraza": [
     {"e":"2025-02-ycs-orlando"}
   ],
-  "Gabriel Antonio Albarran Perea": [
-    {"e":"2025-04-ycs-houston"}
-  ],
   "David Wayne Phillips": [
     {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
@@ -506,10 +506,6 @@
   "Rian Pereira Jaehn": [
     {"e":"2025-ycs-sao-paulo-brazil"}
   ],
-  "Felipe Urias Moreira Da Silva": [
-    {"e":"2025-ycs-sao-paulo-brazil"},
-    {"e":"2026-south-america-wcq"}
-  ],
   "Diego I Yanez Carreno": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
@@ -521,5 +517,11 @@
   ],
   "Nicholas Anthony Fabrizio": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
-  ]
+  ],
+  "Felipe Urias Moreira Da Silva": {
+    "as": "Felipe Urias Moreira da Silva"
+  },
+  "Gabriel Antonio Albarran-Perea": {
+    "as": "Gabriel Antonio Albarran Perea"
+  }
 }

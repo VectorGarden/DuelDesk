@@ -334,6 +334,7 @@
     {"e":"2023-250th-ycs-in-bogota-colombia"},
     {"e":"2023-south-america-wcq"},
     {"e":"2024-ycs-medellin-colombia"},
+    {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"remote-duel-ycs-february-2025"}
   ],
@@ -463,10 +464,13 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Hechen Ji": [
+  "He Chen Ji": [
     {"e":"2023-ycs-vancouver"},
     {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-north-america-wcq"}
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-ycs-vancouver"},
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Addison Luong": [
     {"e":"2024-08-ycs-sacramento"}
@@ -521,11 +525,6 @@
   "Ronald Deshaun Alexander": [
     {"e":"2025-ycs-merida-mexico"}
   ],
-  "He Chen Ji": [
-    {"e":"2025-ycs-vancouver"},
-    {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Logan Ledden Spinney": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
@@ -553,9 +552,6 @@
   "Emiliano Bernardino": [
     {"e":"2026-central-america-genesys-championship","f":"Genesys"}
   ],
-  "Alejandro Salazar mejia": [
-    {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"}
-  ],
   "Matthew Corban Masepohl": [
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
@@ -572,14 +568,23 @@
   "Alejandro Marcano": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
+  "Alejandro Salazar mejia": {
+    "as": "Alejandro Salazar Mejia"
+  },
+  "Hechen Ji": {
+    "as": "He Chen Ji"
+  },
+  "Tubby?s Tyrants": {
+    "as": "Tubbys Tyrants"
+  },
   "Anderson S.": {
     "as": "Anderson Rocha da Silva"
   },
-  "Trevor C.": {
-    "as": "Trevor Glenn Commer"
-  },
   "Liwen L.": {
     "as": "Liwen Li"
+  },
+  "Trevor C.": {
+    "as": "Trevor Glenn Commer"
   },
   "Ryota S.": {
     "as": "Ryota Christopher Saito"

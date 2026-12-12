@@ -435,9 +435,11 @@
   "Celin Anthony Aragundi Macias": [
     {"e":"2022-latin-america-remote-duel-ycs"}
   ],
-  "Bruno Rafael Bezerra de Lima": [
+  "Bruno Rafael Bezerra De Lima": [
     {"e":"2022-latin-america-remote-duel-ycs"},
-    {"e":"2022-ycs-rio-de-janeiro"}
+    {"e":"2022-ycs-rio-de-janeiro"},
+    {"e":"remote-duel-ycs-february-2025"},
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Hector Javier Zuniga Venegas": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -660,13 +662,12 @@
   "Kendrick Stefano Villota Viteri": [
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
   ],
-  "Bruno Rafael Bezerra De Lima": [
-    {"e":"remote-duel-ycs-february-2025"},
-    {"e":"remote-duel-ycs-january-2026"}
-  ],
   "Fernando Daniel Carvajal Fritas": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Bruno Rafael Bezerra de Lima": {
+    "as": "Bruno Rafael Bezerra De Lima"
+  },
   "Elias G.": {
     "as": "Elias Yacine Ghazlani"
   }

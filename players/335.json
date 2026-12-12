@@ -224,10 +224,14 @@
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Kewl Tune","cut":"Top 8"},
     {"e":"2026-05-ycs-columbus","f":"Genesys","cut":"Top 8","deck":"Kewl Tune"},
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys","won":true,"cut":"Final"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq","cut":"Top 8","deck":"Kewl Tune"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys","cut":"Top 8","deck":"Magistus Witchcrafter"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys","cut":"Final"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Zayson Esteban Denegri Galvan": [
@@ -561,12 +565,6 @@
   "David Adrian Gutierrez Alvarez": [
     {"e":"2026-02-300th-na"}
   ],
-  "Yu Hao Ye": [
-    {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Genesys"},
-    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys","cut":"Top 8","deck":"Magistus Witchcrafter"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Genesys","cut":"Final"}
-  ],
   "Delta-Force": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -585,6 +583,9 @@
   "Jarel Antonio Pereira Morales": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "Yu Hao Ye": {
+    "as": "Yuhao Ye"
+  },
   "Edgar P.": {
     "as": "Edgar Vega Pelayo"
   }

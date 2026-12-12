@@ -58,7 +58,12 @@
     {"e":"2024-north-america-wcq"},
     {"e":"2025-02-ycs-orlando","cut":"Top 8","deck":"Ryzeal"},
     {"e":"2025-04-ycs-houston"},
-    {"e":"2025-05-ycs-providence"}
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-12-rdycs-na"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2025-ycs-vancouver"}
   ],
   "Jorge Alberto Balcazar Romero": [
     {"e":"2014-ycs-mexico-d-f"},
@@ -364,16 +369,13 @@
     {"e":"2023-ycs-vancouver"},
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "zeyu wang": [
-    {"e":"202205-ycs-hartford-ct"}
+  "Zeyu Wang": [
+    {"e":"202205-ycs-hartford-ct"},
+    {"e":"na-ygoc-2022"}
   ],
   "Kristopher Maurice Coello": [
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"}
-  ],
-  "Zeyu Wang": [
-    {"e":"202205-ycs-hartford-ct"},
-    {"e":"na-ygoc-2022"}
   ],
   "John Arthur Tkaczynski": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -574,13 +576,6 @@
     {"e":"2025-04-ycs-houston"},
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "DArmond Rushaunn Dixon": [
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-12-rdycs-na"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2025-ycs-vancouver"}
-  ],
   "Arian Mederso Martinez": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
@@ -639,5 +634,11 @@
   ],
   "Oscar Jesus Ferrer Ponce": [
     {"e":"ycs-lima-peru-2023"}
-  ]
+  ],
+  "DArmond Rushaunn Dixon": {
+    "as": "Darmond Rushaunn Dixon"
+  },
+  "zeyu wang": {
+    "as": "Zeyu Wang"
+  }
 }

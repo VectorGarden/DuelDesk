@@ -278,9 +278,10 @@
     {"e":"2018-ycs-san-jose-costa-rica"},
     {"e":"2024-team-ycs-san-jose-costa-rica"}
   ],
-  "Kurt Ka-Ho Mencke": [
+  "Kurt Ka Ho Mencke": [
     {"e":"2018-ycs-secaucus"},
-    {"e":"2019-03-atlanta-ga"}
+    {"e":"2019-03-atlanta-ga"},
+    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Zhamar Dateny Small": [
     {"e":"2018-ycs-secaucus"},
@@ -404,9 +405,6 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2023-ycs-richmond"}
   ],
-  "Kurt Ka Ho Mencke": [
-    {"e":"2023-05-ycs-philadelphia"}
-  ],
   "Eric Osvaldo Araujo Encarnacion": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
   ],
@@ -490,8 +488,11 @@
   "Qikai": [
     {"e":"2024-ycs-raleigh"}
   ],
-  "Zeno Augusto De Sousa Neto": [
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
+  "Zeno Augusto de Sousa Neto": [
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-cartagena-colombia"}
   ],
   "Miguel Angel Casas": [
     {"e":"2025-10-ycs-anaheim"},
@@ -516,11 +517,6 @@
   ],
   "Guillermo Eduardo Sanchez": [
     {"e":"2025-ycs-mexico-city-mexico"}
-  ],
-  "Zeno Augusto de Sousa Neto": [
-    {"e":"2025-ycs-sao-paulo-brazil"},
-    {"e":"2026-south-america-wcq"},
-    {"e":"2026-ycs-cartagena-colombia"}
   ],
   "Owen Zhang": [
     {"e":"2026-02-300th-na","f":"Advanced"}
@@ -547,6 +543,12 @@
   "Brayan Alexis Manao Munoz": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Kurt Ka-Ho Mencke": {
+    "as": "Kurt Ka Ho Mencke"
+  },
+  "Zeno Augusto De Sousa Neto": {
+    "as": "Zeno Augusto de Sousa Neto"
+  },
   "Onil Fernandez": {
     "as": "Onil F. Fernandez"
   },

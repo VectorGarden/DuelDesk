@@ -191,8 +191,9 @@
   "Maximiliano Gorno": [
     {"e":"201712-buenos-aires-argentina"}
   ],
-  "Jacob Tyler Marshall-Mayberry": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
+  "Jacob Tyler Marshall Mayberry": [
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Hector Antonio Medina": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
@@ -368,9 +369,6 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Saul Alexander Madera Hilario": [
-    {"e":"2023-05-ycs-philadelphia"}
-  ],
-  "Jacob Tyler Marshall Mayberry": [
     {"e":"2023-05-ycs-philadelphia"}
   ],
   "Juan Pablo Nuñez Ruiz": [
@@ -591,19 +589,22 @@
   "Christian Villaneda": [
     {"e":"na-ygoc-2022"}
   ],
+  "Jacob Tyler Marshall-Mayberry": {
+    "as": "Jacob Tyler Marshall Mayberry"
+  },
   "Aleksander R.": {
     "as": "Aleksander Roytburd"
   },
   "Jesus F.": {
     "as": "Jesus Reyes July Flores"
   },
-  "Cameron T.": {
-    "as": "Cameron DeWayne Trice"
-  },
   "Aiden S.": {
     "as": "Aiden Christopher Springer"
   },
   "Alberto A.": {
     "as": "Alberto Juaquin Almanza"
+  },
+  "Cameron T.": {
+    "as": "Cameron DeWayne Trice"
   }
 }

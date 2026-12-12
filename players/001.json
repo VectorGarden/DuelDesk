@@ -168,7 +168,24 @@
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-ycs-cancun-mexico"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2023-ycs-vancouver"},
+    {"e":"2024-08-ycs-sacramento"},
+    {"e":"2024-10-cancun-mexico"},
+    {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2024-ycs-medellin-colombia"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-04-ycs-houston"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-ycs-merida-mexico"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-north-america-wcq"},
+    {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"ycs-lima-peru-2023"}
   ],
   "Jameson Dean McGranahan": [
@@ -237,8 +254,9 @@
   "Cesar Augusto Solis": [
     {"e":"2017-ycs-atlanta"}
   ],
-  "Jose Luis Rosell Jr": [
-    {"e":"2017-ycs-atlanta"}
+  "Jose Luis Rosell Jr.": [
+    {"e":"2017-ycs-atlanta"},
+    {"e":"2018-ycs-atlanta"}
   ],
   "Marlon Ivan Sontay Rompich": [
     {"e":"2017-ycs-guatemala-city-guatemala"},
@@ -289,7 +307,9 @@
     {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2024-central-america-wcq"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
-    {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
+    {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"remote-duel-ycs-february-2025"},
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Elizabeth Escobedo Rivera": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
@@ -308,12 +328,10 @@
   ],
   "Justin Anthony Thomas-Clerie": [
     {"e":"2018-11-sao-paulo-brazil"},
-    {"e":"2018-north-america-wcq"}
+    {"e":"2018-north-america-wcq"},
+    {"e":"2023-north-america-wcq"}
   ],
   "Tristen Navarro Tedder": [
-    {"e":"2018-ycs-atlanta"}
-  ],
-  "Jose Luis Rosell Jr.": [
     {"e":"2018-ycs-atlanta"}
   ],
   "Jefferey Matthew Smith": [
@@ -504,9 +522,6 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
-  "Justin Anthony Thomas Clerie": [
-    {"e":"2023-north-america-wcq"}
-  ],
   "Renzo Alejandro Rodriguez Grados": [
     {"e":"2023-south-america-wcq"},
     {"e":"2024-south-america-wcq","cut":"Top 64"},
@@ -522,24 +537,8 @@
   "Bagrei": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
-  "Shaqueil O?neil Leslie Hall": [
-    {"e":"2023-ycs-indianapolis"}
-  ],
   "Randy Lee Arena": [
     {"e":"2023-ycs-indianapolis"}
-  ],
-  "Shaqueil ONeil Leslie Hall": [
-    {"e":"2023-ycs-richmond"},
-    {"e":"2023-ycs-vancouver"},
-    {"e":"2024-08-ycs-sacramento"},
-    {"e":"2024-10-cancun-mexico"},
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-04-ycs-houston"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Jared Lawrence Nicholas Johnson": [
     {"e":"2023-ycs-richmond"},
@@ -624,13 +623,6 @@
     {"e":"2025-ycs-merida-mexico"},
     {"e":"2026-02-300th-na"}
   ],
-  "Shaqueil Oneil Leslie Hall": [
-    {"e":"2025-ycs-merida-mexico"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
-  ],
   "Osvaldo Hernandez Espinosa": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
@@ -675,13 +667,27 @@
   "Marco Antonio Vila Carrillo": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
-  "Raul De Jesus Canales Chavez": [
-    {"e":"remote-duel-ycs-february-2025"},
-    {"e":"remote-duel-ycs-january-2026"}
-  ],
   "Hiromi Kudou": [
     {"e":"yu-gi-oh-world-championship-2013","cut":"Top 8"}
   ],
+  "Shaqueil O?neil Leslie Hall": {
+    "as": "Shaqueil O’Neil Leslie Hall"
+  },
+  "Shaqueil ONeil Leslie Hall": {
+    "as": "Shaqueil O’Neil Leslie Hall"
+  },
+  "Shaqueil Oneil Leslie Hall": {
+    "as": "Shaqueil O’Neil Leslie Hall"
+  },
+  "Jose Luis Rosell Jr": {
+    "as": "Jose Luis Rosell Jr."
+  },
+  "Raul De Jesus Canales Chavez": {
+    "as": "Raul de Jesus Canales Chavez"
+  },
+  "Justin Anthony Thomas Clerie": {
+    "as": "Justin Anthony Thomas-Clerie"
+  },
   "Keegan S.": {
     "as": "Keegan Dane Spotts"
   },

@@ -53,7 +53,8 @@
   "Christopher James O’Brien": [
     {"e":"2014-ycs-philadelphia-pa"},
     {"e":"2015-north-american-wcq"},
-    {"e":"2017-ycs-pittsburgh"}
+    {"e":"2017-ycs-pittsburgh"},
+    {"e":"2019-ycs-chicago"}
   ],
   "Dongmiao Cui": [
     {"e":"2014-ycs-philadelphia-pa"}
@@ -275,9 +276,6 @@
   "Peter S Gonzalez-Infantes": [
     {"e":"2019-ycs-chicago"}
   ],
-  "Christopher James O’Brien’": [
-    {"e":"2019-ycs-chicago"}
-  ],
   "Trevor Chase Smith": [
     {"e":"2019-ycs-chicago"}
   ],
@@ -494,8 +492,8 @@
   "Fernando Alejandro Aquino Cruz": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Ricardo C.": {
-    "as": "Ricardo Lisboa da Cruz"
+  "Christopher James O’Brien’": {
+    "as": "Christopher James O’Brien"
   },
   "Bruno R.": {
     "as": "Bruno Marao Raposo"

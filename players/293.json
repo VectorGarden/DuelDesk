@@ -84,6 +84,7 @@
     {"e":"2017-north-american-wcq"},
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"202205-ycs-hartford-ct"},
+    {"e":"2023-north-america-wcq"},
     {"e":"2023-team-ycs-las-vegas"},
     {"e":"na-ygoc-2022"}
   ],
@@ -330,9 +331,6 @@
   "Armando Geovanny Castro Jr.": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Alexandre Tamilia Pereault": [
-    {"e":"2023-north-america-wcq"}
-  ],
   "Kenneth Ricardo Huertas Ornaza": [
     {"e":"2023-south-america-wcq"}
   ],
@@ -513,13 +511,16 @@
   "Sinthya Rimache Saya": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Miriam S.": {
-    "as": "Miriam Lillian Skapik"
+  "Alexandre Tamilia Pereault": {
+    "as": "Alexandre Tamilia-Pereault"
+  },
+  "Alfonso R.": {
+    "as": "Alfonso Rosales"
   },
   "Rashad J.": {
     "as": "Rashad Franklin Jones"
   },
-  "Alfonso R.": {
-    "as": "Alfonso Rosales"
+  "Miriam S.": {
+    "as": "Miriam Lillian Skapik"
   }
 }

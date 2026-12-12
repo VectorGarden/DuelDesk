@@ -116,8 +116,17 @@
     {"e":"2016-ycs-providence-rhode-island"},
     {"e":"2026-02-300th-na","f":"Genesys"}
   ],
-  "Diego MunozTapia": [
-    {"e":"2015-central-american-wcq"}
+  "Diego Munoz Tapia": [
+    {"e":"2015-central-american-wcq"},
+    {"e":"2018-central-america-wcq"},
+    {"e":"2019-central-america-wcq"},
+    {"e":"2022-ycs-guadalajara-mexico"},
+    {"e":"2023-central-america-wcq"},
+    {"e":"2024-central-america-wcq"},
+    {"e":"2024-ycs-guadalajara-mexico"},
+    {"e":"2025-central-america-wcq"},
+    {"e":"2025-ycs-mexico-city-mexico"},
+    {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Mason Lee Mattila": [
     {"e":"2015-north-american-wcq"},
@@ -179,6 +188,7 @@
     {"e":"2016-sa-wcq"},
     {"e":"201704-ycs-bogota-colombia"},
     {"e":"2020-uds-invitational-bogota"},
+    {"e":"2022-ycs-bogota-colombia"},
     {"e":"2023-250th-ycs-in-bogota-colombia"}
   ],
   "Spencer Thomas Phillips": [
@@ -268,17 +278,6 @@
   "Jose Daniel Cruz Zira": [
     {"e":"2018-central-america-wcq"}
   ],
-  "Diego Munoz Tapia": [
-    {"e":"2018-central-america-wcq"},
-    {"e":"2019-central-america-wcq"},
-    {"e":"2022-ycs-guadalajara-mexico"},
-    {"e":"2023-central-america-wcq"},
-    {"e":"2024-central-america-wcq"},
-    {"e":"2024-ycs-guadalajara-mexico"},
-    {"e":"2025-central-america-wcq"},
-    {"e":"2025-ycs-mexico-city-mexico"},
-    {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
-  ],
   "Erick Jonathan Stubblefield": [
     {"e":"2018-ycs-atlanta"}
   ],
@@ -354,11 +353,19 @@
   "Henry Gullens": [
     {"e":"2022-02-north-america-remote-duel-ycs"}
   ],
-  "John-Kurt Andreacchi": [
+  "John Kurt Andreacchi": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
     {"e":"2022-january-remote-duel-ycs"},
     {"e":"202205-ycs-hartford-ct"},
+    {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-north-america-remote-duel-ycs"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-10-ycs-niagara-falls"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022","cut":"Top 32","deck":"Drytron"}
   ],
   "Freddy Agustin Flores Hernandez": [
@@ -375,9 +382,6 @@
   "Desmond Gregory De Souza": [
     {"e":"2022-remote-duel-ycs-north-america"},
     {"e":"2023-05-ycs-philadelphia"}
-  ],
-  "Oscar david Perez Rojas": [
-    {"e":"2022-ycs-bogota-colombia"}
   ],
   "Michael Dean McPeters": [
     {"e":"2022-ycs-charlotte"}
@@ -406,16 +410,6 @@
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-ycs-richmond"},
     {"e":"2024-11-north-america-remote-duel-ycs"}
-  ],
-  "John Kurt Andreacchi": [
-    {"e":"2023-05-ycs-philadelphia"},
-    {"e":"2023-north-america-remote-duel-ycs"},
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
   ],
   "Alfredo Avila Martinez": [
     {"e":"2023-250th-ycs-in-bogota-colombia"},
@@ -587,6 +581,15 @@
   "Anthony Lopes": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
+  "Diego MunozTapia": {
+    "as": "Diego Munoz Tapia"
+  },
+  "Oscar david Perez Rojas": {
+    "as": "Oscar David Perez Rojas"
+  },
+  "John-Kurt Andreacchi": {
+    "as": "John Kurt Andreacchi"
+  },
   "Everton G.": {
     "as": "Everton Augusto Goes"
   },

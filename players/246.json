@@ -388,7 +388,8 @@
   "Edgar Daniel Pineda McCreary": [
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-central-america-wcq"}
+    {"e":"2025-central-america-wcq"},
+    {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"}
   ],
   "Juan Jose Espinosa Posada": [
     {"e":"2022-latin-america-remote-duel-ycs"},
@@ -625,9 +626,6 @@
   "Jason Fang": [
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "Edgar Daniel Pineda Mccreary": [
-    {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"}
-  ],
   "Uziel Fernando Rosario": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
@@ -637,6 +635,9 @@
   "Kevin Aldo Andres Campos Aguero": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Edgar Daniel Pineda Mccreary": {
+    "as": "Edgar Daniel Pineda McCreary"
+  },
   "Cameron G.": {
     "as": "Cameron Vincent Grams"
   },

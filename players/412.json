@@ -86,7 +86,15 @@
     {"e":"2013-north-american-wcq"},
     {"e":"2014-north-american-wcq"},
     {"e":"2015-ycs-chicago"},
+    {"e":"2019-ycs-niagara-falls"},
+    {"e":"2022-02-north-america-remote-duel-ycs"},
+    {"e":"2022-remote-duel-ycs-north-america"},
+    {"e":"2022-ycs-minneapolis"},
+    {"e":"202205-ycs-hartford-ct"},
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-north-america-wcq"},
+    {"e":"2023-team-ycs-las-vegas"},
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-north-america-wcq"},
     {"e":"2024-ycs-indianapolis"},
@@ -97,7 +105,8 @@
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-05-ycs-columbus","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"na-ygoc-2022"}
   ],
   "William E. Senft": [
     {"e":"2013-north-american-wcq"}
@@ -422,17 +431,6 @@
     {"e":"2019-ycs-niagara-falls"},
     {"e":"2024-10-ycs-niagara-falls"}
   ],
-  "Juan Antonio Salazar-Aguero": [
-    {"e":"2019-ycs-niagara-falls"},
-    {"e":"2022-02-north-america-remote-duel-ycs"},
-    {"e":"2022-remote-duel-ycs-north-america"},
-    {"e":"2022-ycs-minneapolis"},
-    {"e":"202205-ycs-hartford-ct"},
-    {"e":"2023-05-ycs-philadelphia"},
-    {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-team-ycs-las-vegas"},
-    {"e":"na-ygoc-2022"}
-  ],
   "Kevin Kai Sun": [
     {"e":"2019-ycs-pasadena"},
     {"e":"2022-11-ycs-pasadena"},
@@ -658,6 +656,9 @@
   "Lizandro Mendoza Quispe": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Juan Antonio Salazar-Aguero": {
+    "as": "Juan Antonio Salazar Aguero"
+  },
   "Mitchell G.": {
     "as": "Mitchell Ryan Garcia"
   }

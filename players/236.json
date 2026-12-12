@@ -362,8 +362,9 @@
   "Christopher Brown": [
     {"e":"2022-ycs-niagara-falls"}
   ],
-  "Brady A Riggins": [
-    {"e":"202205-ycs-hartford-ct"}
+  "Brady A. Riggins": [
+    {"e":"202205-ycs-hartford-ct"},
+    {"e":"2025-05-ycs-providence"}
   ],
   "Yeromi Diaz": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -461,9 +462,6 @@
   "Team Waiter -1": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
-  "Brady A. Riggins": [
-    {"e":"2025-05-ycs-providence"}
-  ],
   "Basher Faris Qatan": [
     {"e":"2025-10-ycs-anaheim"}
   ],
@@ -546,11 +544,14 @@
   "Mitzy Ormeño Soria": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Ronald Y.": {
-    "as": "Ronald Do Young"
+  "Brady A Riggins": {
+    "as": "Brady A. Riggins"
   },
   "Emanuel R.": {
     "as": "Emanuel Ramirez"
+  },
+  "Ronald Y.": {
+    "as": "Ronald Do Young"
   },
   "Shaun M.": {
     "as": "Shaun Bruce McDonald"

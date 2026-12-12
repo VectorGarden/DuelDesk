@@ -324,6 +324,8 @@
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2023-team-ycs-sao-paulo"},
     {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-south-america-wcq"},
     {"e":"remote-duel-ycs-january-2024"}
   ],
   "Jezer Josue Miranda Bucarito": [
@@ -564,10 +566,6 @@
   "Ashten Robert Bahr": [
     {"e":"2026-north-america-wcq"}
   ],
-  "Angelo dos Santos Varnier": [
-    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-south-america-wcq"}
-  ],
   "Marllon Christian": [
     {"e":"2026-south-america-genesys-championship","f":"Genesys"}
   ],
@@ -583,11 +581,14 @@
   "Matías Sebastian Vargas Reyes": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Angelo dos Santos Varnier": {
+    "as": "Angelo Dos Santos Varnier"
+  },
   "Paulo D.": {
     "as": "Paulo Roberto De Carvalho Duque"
   },
-  "Arvin B.": {
-    "as": "Arvin Bhattacharya"
+  "Yaozhong L.": {
+    "as": "Yaozhong Liu"
   },
   "Marcus F.": {
     "as": "Marcus Shaheed Fontice"
@@ -595,11 +596,11 @@
   "Farukh B.": {
     "as": "Farukh Ali Bhatti"
   },
+  "Arvin B.": {
+    "as": "Arvin Bhattacharya"
+  },
   "Andy B.": {
     "as": "Andy Bazzi"
-  },
-  "Yaozhong L.": {
-    "as": "Yaozhong Liu"
   },
   "Derek N.": {
     "as": "Derek Nguyen"

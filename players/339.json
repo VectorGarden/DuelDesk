@@ -328,7 +328,8 @@
     {"e":"2019-ycs-chicago"}
   ],
   "Kevin O’Neil Mitchell Jr.": [
-    {"e":"2019-ycs-chicago"}
+    {"e":"2019-ycs-chicago"},
+    {"e":"2025-north-america-wcq"}
   ],
   "Peter Kyle Lock": [
     {"e":"2019-ycs-chicago"},
@@ -394,6 +395,7 @@
   ],
   "Scott Dudley OSullivan": [
     {"e":"2022-ycs-minneapolis"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-ycs-indianapolis"}
   ],
   "Juan Jose Spencer III": [
@@ -450,9 +452,6 @@
   "Joshua David Regalado": [
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-team-ycs-las-vegas"}
-  ],
-  "Scott Dudley O’Sullivan": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Jorge Bernal Trujillo": [
     {"e":"2023-250th-ycs-in-los-angeles"}
@@ -565,9 +564,6 @@
   "Steven Joseph Liriano Caliz": [
     {"e":"2025-north-america-wcq"}
   ],
-  "Kevin ONeil Mitchell Jr.": [
-    {"e":"2025-north-america-wcq"}
-  ],
   "Walton Fisher Cates": [
     {"e":"2025-north-america-wcq"},
     {"e":"2026-north-america-wcq"}
@@ -617,6 +613,12 @@
   "Cesar Oswaldo Martinez Perez": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
+  "Kevin ONeil Mitchell Jr.": {
+    "as": "Kevin O’Neil Mitchell Jr."
+  },
+  "Scott Dudley O’Sullivan": {
+    "as": "Scott Dudley OSullivan"
+  },
   "Viren A.": {
     "as": "Viren Gulu Alwani"
   },

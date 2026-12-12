@@ -276,9 +276,15 @@
     {"e":"2022-ycs-minneapolis"},
     {"e":"2025-02-ycs-orlando"}
   ],
-  "Atha Truman Kaufeldt-Boardman": [
+  "Atha Truman Kaufeldt Boardman": [
     {"e":"2019-ycs-pasadena"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Bryan Gerry Oliva Guamayo": [
     {"e":"2020-team-ycs-las-vegas"}
@@ -354,8 +360,10 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
-  "GABRIEL TUPI": [
-    {"e":"2023-250th-ycs-in-bogota-colombia"}
+  "Gabriel Tupi": [
+    {"e":"2023-250th-ycs-in-bogota-colombia"},
+    {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"2024-south-america-wcq"}
   ],
   "Fabian Andres Ayala Gonzalez": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
@@ -399,10 +407,6 @@
   "Gustavo S.": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
-  "Gabriel Tupi": [
-    {"e":"2023-team-ycs-sao-paulo"},
-    {"e":"2024-south-america-wcq"}
-  ],
   "Erik Rodrigo Almazan Nava": [
     {"e":"2023-ycs-cancun-mexico"},
     {"e":"2024-10-cancun-mexico"}
@@ -413,14 +417,6 @@
   "Andres Hernan Poblete Llorente": [
     {"e":"2023-ycs-santiago-chile"},
     {"e":"2024-team-ycs-santiago-chile"}
-  ],
-  "Atha Truman Kaufeldt Boardman": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Carl James McIntosh": [
     {"e":"2024-10-ycs-niagara-falls"}
@@ -575,6 +571,15 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
+  "TEAM ???": {
+    "as": "Team"
+  },
+  "Atha Truman Kaufeldt-Boardman": {
+    "as": "Atha Truman Kaufeldt Boardman"
+  },
+  "GABRIEL TUPI": {
+    "as": "Gabriel Tupi"
+  },
   "Joshue Valenzuela": {
     "as": "Joshue A. Valenzuela"
   },

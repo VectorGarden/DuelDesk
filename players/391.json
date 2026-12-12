@@ -258,8 +258,9 @@
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
-  "Wilfredo Daniel Rivera Jr": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
+  "Wilfredo Daniel Rivera Jr.": [
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2023-north-america-wcq"}
   ],
   "Nicholas Lee Stauffer": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -364,9 +365,12 @@
     {"e":"2023-ycs-cancun-mexico"},
     {"e":"2025-central-america-wcq"}
   ],
-  "DeAngelo Pla’on Bates": [
+  "DeAngelo Plaon Bates": [
     {"e":"2019-ycs-chicago"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Robert Zhu": [
     {"e":"2019-ycs-chicago"}
@@ -437,9 +441,6 @@
   "Diego Armando Jimenez lara": [
     {"e":"2023-central-america-wcq"}
   ],
-  "Wilfredo Daniel Rivera Jr.": [
-    {"e":"2023-north-america-wcq"}
-  ],
   "House of Chumps": [
     {"e":"2023-team-ycs-las-vegas"},
     {"e":"2025-03-team-ycs-las-vegas"}
@@ -479,11 +480,6 @@
   ],
   "Arturo Villalobos": [
     {"e":"2023-ycs-indianapolis"}
-  ],
-  "DeAngelo Plaon Bates": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Cristian Encinas Ibarra": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"}
@@ -592,6 +588,12 @@
   "Elvis Agoto": [
     {"e":"yu-gi-oh-world-championship-2013"}
   ],
+  "Wilfredo Daniel Rivera Jr": {
+    "as": "Wilfredo Daniel Rivera Jr."
+  },
+  "DeAngelo Pla’on Bates": {
+    "as": "DeAngelo Plaon Bates"
+  },
   "Adam S.": {
     "as": "Adam Roberto Soares"
   },

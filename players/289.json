@@ -288,6 +288,8 @@
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2022-11-ycs-pasadena"},
     {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
   "Phi Hoang Nguyen": [
@@ -644,10 +646,6 @@
   "Danny Paul Trevino": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
-  "Dimitri Theodore Augart Peponis": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-north-america-wcq"}
-  ],
   "Skyler Bradley Thomas": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2024-12-ycs-anaheim"},
@@ -667,8 +665,9 @@
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
-  "Revolution": [
-    {"e":"2024-team-ycs-san-jose-costa-rica"}
+  "REVOLUTION": [
+    {"e":"2024-team-ycs-san-jose-costa-rica"},
+    {"e":"2025-team-ycs-san-salvador-el-salvador"}
   ],
   "Dark Contract with the side event": [
     {"e":"2024-team-ycs-san-jose-costa-rica"}
@@ -711,9 +710,6 @@
   ],
   "Steven Fernando Gomez": [
     {"e":"2025-south-america-wcq"}
-  ],
-  "REVOLUTION": [
-    {"e":"2025-team-ycs-san-salvador-el-salvador"}
   ],
   "Rodrigo Sebastian Britez Rivas": [
     {"e":"2025-ycs-buenos-aires-argentina"}
@@ -772,16 +768,22 @@
   "Jesus Angel Barreda Mayhua": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Dimitri Theodore Augart Peponis": {
+    "as": "Dimitri Theodore Augart-Peponis"
+  },
+  "Revolution": {
+    "as": "REVOLUTION"
+  },
   "Gustavo L.": {
     "as": "Gustavo Marques Lattari"
-  },
-  "Noe L.": {
-    "as": "Noe Enrique Luna"
   },
   "Abelardo R.": {
     "as": "Abelardo Reyes Ramirez"
   },
   "Skyeler P.": {
     "as": "Skyeler John Pitcher"
+  },
+  "Noe L.": {
+    "as": "Noe Enrique Luna"
   }
 }

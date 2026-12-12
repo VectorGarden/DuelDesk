@@ -202,6 +202,10 @@
   ],
   "Jeffrey Louangkhamhan": [
     {"e":"2017-ycs-guatemala-city-guatemala"},
+    {"e":"201711-san-diego-ca"},
+    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2018-uds-invitational-sacramento-ca"},
+    {"e":"2018-ycs-san-jose-costa-rica"},
     {"e":"2019-north-america-wcq"},
     {"e":"2019-uds-invitational-las-vegas-nv"},
     {"e":"2019-ycs-chicago"},
@@ -247,12 +251,6 @@
     {"e":"201711-san-diego-ca"},
     {"e":"2018-11-sao-paulo-brazil"},
     {"e":"remote-duel-ycs-january-2026"}
-  ],
-  "Jeffrey Louang Khamhan": [
-    {"e":"201711-san-diego-ca"},
-    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
-    {"e":"2018-uds-invitational-sacramento-ca"},
-    {"e":"2018-ycs-san-jose-costa-rica"}
   ],
   "Erwin Chavez": [
     {"e":"201711-san-diego-ca"}
@@ -581,14 +579,17 @@
   "Samuel Zachry Wilson": [
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
+  "Jeffrey Louang Khamhan": {
+    "as": "Jeffrey Louangkhamhan"
+  },
   "Matheus M.": {
     "as": "Matheus Henrique Mendes"
   },
-  "Jeremy L.": {
-    "as": "Jeremy James Leishman"
-  },
   "Ji K.": {
     "as": "Ji Sang Kim"
+  },
+  "Jeremy L.": {
+    "as": "Jeremy James Leishman"
   },
   "Christian M.": {
     "as": "Christian Xavier Montez"

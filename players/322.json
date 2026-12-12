@@ -255,6 +255,7 @@
   "Yoon Jae Jio Kim": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2018-11-sao-paulo-brazil"},
+    {"e":"2018-ycs-atlanta","cut":"Top 32"},
     {"e":"2018-ycs-memphis"},
     {"e":"2018-ycs-secaucus"},
     {"e":"2019-03-atlanta-ga"},
@@ -284,9 +285,6 @@
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-03-team-ycs-las-vegas"}
-  ],
-  "Yoonjae Jio Kim": [
-    {"e":"2018-ycs-atlanta","cut":"Top 32"}
   ],
   "Brandon Moncrief": [
     {"e":"2018-ycs-atlanta"}
@@ -538,11 +536,14 @@
   "Edgar Joaquin Rios Ruiz": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
-  "Kyle C.": {
-    "as": "Kyle Reece Crofoot"
+  "Yoonjae Jio Kim": {
+    "as": "Yoon Jae Jio Kim"
   },
   "Kethya K.": {
     "as": "Kethya Kas"
+  },
+  "Kyle C.": {
+    "as": "Kyle Reece Crofoot"
   },
   "Maciej M.": {
     "as": "Maciej Jan Michalec"

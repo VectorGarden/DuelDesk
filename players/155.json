@@ -28,7 +28,8 @@
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"}
   ],
   "Jose L. Garcia": [
-    {"e":"2013-yu-gi-oh-championship-series-san-diego-california"}
+    {"e":"2013-yu-gi-oh-championship-series-san-diego-california"},
+    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Clay Robert Siler": [
     {"e":"2014-north-american-wcq"},
@@ -366,9 +367,6 @@
     {"e":"2023-north-america-wcq"},
     {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
-  "Josel Garcia": [
-    {"e":"2023-05-ycs-philadelphia"}
-  ],
   "Daniel Jordan Santora": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
@@ -498,6 +496,9 @@
   "Tsun-Yu Hsiao": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"Taiwan"}
   ],
+  "Josel Garcia": {
+    "as": "Jose L. Garcia"
+  },
   "Tri C.": {
     "as": "Tri Wynn Cao"
   },

@@ -307,7 +307,7 @@
   "Aiden Andre Clares": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
-  "Philip Lawrence D’Angelo": [
+  "Philip Lawrence DAngelo": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2018-ycs-secaucus"},
     {"e":"2019-north-america-wcq"},
@@ -315,7 +315,17 @@
     {"e":"2022-ycs-niagara-falls"},
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Ryan Joseph DiMisa": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -368,9 +378,10 @@
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-ycs-richmond"}
   ],
-  "Miguelangel Perez": [
+  "Miguel Angel Perez": [
     {"e":"2019-03-atlanta-ga"},
-    {"e":"2022-ycs-charlotte"}
+    {"e":"2022-ycs-charlotte"},
+    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Jose Manuel Valladolid Gutierrez": [
     {"e":"2019-central-america-wcq"}
@@ -490,18 +501,6 @@
     {"e":"2024-ycs-indianapolis"},
     {"e":"2025-north-america-wcq"}
   ],
-  "Philip Lawrence DAngelo": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Tu Minh Doan": [
     {"e":"2023-north-america-wcq"}
   ],
@@ -617,9 +616,6 @@
   "Rogelio Rivero Coronado": [
     {"e":"2025-ycs-merida-mexico"}
   ],
-  "Miguel Angel Perez": [
-    {"e":"2025-ycs-mexico-city-mexico"}
-  ],
   "Patrick Riley Huffman": [
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
@@ -660,6 +656,12 @@
   "Walter Alberto Enciso Manotupa": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Philip Lawrence D’Angelo": {
+    "as": "Philip Lawrence DAngelo"
+  },
+  "Miguelangel Perez": {
+    "as": "Miguel Angel Perez"
+  },
   "Bruce Z.": {
     "as": "Bruce Hong Zhang"
   },

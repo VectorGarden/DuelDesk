@@ -378,8 +378,13 @@
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-team-ycs-las-vegas"}
   ],
-  "Roger Quoc-Hung Tram": [
+  "Roger Quoc Hung Tram": [
     {"e":"2022-11-ycs-pasadena"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-vancouver"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2025-ycs-vancouver"},
+    {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
   "Hector Gerardo Velazquez Zepeda": [
@@ -428,8 +433,9 @@
   "Andrew William Terry": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Erick Landaverde-Lopez": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
+  "Erick Landaverde Lopez": [
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-12-ycs-anaheim"}
   ],
   "Juan Manuel Gomez Portugal Zermeno": [
     {"e":"2023-central-america-wcq"},
@@ -437,13 +443,6 @@
     {"e":"2024-central-america-wcq"},
     {"e":"2026-central-america-genesys-championship","f":"Genesys"},
     {"e":"2026-central-america-wcq"}
-  ],
-  "Roger Quoc Hung Tram": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-vancouver"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2025-ycs-vancouver"},
-    {"e":"2026-north-america-wcq"}
   ],
   "Nathan Elric Branson": [
     {"e":"2023-north-america-wcq"}
@@ -508,9 +507,6 @@
   "Nicholas Raposo": [
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2025-ycs-vancouver"}
-  ],
-  "Erick Landaverde Lopez": [
-    {"e":"2024-12-ycs-anaheim"}
   ],
   "Hessen Casas Vega": [
     {"e":"2024-central-america-wcq"}
@@ -612,14 +608,20 @@
   "Manuel Diaz Sanchez": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Roger Quoc-Hung Tram": {
+    "as": "Roger Quoc Hung Tram"
+  },
+  "Erick Landaverde-Lopez": {
+    "as": "Erick Landaverde Lopez"
+  },
   "Walter J.": {
     "as": "Walter Jule"
   },
-  "Chancy W.": {
-    "as": "Chancy Williams Wigglestove"
-  },
   "Love S.": {
     "as": "Love Toriano Smith"
+  },
+  "Chancy W.": {
+    "as": "Chancy Williams Wigglestove"
   },
   "Gerardo V.": {
     "as": "Gerardo Varela"

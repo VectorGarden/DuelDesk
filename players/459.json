@@ -162,6 +162,8 @@
   ],
   "Jonathan Hernandez Figueroa": [
     {"e":"2015-ycs-charleston"},
+    {"e":"2019-north-america-wcq"},
+    {"e":"2020-team-ycs-las-vegas"},
     {"e":"2025-02-ycs-orlando"}
   ],
   "Nestor Anthony Tanbassaoiulos": [
@@ -248,8 +250,10 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
-  "Hector Jesus Martinez-Mercado": [
-    {"e":"2017-ycs-pittsburgh"}
+  "Hector Jesus Martinez Mercado": [
+    {"e":"2017-ycs-pittsburgh"},
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2019-north-america-wcq"}
   ],
   "Xavier Julio Martinez": [
     {"e":"201711-san-diego-ca"},
@@ -298,10 +302,6 @@
     {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
-  "Hector Jesus Martinez Mercado": [
-    {"e":"2018-09-200th-ycs-columbus-oh"},
-    {"e":"2019-north-america-wcq"}
-  ],
   "Alexis Adrian Gutierrez Arredondo": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
     {"e":"2019-central-america-wcq"}
@@ -345,10 +345,6 @@
   "Peter Gerald Sierra Jr.": [
     {"e":"2019-north-america-wcq"},
     {"e":"2023-05-ycs-philadelphia"}
-  ],
-  "Jonathan Hernandez-Figueroa": [
-    {"e":"2019-north-america-wcq"},
-    {"e":"2020-team-ycs-las-vegas"}
   ],
   "Maximillian Alexander Fleischmann": [
     {"e":"2019-north-america-wcq"},
@@ -605,5 +601,11 @@
   ],
   "Manuel Antonio Rojo Rojas": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
-  ]
+  ],
+  "Jonathan Hernandez-Figueroa": {
+    "as": "Jonathan Hernandez Figueroa"
+  },
+  "Hector Jesus Martinez-Mercado": {
+    "as": "Hector Jesus Martinez Mercado"
+  }
 }

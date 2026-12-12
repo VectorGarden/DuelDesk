@@ -383,6 +383,7 @@
   ],
   "Sergio Antonio Valverde Ato": [
     {"e":"2023-south-america-wcq","cut":"Top 64"},
+    {"e":"2024-south-america-wcq"},
     {"e":"2024-team-ycs-santiago-chile"}
   ],
   "Team Upstart": [
@@ -437,9 +438,6 @@
   "Chandler Rafe Davidson": [
     {"e":"2024-north-america-wcq"},
     {"e":"2024-ycs-indianapolis"}
-  ],
-  "Sergio Antonio ValVerde Ato": [
-    {"e":"2024-south-america-wcq"}
   ],
   "The Jawhari Brothers": [
     {"e":"2024-team-ycs-san-jose-costa-rica"}
@@ -512,6 +510,9 @@
   "Daniel Alejandro Ganoza Camarena": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Sergio Antonio ValVerde Ato": {
+    "as": "Sergio Antonio Valverde Ato"
+  },
   "Luan N.": {
     "as": "Luan Nogueira"
   },

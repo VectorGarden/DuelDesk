@@ -101,8 +101,9 @@
     {"e":"2014-wcq-ca"},
     {"e":"2015-central-american-wcq"}
   ],
-  "Robert DaveyRay Strohl": [
-    {"e":"2014-ycs-dallas"}
+  "Robert Davey Ray Strohl": [
+    {"e":"2014-ycs-dallas"},
+    {"e":"2015-north-american-wcq"}
   ],
   "Rigoberto German Gamez Cuellar": [
     {"e":"2014-ycs-mexico-d-f"},
@@ -137,9 +138,6 @@
   ],
   "James Stuart Proctor": [
     {"e":"2014-ycs-toronto"}
-  ],
-  "Robert Davey Ray Strohl": [
-    {"e":"2015-north-american-wcq"}
   ],
   "Ryan Douglas Walters": [
     {"e":"2015-north-american-wcq"},
@@ -578,6 +576,9 @@
   "Brahian Adham Chavez Quintana": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Robert DaveyRay Strohl": {
+    "as": "Robert Davey Ray Strohl"
+  },
   "Carlos T.": {
     "as": "Carlos J.NV Torres"
   },

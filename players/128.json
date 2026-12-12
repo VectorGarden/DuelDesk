@@ -70,7 +70,18 @@
     {"e":"2022-11-ycs-pasadena"},
     {"e":"2022-ycs-minneapolis"},
     {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-08-ycs-sacramento"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na"},
+    {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Dracotail"},
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "DeMarcus Davis": [
     {"e":"2015-north-american-wcq"}
@@ -228,8 +239,9 @@
   "Geremias Antonio Colon": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
-  "Ming Y Lin": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
+  "Ming Y. Lin": [
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2019-ycs-chicago"}
   ],
   "Jesus Javier Venancio Cruz": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
@@ -267,9 +279,6 @@
   "Gonzalo Danilo Quintana Ferreyra": [
     {"e":"2019-team-ycs-lima-peru"},
     {"e":"2025-ycs-lima-peru"}
-  ],
-  "Ming Y. Lin": [
-    {"e":"2019-ycs-chicago"}
   ],
   "Napoleon Shawn Kelly Williams": [
     {"e":"2019-ycs-chicago"},
@@ -447,19 +456,6 @@
   "Muhanad Ahmed Abbas": [
     {"e":"2023-yu-gi-oh-tcg-remote-duel-extravaganza-main-event"}
   ],
-  "Andrew Phillip Amaro Olivo": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-08-ycs-sacramento"},
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na"},
-    {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Dracotail"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
-  ],
   "Adrian D.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
@@ -623,6 +619,12 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
+  "Andrew Phillip Amaro Olivo": {
+    "as": "Andrew Phillip Amaro-Olivo"
+  },
+  "Ming Y Lin": {
+    "as": "Ming Y. Lin"
+  },
   "Ezra H.": {
     "as": "Ezra Michael Hurt"
   },

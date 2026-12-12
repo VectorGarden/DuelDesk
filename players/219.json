@@ -196,21 +196,19 @@
     {"e":"2015-ycs-chicago"},
     {"e":"2017-ycs-denver"}
   ],
-  "Andres Giuseppe Fuentes sanchez": [
-    {"e":"201504-bogota-d-c-colombia"}
+  "Andres Giuseppe Fuentes Sanchez": [
+    {"e":"201504-bogota-d-c-colombia"},
+    {"e":"2016-sa-wcq"},
+    {"e":"201704-ycs-bogota-colombia"},
+    {"e":"2023-team-ycs-mexico-city"},
+    {"e":"2024-ycs-medellin-colombia"},
+    {"e":"2025-south-america-wcq"}
   ],
   "Jesus Alberto Murua Ramirez": [
     {"e":"201509-monterrey"}
   ],
   "Oscar Daniel Trevino Castillo": [
     {"e":"201509-monterrey"}
-  ],
-  "Andres Giuseppe Fuentes Sanchez": [
-    {"e":"2016-sa-wcq"},
-    {"e":"201704-ycs-bogota-colombia"},
-    {"e":"2023-team-ycs-mexico-city"},
-    {"e":"2024-ycs-medellin-colombia"},
-    {"e":"2025-south-america-wcq"}
   ],
   "Dwight Christy Mccombe III": [
     {"e":"2016-ycs-houston-texas"}
@@ -368,9 +366,6 @@
   ],
   "Vicente Tomas Molins Mendez": [
     {"e":"2018-ycs-santiago-chile"}
-  ],
-  "victor j arrieta": [
-    {"e":"2018-ycs-secaucus"}
   ],
   "Victor J. Arrieta": [
     {"e":"2018-ycs-secaucus"},
@@ -603,11 +598,17 @@
   "Julian Jean Teodoro Norkowski": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
-  "Victor T.": {
-    "as": "Victor Daniel Torres"
+  "Andres Giuseppe Fuentes sanchez": {
+    "as": "Andres Giuseppe Fuentes Sanchez"
+  },
+  "victor j arrieta": {
+    "as": "Victor J. Arrieta"
   },
   "Justin R.": {
     "as": "Justin Chase Russell"
+  },
+  "Victor T.": {
+    "as": "Victor Daniel Torres"
   },
   "Bryant Q.": {
     "as": "Bryant Quach"

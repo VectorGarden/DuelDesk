@@ -123,6 +123,7 @@
     {"e":"2019-team-ycs-lima-peru"},
     {"e":"2023-south-america-wcq"},
     {"e":"2024-south-america-wcq"},
+    {"e":"2025-ycs-lima-peru"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"ycs-lima-peru-2023"}
   ],
@@ -293,9 +294,14 @@
   "Solomon Grand Skaulkicak": [
     {"e":"2019-ycs-niagara-falls"}
   ],
-  "Brian Jeffrey Johnson-Pasqua": [
+  "Brian Jeffrey Johnson Pasqua": [
     {"e":"2019-ycs-pasadena"},
-    {"e":"2022-11-ycs-pasadena"}
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2023-ycs-vancouver"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Moises Cervantes": [
     {"e":"2019-ycs-pasadena"}
@@ -409,13 +415,6 @@
     {"e":"2023-ycs-santiago-chile"},
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Brian Jeffrey Johnson Pasqua": [
-    {"e":"2023-ycs-vancouver"},
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
-  ],
   "Nam N.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
@@ -488,9 +487,6 @@
   "German Eduardo Puente": [
     {"e":"2025-ycs-buenos-aires-argentina"}
   ],
-  "Alexander Villacorta marticorena": [
-    {"e":"2025-ycs-lima-peru"}
-  ],
   "Erick Eduardo Calle Trejo": [
     {"e":"2025-ycs-lima-peru"},
     {"e":"ycs-lima-peru-2023"}
@@ -530,13 +526,19 @@
   "Landon Oliver": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
+  "Alexander Villacorta marticorena": {
+    "as": "Alexander Villacorta Marticorena"
+  },
+  "Brian Jeffrey Johnson-Pasqua": {
+    "as": "Brian Jeffrey Johnson Pasqua"
+  },
+  "Paul D.": {
+    "as": "Paul Ivan Diaz"
+  },
   "Tristan R.": {
     "as": "Tristan James Reep"
   },
   "Bryson W.": {
     "as": "Bryson Roger Williams"
-  },
-  "Paul D.": {
-    "as": "Paul Ivan Diaz"
   }
 }

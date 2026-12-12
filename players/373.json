@@ -345,8 +345,9 @@
   "Brendan Lee": [
     {"e":"2022-ycs-niagara-falls"}
   ],
-  "Matheus Elias Victor de Farias": [
-    {"e":"2022-ycs-rio-de-janeiro"}
+  "Matheus Elias Victor De Farias": [
+    {"e":"2022-ycs-rio-de-janeiro"},
+    {"e":"2024-ycs-rio-de-janeiro-brazil"}
   ],
   "Jake Randall Hare": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -483,9 +484,6 @@
   "Terriq Jerome Ellis Keith": [
     {"e":"2024-ycs-raleigh"}
   ],
-  "Matheus Elias Victor De Farias": [
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
-  ],
   "Iman Rubin Whitten": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
@@ -569,16 +567,19 @@
   "Micaela Alexa Suero Tagle": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "William B.": {
-    "as": "William Jordan Byrne"
-  },
-  "Jesse H.": {
-    "as": "Jesse William Horton"
+  "Matheus Elias Victor de Farias": {
+    "as": "Matheus Elias Victor De Farias"
   },
   "Sai V.": {
     "as": "Sai Vang"
   },
+  "Jesse H.": {
+    "as": "Jesse William Horton"
+  },
   "Everardo A.": {
     "as": "Everardo Alvarez"
+  },
+  "William B.": {
+    "as": "William Jordan Byrne"
   }
 }

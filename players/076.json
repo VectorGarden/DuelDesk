@@ -78,9 +78,6 @@
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
-  "Andrae J Manuel": [
-    {"e":"2015-150th-ycs-in-columbus"}
-  ],
   "Andrae J. Manuel": [
     {"e":"2015-150th-ycs-in-columbus"}
   ],
@@ -619,16 +616,19 @@
   "Silvana Alessandra Chirinos Diaz": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Andrae J Manuel": {
+    "as": "Andrae J. Manuel"
+  },
   "Cheng Yu": {
     "as": "Cheng H. Yu"
-  },
-  "Eulises E.": {
-    "as": "Eulises Natanael Esquivel"
   },
   "Nigel N.": {
     "as": "Nigel Nie"
   },
   "Ed A.": {
     "as": "Ed Elton Devera Acepcion"
+  },
+  "Eulises E.": {
+    "as": "Eulises Natanael Esquivel"
   }
 }

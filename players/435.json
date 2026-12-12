@@ -360,7 +360,8 @@
     {"e":"2022-11-ycs-pasadena"}
   ],
   "Ki Han Shin": [
-    {"e":"2022-latin-america-remote-duel-ycs"}
+    {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2022-ycs-guadalajara-mexico"}
   ],
   "Guilem Medeiros Dantas da Rocha": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -400,9 +401,6 @@
   "Christian F. Tabares": [
     {"e":"2022-ycs-charlotte"},
     {"e":"2023-ycs-cancun-mexico"}
-  ],
-  "Kihan Shin": [
-    {"e":"2022-ycs-guadalajara-mexico"}
   ],
   "Isaac Alejandro Soto Rivera": [
     {"e":"2022-ycs-guadalajara-mexico"}
@@ -573,13 +571,16 @@
   "Juan Diego Arce Velasquez": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Kihan Shin": {
+    "as": "Ki Han Shin"
+  },
+  "Jesse W.": {
+    "as": "Jesse Miguel Wood"
+  },
   "Timothy A.": {
     "as": "Timothy Kelly Andrews"
   },
   "Levi D.": {
     "as": "Levi James Dudley"
-  },
-  "Jesse W.": {
-    "as": "Jesse Miguel Wood"
   }
 }

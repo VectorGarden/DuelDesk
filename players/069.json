@@ -78,6 +78,7 @@
   ],
   "Enrique Alfredo Camacho Jr.": [
     {"e":"2015-ycs-chicago"},
+    {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-indianapolis"}
   ],
   "Matthew William Bauer": [
@@ -248,7 +249,9 @@
   "Eric Ismael Rios-Cortez": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2019-ycs-chicago"},
-    {"e":"2019-ycs-knoxville"}
+    {"e":"2019-ycs-knoxville"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2024-ycs-indianapolis"}
   ],
   "Armando Fabian Marquina Medina": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
@@ -482,13 +485,6 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-raleigh"}
   ],
-  "Eric Ismael Rios Cortez": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2024-ycs-indianapolis"}
-  ],
-  "Enrique Alfredo Camacho Jr": [
-    {"e":"2023-ycs-indianapolis"}
-  ],
   "Justin Kullen Colinares": [
     {"e":"2023-ycs-indianapolis"},
     {"e":"2025-02-ycs-orlando"}
@@ -540,8 +536,9 @@
     {"e":"2024-ycs-indianapolis"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
-  "Lucas Demarch de Souza": [
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
+  "Lucas Demarch De Souza": [
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2026-south-america-wcq"}
   ],
   "Liu – Hua – Zheng": [
     {"e":"2025-03-team-ycs-las-vegas"}
@@ -606,9 +603,6 @@
   "Gerson Oliveira Lima": [
     {"e":"2026-south-america-genesys-championship","f":"Genesys"}
   ],
-  "Lucas Demarch De Souza": [
-    {"e":"2026-south-america-wcq"}
-  ],
   "Team Rocket": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -618,13 +612,22 @@
   "Bryan Arthuro Flores Ayala": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Enrique Alfredo Camacho Jr": {
+    "as": "Enrique Alfredo Camacho Jr."
+  },
+  "Eric Ismael Rios Cortez": {
+    "as": "Eric Ismael Rios-Cortez"
+  },
+  "Lucas Demarch de Souza": {
+    "as": "Lucas Demarch De Souza"
+  },
   "Tomas D.": {
     "as": "Tomas Dughera"
   },
-  "Jesse A.": {
-    "as": "Jesse Amador"
-  },
   "Marco L.": {
     "as": "Marco Antonio Raul Lujano"
+  },
+  "Jesse A.": {
+    "as": "Jesse Amador"
   }
 }

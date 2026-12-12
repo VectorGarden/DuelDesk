@@ -132,7 +132,8 @@
   "Salvador de Jesus Castro Lopez": [
     {"e":"2014-ycs-mexico-d-f"},
     {"e":"2016-ycs-mexico-city"},
-    {"e":"2018-09-200th-ycs-mexico-city-mexico"}
+    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Dawson Malcom King": [
     {"e":"2014-ycs-toronto"},
@@ -426,10 +427,8 @@
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "William D Sarnov": [
-    {"e":"202205-ycs-hartford-ct"}
-  ],
   "William D. Sarnov": [
+    {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2024-north-america-wcq"}
   ],
@@ -487,7 +486,8 @@
     {"e":"2025-05-ycs-providence"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"na-ygoc-2022"}
   ],
   "Andrew Lloyd Berkenkamp": [
     {"e":"2023-north-america-wcq"}
@@ -626,9 +626,6 @@
   "Walter Fernando Peralta": [
     {"e":"2025-ycs-buenos-aires-argentina"}
   ],
-  "Salvador De Jesus Castro Lopez": [
-    {"e":"2025-ycs-mexico-city-mexico"}
-  ],
   "Mario De Leon": [
     {"e":"2025-ycs-mexico-city-mexico"},
     {"e":"2026-central-america-wcq"}
@@ -662,31 +659,40 @@
   "Lucas Cristobal Calderon Garcia": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
-  "William J Kim": [
-    {"e":"na-ygoc-2022"}
-  ],
-  "Brandon C.": {
-    "as": "Brandon Taylor Conrad"
+  "Salvador De Jesus Castro Lopez": {
+    "as": "Salvador de Jesus Castro Lopez"
   },
-  "Martin N.": {
-    "as": "Martin January Nunez"
+  "William D Sarnov": {
+    "as": "William D. Sarnov"
   },
-  "Walter A.": {
-    "as": "Walter Omar Angel"
+  "William J Kim": {
+    "as": "William J. Kim"
+  },
+  "Team in too deep": {
+    "as": "Team In Too Deep"
   },
   "Roger T.": {
     "as": "Roger Quoc Hung Tram"
   },
-  "Nicholas W.": {
-    "as": "Nicholas John Wetmore"
+  "Martin N.": {
+    "as": "Martin January Nunez"
   },
-  "Jeremy C.": {
-    "as": "Jeremy David Cummins"
+  "Brandon C.": {
+    "as": "Brandon Taylor Conrad"
+  },
+  "Walter A.": {
+    "as": "Walter Omar Angel"
   },
   "Patrick A.": {
     "as": "Patrick Connor Ainsworth"
   },
   "Joshua L.": {
     "as": "Joshua Ryan Levine"
+  },
+  "Jeremy C.": {
+    "as": "Jeremy David Cummins"
+  },
+  "Nicholas W.": {
+    "as": "Nicholas John Wetmore"
   }
 }

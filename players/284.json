@@ -139,7 +139,9 @@
   "Nicholas Zowshen Chang": [
     {"e":"2016-north-american-wcq"},
     {"e":"2017-ycs-pittsburgh"},
-    {"e":"2025-north-america-wcq"}
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Jonathan Brian Wind": [
     {"e":"2016-north-american-wcq"}
@@ -199,8 +201,10 @@
     {"e":"2017-ycs-pittsburgh"},
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
-  "Nicholas Alex Harrichandsingh": [
-    {"e":"2017-uds-invitational-trinidad-and-tobago"}
+  "Nicholas Alex Harrichand Singh": [
+    {"e":"2017-uds-invitational-trinidad-and-tobago"},
+    {"e":"2026-ycs-cartagena-colombia"},
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Ricardo Israel Rangel": [
     {"e":"2017-ycs-atlanta"},
@@ -501,10 +505,6 @@
   "Jonathan Lopes Benros": [
     {"e":"2025-05-ycs-providence"}
   ],
-  "Nicholas Zow Shen Chang": [
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "Thomas Paul Louis Paine": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-north-america-wcq"}
@@ -537,10 +537,6 @@
   "Jai Vang": [
     {"e":"2026-north-america-wcq"}
   ],
-  "Nicholas Alex Harrichand Singh": [
-    {"e":"2026-ycs-cartagena-colombia"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
-  ],
   "Luis Pelaez": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
@@ -550,13 +546,19 @@
   "Adrian George": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
+  "Nicholas Zow Shen Chang": {
+    "as": "Nicholas Zowshen Chang"
+  },
+  "Nicholas Alex Harrichandsingh": {
+    "as": "Nicholas Alex Harrichand Singh"
+  },
   "Vinicius J.": {
     "as": "Vinicius Jato"
   },
-  "Cole S.": {
-    "as": "Cole Edward Sears"
-  },
   "Brandon G.": {
     "as": "Brandon Michael Geren"
+  },
+  "Cole S.": {
+    "as": "Cole Edward Sears"
   }
 }

@@ -348,7 +348,8 @@
     {"e":"2018-ycs-atlanta"}
   ],
   "Shane Alexander Latoche": [
-    {"e":"2018-ycs-secaucus"}
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2025-02-ycs-orlando"}
   ],
   "Christopher Michael VA Middleton": [
     {"e":"2019-03-atlanta-ga"}
@@ -524,9 +525,6 @@
   "Cameron Christopher Scotto Lavino": [
     {"e":"2024-ycs-raleigh"}
   ],
-  "Shane Alexander LaToche": [
-    {"e":"2025-02-ycs-orlando"}
-  ],
   "Caleb Drewelliot Sims": [
     {"e":"2025-02-ycs-orlando"},
     {"e":"2026-02-300th-na","f":"Advanced"},
@@ -617,5 +615,8 @@
   ],
   "Ian Paulo Ruiz Collazos": [
     {"e":"ycs-lima-peru-2023"}
-  ]
+  ],
+  "Shane Alexander LaToche": {
+    "as": "Shane Alexander Latoche"
+  }
 }

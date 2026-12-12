@@ -344,8 +344,9 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
-  "Johanandersson Rojasnolasco": [
-    {"e":"2022-latin-america-remote-duel-ycs"}
+  "Johan Andersson Rojas Nolasco": [
+    {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"ycs-lima-peru-2023"}
   ],
   "Luciano Francisco Chocovar Gavilan": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -575,25 +576,25 @@
   "Jorge Manuel Barrios": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Johan Andersson Rojas Nolasco": [
-    {"e":"ycs-lima-peru-2023"}
-  ],
   "Yuuki Shibata": [
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Top 8","deck":"Sky Striker"}
   ],
-  "Angel S.": {
-    "as": "Angel Manuel Sixto"
-  },
-  "Allen T.": {
-    "as": "Allen Tong"
-  },
-  "Blake R.": {
-    "as": "Blake Andrew Root"
+  "Johanandersson Rojasnolasco": {
+    "as": "Johan Andersson Rojas Nolasco"
   },
   "Alex Y.": {
     "as": "Alex Jordan Yeager"
   },
+  "Allen T.": {
+    "as": "Allen Tong"
+  },
+  "Angel S.": {
+    "as": "Angel Manuel Sixto"
+  },
   "Brian L.": {
     "as": "Brian Patrick Lentini"
+  },
+  "Blake R.": {
+    "as": "Blake Andrew Root"
   }
 }

@@ -226,8 +226,9 @@
     {"e":"2018-ycs-secaucus"},
     {"e":"2019-03-atlanta-ga"}
   ],
-  "Kevin Scott Cooper Jr": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
+  "Kevin Scott Cooper Jr.": [
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2019-ycs-niagara-falls"}
   ],
   "Jason Anthony Kaurich": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
@@ -247,10 +248,6 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022"}
-  ],
-  "Kevin Scott Cooper Jr.": [
-    {"e":"2018-09-200th-ycs-columbus-oh"},
-    {"e":"2019-ycs-niagara-falls"}
   ],
   "Emmanuel Arzola Colin": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
@@ -460,9 +457,6 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Nikki?s Angels": [
-    {"e":"2025-03-team-ycs-las-vegas"}
-  ],
   "Nikki’s Angels": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
@@ -517,6 +511,12 @@
   "Hector Castillo Duran": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Kevin Scott Cooper Jr": {
+    "as": "Kevin Scott Cooper Jr."
+  },
+  "Nikki?s Angels": {
+    "as": "Nikki’s Angels"
+  },
   "Esequiel Robledo Jr.": {
     "as": "Esequiel G. Robledo Jr."
   },

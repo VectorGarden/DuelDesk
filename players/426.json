@@ -171,8 +171,10 @@
     {"e":"2019-ycs-pasadena"},
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "juan camilo diaz perez": [
-    {"e":"201504-bogota-d-c-colombia"}
+  "Juan Camilo Diaz Perez": [
+    {"e":"201504-bogota-d-c-colombia"},
+    {"e":"2016-sa-wcq"},
+    {"e":"2019-uds-invitational-medellin-colombia"}
   ],
   "Juan Sebastian Hernandez Guerrero": [
     {"e":"201504-bogota-d-c-colombia"}
@@ -211,10 +213,6 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"na-ygoc-2022"}
-  ],
-  "Juan Camilo Diaz Perez": [
-    {"e":"2016-sa-wcq"},
-    {"e":"2019-uds-invitational-medellin-colombia"}
   ],
   "James Miquel Springer": [
     {"e":"2016-ycs-houston-texas"}
@@ -320,8 +318,14 @@
     {"e":"2017-south-american-wcq"},
     {"e":"2025-ycs-sao-paulo-brazil"}
   ],
-  "Justin Michael Mccants": [
-    {"e":"2017-ycs-atlanta"}
+  "Justin Michael McCants": [
+    {"e":"2017-ycs-atlanta"},
+    {"e":"2018-north-america-wcq"},
+    {"e":"2018-ycs-atlanta"},
+    {"e":"2019-ycs-knoxville"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2025-04-ycs-houston"},
+    {"e":"na-ygoc-2022"}
   ],
   "Benito Garcia-Gonzalez": [
     {"e":"2017-ycs-dallas"}
@@ -381,16 +385,9 @@
     {"e":"2019-ycs-portland"},
     {"e":"2020-team-ycs-las-vegas"}
   ],
-  "Justin Michael McCants": [
-    {"e":"2018-north-america-wcq"},
-    {"e":"2018-ycs-atlanta"},
-    {"e":"2019-ycs-knoxville"},
-    {"e":"2023-north-america-wcq"},
-    {"e":"2025-04-ycs-houston"},
-    {"e":"na-ygoc-2022"}
-  ],
-  "Victorhugo Barral Duran": [
-    {"e":"2018-south-america-wcq"}
+  "Victor Hugo Barral Duran": [
+    {"e":"2018-south-america-wcq"},
+    {"e":"ycs-lima-peru-2023"}
   ],
   "Pablo Ignacio Alvarado Vilches": [
     {"e":"2018-south-america-wcq"}
@@ -402,9 +399,11 @@
     {"e":"2018-ycs-atlanta"},
     {"e":"2019-03-atlanta-ga"}
   ],
-  "Billandrew Catacutan Teves": [
+  "Bill Andrew Catacutan Teves": [
     {"e":"2018-ycs-salt-lake-city"},
-    {"e":"2020-team-ycs-las-vegas"}
+    {"e":"2019-ycs-pasadena"},
+    {"e":"2020-team-ycs-las-vegas"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
   "Bryan Cris Henningson": [
     {"e":"2018-ycs-salt-lake-city"}
@@ -426,7 +425,8 @@
     {"e":"2026-central-america-wcq"}
   ],
   "Nou Chee Xiong": [
-    {"e":"2019-north-america-wcq"}
+    {"e":"2019-north-america-wcq"},
+    {"e":"na-ygoc-2022"}
   ],
   "Jacob Frank Medina": [
     {"e":"2019-ycs-chicago"}
@@ -445,10 +445,6 @@
   "Anthony Lichtenwalter Jr.": [
     {"e":"2019-ycs-pasadena"},
     {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Bill Andrew Catacutan Teves": [
-    {"e":"2019-ycs-pasadena"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
   "Alexander Roger Markowitz": [
     {"e":"2019-ycs-portland"},
@@ -545,8 +541,11 @@
   "Simon David Hurtado Cerquera": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
   ],
-  "Koby Quang-Huy Ngo": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
+  "Koby Quang Huy Ngo": [
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Brandon Anthony Martin": [
     {"e":"2023-250th-ycs-in-los-angeles"}
@@ -588,11 +587,6 @@
   "Duncan Edward Hopkins": [
     {"e":"2023-ycs-vancouver"}
   ],
-  "Koby Quang Huy Ngo": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-03-team-ycs-las-vegas"}
-  ],
   "Loan C.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
@@ -606,7 +600,8 @@
     {"e":"2024-central-america-wcq"}
   ],
   "Jmarcus Montrel Hollis": [
-    {"e":"2024-north-america-wcq"}
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-04-ycs-houston"}
   ],
   "Jose Raul Avalos Mora": [
     {"e":"2024-ycs-guadalajara-mexico"}
@@ -637,9 +632,6 @@
   ],
   "Nazim I. Yusupov": [
     {"e":"2025-03-team-ycs-las-vegas"}
-  ],
-  "JMarcus Montrel Hollis": [
-    {"e":"2025-04-ycs-houston"}
   ],
   "Zachary Colin Buell": [
     {"e":"2025-11-ycs-pittsburgh-pa"}
@@ -675,29 +667,44 @@
   "Toby Mathias Pfeifer": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Nouchee Xiong": [
-    {"e":"na-ygoc-2022"}
-  ],
   "Juanpiero Alessandro Chavez Nazario": [
-    {"e":"ycs-lima-peru-2023"}
-  ],
-  "Victor Hugo Barral Duran": [
     {"e":"ycs-lima-peru-2023"}
   ],
   "Renato Lossio Chilmaza": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Victor L.": {
-    "as": "Victor Rodrigues de Lima"
+  "juan camilo diaz perez": {
+    "as": "Juan Camilo Diaz Perez"
+  },
+  "Justin Michael Mccants": {
+    "as": "Justin Michael McCants"
+  },
+  "Victorhugo Barral Duran": {
+    "as": "Victor Hugo Barral Duran"
+  },
+  "Billandrew Catacutan Teves": {
+    "as": "Bill Andrew Catacutan Teves"
+  },
+  "Nouchee Xiong": {
+    "as": "Nou Chee Xiong"
+  },
+  "Koby Quang-Huy Ngo": {
+    "as": "Koby Quang Huy Ngo"
+  },
+  "JMarcus Montrel Hollis": {
+    "as": "Jmarcus Montrel Hollis"
   },
   "Henrique D.": {
     "as": "Henrique Vergili De Freitas Dias"
   },
-  "Blaise D.": {
-    "as": "Blaise Ashton Durham"
+  "Victor L.": {
+    "as": "Victor Rodrigues de Lima"
   },
   "Dean A.": {
     "as": "Dean Edward Arbuckle"
+  },
+  "Blaise D.": {
+    "as": "Blaise Ashton Durham"
   },
   "Sky G.": {
     "as": "Sky Joe Garner"

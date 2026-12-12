@@ -253,8 +253,16 @@
     {"e":"2022-remote-duel-ycs-north-america"},
     {"e":"2022-ycs-niagara-falls"},
     {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-10-ycs-niagara-falls"},
+    {"e":"2024-11-north-america-remote-duel-ycs"},
+    {"e":"2024-north-america-wcq"},
     {"e":"2024-team-ycs-san-jose-costa-rica","cut":"Top 16"},
     {"e":"2024-undisputed-uds-championship"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
   "Craig Matthew Wright": [
@@ -484,16 +492,6 @@
   "John Noochan Jr.": [
     {"e":"2023-north-america-remote-duel-ycs"}
   ],
-  "Angus Tennyson Raymond Mancini Miller": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-11-north-america-remote-duel-ycs"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-08-quebec","f":"Advanced"}
-  ],
   "Roman Eduardo Ayala Sanchez": [
     {"e":"2023-team-ycs-las-vegas"},
     {"e":"2023-ycs-indianapolis"}
@@ -626,6 +624,9 @@
   "Jose Maria Quintanilla Gareca": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "Angus Tennyson Raymond Mancini Miller": {
+    "as": "Angus Tennyson Raymond Mancini-Miller"
+  },
   "Alan W.": {
     "as": "Alan Lechao Wang"
   },

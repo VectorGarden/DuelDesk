@@ -201,10 +201,8 @@
     {"e":"2024-ycs-raleigh"},
     {"e":"2026-02-300th-na","f":"Genesys"}
   ],
-  "Roberto Julian Vazquez-Munoz": [
-    {"e":"2018-ycs-atlanta"}
-  ],
   "Roberto Julian Vazquez Munoz": [
+    {"e":"2018-ycs-atlanta"},
     {"e":"2018-ycs-memphis"},
     {"e":"2019-03-atlanta-ga"}
   ],
@@ -322,8 +320,13 @@
   "Izzy Alex Lebeau": [
     {"e":"2022-ycs-minneapolis"}
   ],
-  "Emad Al-Kotobe": [
-    {"e":"2022-ycs-niagara-falls"}
+  "Emad Al Kotobe": [
+    {"e":"2022-ycs-niagara-falls"},
+    {"e":"2024-10-ycs-niagara-falls"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Bruno Ramos Lima Netto": [
     {"e":"2022-ycs-rio-de-janeiro"},
@@ -415,13 +418,6 @@
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-04-team-ycs-las-vegas"}
-  ],
-  "Emad Al Kotobe": [
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Maslen Jia Chien Hipps": [
     {"e":"2024-10-ycs-niagara-falls"},
@@ -540,6 +536,12 @@
   "Josue Guillermo Chang Kuoman": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Roberto Julian Vazquez-Munoz": {
+    "as": "Roberto Julian Vazquez Munoz"
+  },
+  "Emad Al-Kotobe": {
+    "as": "Emad Al Kotobe"
+  },
   "Pierce J.": {
     "as": "Pierce Allen Jones"
   }

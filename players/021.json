@@ -93,7 +93,8 @@
     {"e":"2014-ycs-philadelphia-pa"}
   ],
   "Cesar Cortez Jr.": [
-    {"e":"2015-150th-ycs-in-columbus"}
+    {"e":"2015-150th-ycs-in-columbus"},
+    {"e":"2015-ycs-chicago"}
   ],
   "Murphy Allan Major": [
     {"e":"2015-150th-ycs-in-columbus"}
@@ -109,9 +110,6 @@
   "Joshua Brian Frei": [
     {"e":"2015-ycs-chicago"},
     {"e":"2016-north-american-wcq"}
-  ],
-  "Cesar Cortez Jr": [
-    {"e":"2015-ycs-chicago"}
   ],
   "Jose Williams Avalos Palacios": [
     {"e":"201503-guatemala"}
@@ -620,6 +618,9 @@
   "Andres Ignacio Chaparro Maldonado": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Cesar Cortez Jr": {
+    "as": "Cesar Cortez Jr."
+  },
   "Kareem S.": {
     "as": "Kareem Abdullah Sahib"
   },

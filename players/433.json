@@ -239,7 +239,11 @@
     {"e":"2018-north-america-wcq"},
     {"e":"2019-ycs-chicago"},
     {"e":"2022-11-ycs-pasadena"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-north-america-wcq"}
   ],
   "Juan Luis Hernandez Barajas": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
@@ -455,8 +459,9 @@
   "Alejandro Rodolfo Seekatz Rojas": [
     {"e":"2023-south-america-wcq"}
   ],
-  "Fala Galera 4.0": [
-    {"e":"2023-team-ycs-las-vegas"}
+  "Fala Galera 4.0?": [
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-team-ycs-santiago-chile"}
   ],
   "Las Barbies": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -513,15 +518,6 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Alex Jon Kit December Chen": [
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-north-america-wcq"}
-  ],
-  "Fala Galera 4.0?": [
-    {"e":"2024-team-ycs-santiago-chile"}
-  ],
   "Edgardo Alvarez Borjas": [
     {"e":"2024-ycs-guadalajara-mexico"},
     {"e":"2026-02-300th-na"}
@@ -543,7 +539,8 @@
   ],
   "Fala Galera": [
     {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-team-ycs-san-salvador-el-salvador"}
+    {"e":"2025-team-ycs-san-salvador-el-salvador"},
+    {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
   "Huh": [
     {"e":"2025-03-team-ycs-las-vegas"}
@@ -614,9 +611,6 @@
   "Los Rubbes": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
-  "FALA GALERA": [
-    {"e":"2026-team-ycs-la-paz-bolivia"}
-  ],
   "Christopher Brayan Rodriguez": [
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
   ],
@@ -630,13 +624,22 @@
   "Matthew Adam Casiero": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"Australia","cut":"Top 4"}
   ],
+  "Alex Jon Kit December Chen": {
+    "as": "Alex Jon-Kit December Chen"
+  },
+  "Fala Galera 4.0": {
+    "as": "Fala Galera 4.0?"
+  },
+  "FALA GALERA": {
+    "as": "Fala Galera"
+  },
   "Keaton S.": {
     "as": "Keaton Lawrence Serna"
   },
-  "Julius W.": {
-    "as": "Julius Wanjala Wandabwa"
-  },
   "Nelson T.": {
     "as": "Nelson Tam"
+  },
+  "Julius W.": {
+    "as": "Julius Wanjala Wandabwa"
   }
 }

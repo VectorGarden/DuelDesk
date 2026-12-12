@@ -122,8 +122,10 @@
   ],
   "Francisco Javier Juarez-Martinez": [
     {"e":"2015-north-american-wcq"},
+    {"e":"2017-north-american-wcq"},
     {"e":"2017-ycs-atlanta"},
-    {"e":"2017-ycs-pittsburgh"}
+    {"e":"2017-ycs-pittsburgh"},
+    {"e":"2019-ycs-knoxville"}
   ],
   "Michael Logan Hood": [
     {"e":"2015-ycs-charleston"}
@@ -182,10 +184,6 @@
     {"e":"2017-central-american-wcq"},
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
-  ],
-  "Francisco Javier Juarez Martinez": [
-    {"e":"2017-north-american-wcq"},
-    {"e":"2019-ycs-knoxville"}
   ],
   "Rodrigo Rojas Morales": [
     {"e":"2017-north-american-wcq"},
@@ -665,13 +663,16 @@
   "Josias Velazquez Velasco": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Asad F.": {
-    "as": "Asad Farooq"
+  "Francisco Javier Juarez Martinez": {
+    "as": "Francisco Javier Juarez-Martinez"
+  },
+  "Trevor R.": {
+    "as": "Trevor James Reid"
   },
   "Jair G.": {
     "as": "Jair Alejandro Garcia"
   },
-  "Trevor R.": {
-    "as": "Trevor James Reid"
+  "Asad F.": {
+    "as": "Asad Farooq"
   }
 }

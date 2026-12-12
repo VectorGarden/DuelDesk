@@ -66,8 +66,10 @@
   "Ralph Lloyd Vanderlan": [
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"}
   ],
-  "MadisonRaffeal Monsolino": [
-    {"e":"2014-north-american-wcq"}
+  "Madison Raffeal Monsolino": [
+    {"e":"2014-north-american-wcq"},
+    {"e":"2015-north-american-wcq"},
+    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Dominic Lee Arana": [
     {"e":"2014-north-american-wcq"},
@@ -154,10 +156,6 @@
   ],
   "James Daniel Morris": [
     {"e":"2015-north-american-wcq"}
-  ],
-  "Madison Raffeal Monsolino": [
-    {"e":"2015-north-american-wcq"},
-    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Gregory Tyrone Farley II": [
     {"e":"2015-ycs-chicago"}
@@ -628,6 +626,12 @@
   "Maria Fernanda Zuniga Salas": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "MadisonRaffeal Monsolino": {
+    "as": "Madison Raffeal Monsolino"
+  },
+  "Bobby?s Bench": {
+    "as": "Bobby’s Bench"
+  },
   "Jermaine J.": {
     "as": "Jermaine Maurice Johnson"
   },

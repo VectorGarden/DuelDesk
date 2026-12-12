@@ -120,7 +120,8 @@
     {"e":"2014-ycs-philadelphia-pa"}
   ],
   "David Deblois-Beaucage": [
-    {"e":"2015-150th-ycs-in-columbus"}
+    {"e":"2015-150th-ycs-in-columbus"},
+    {"e":"2017-ycs-toronto"}
   ],
   "Christopher John Shoemaker": [
     {"e":"2015-150th-ycs-in-columbus"}
@@ -255,9 +256,6 @@
     {"e":"2025-team-ycs-san-salvador-el-salvador","cut":"Top 16"},
     {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
-  "David DeBlois-Beaucage": [
-    {"e":"2017-ycs-toronto"}
-  ],
   "Diego Andres Roa Celis": [
     {"e":"201704-ycs-bogota-colombia"},
     {"e":"2019-uds-invitational-medellin-colombia"},
@@ -315,7 +313,9 @@
     {"e":"2018-uds-invitational-sacramento-ca"},
     {"e":"2019-north-america-wcq"},
     {"e":"2022-02-north-america-remote-duel-ycs"},
+    {"e":"2022-11-ycs-pasadena"},
     {"e":"2024-north-america-wcq"},
+    {"e":"2025-10-ycs-anaheim"},
     {"e":"na-ygoc-2022"}
   ],
   "Vincent Chan": [
@@ -414,9 +414,6 @@
   ],
   "Kevin April CA Bui": [
     {"e":"2020-team-ycs-las-vegas"}
-  ],
-  "VictorManuel Jimenez": [
-    {"e":"2022-11-ycs-pasadena"}
   ],
   "Jose Luis Ochoa III": [
     {"e":"2022-11-ycs-pasadena"},
@@ -555,9 +552,6 @@
   "Bonnies": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
-  "Victormanuel Jimenez": [
-    {"e":"2025-10-ycs-anaheim"}
-  ],
   "Joshua Dean Geddes": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-08-quebec","f":"Advanced"}
@@ -607,6 +601,18 @@
   "Jorge Eduardo Cazares Diaz": [
     {"e":"wcq-2016-mexico"}
   ],
+  "David DeBlois-Beaucage": {
+    "as": "David Deblois-Beaucage"
+  },
+  "VictorManuel Jimenez": {
+    "as": "Victor Manuel Jimenez"
+  },
+  "Victormanuel Jimenez": {
+    "as": "Victor Manuel Jimenez"
+  },
+  "Joel White?s Insurance Agents": {
+    "as": "Joel White’s Insurance Agents"
+  },
   "Longman Huang": {
     "as": "Longman M. Huang"
   },

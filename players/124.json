@@ -62,6 +62,15 @@
     {"e":"2019-north-america-wcq","cut":"Top 64"},
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2022-11-ycs-pasadena"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-04-team-ycs-las-vegas","deck":"(No decklist)"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
   "Leonardo Carrasco Lopez": [
@@ -71,8 +80,10 @@
     {"e":"2016-ycs-mexico-city"},
     {"e":"2023-central-america-wcq"}
   ],
-  "Armando De Jesus Trevino": [
-    {"e":"2014-ycs-dallas"}
+  "Armando de Jesus Trevino": [
+    {"e":"2014-ycs-dallas"},
+    {"e":"2017-ycs-dallas"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Harrison Taylor Fason": [
     {"e":"2014-ycs-dallas"}
@@ -107,9 +118,6 @@
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2015-north-american-wcq"},
     {"e":"2023-north-america-wcq"}
-  ],
-  "Jeffrey P Nguyen": [
-    {"e":"2015-150th-ycs-in-columbus"}
   ],
   "Christian Alexis Cortez Rico": [
     {"e":"2015-central-american-wcq"}
@@ -194,10 +202,6 @@
   ],
   "Seth Daniel White": [
     {"e":"2017-ycs-dallas"}
-  ],
-  "Armando de Jesus Trevino": [
-    {"e":"2017-ycs-dallas"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "William Gabriel Salee": [
     {"e":"2017-ycs-denver"}
@@ -384,17 +388,6 @@
     {"e":"2025-north-america-wcq","cut":"Top 64","deck":"Mitsurugi Ryzeal"},
     {"e":"2026-north-america-wcq"}
   ],
-  "Gibran Hussam El Allie": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-04-team-ycs-las-vegas","deck":"(No decklist)"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
-  ],
   "Carlos Joel Luciano Ortiz": [
     {"e":"2023-team-ycs-las-vegas"},
     {"e":"2025-02-ycs-orlando"}
@@ -507,6 +500,15 @@
   "Cristian Antony Naveros Chile": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Gibran Hussam El Allie": {
+    "as": "Gibran Hussam El-Allie"
+  },
+  "Armando De Jesus Trevino": {
+    "as": "Armando de Jesus Trevino"
+  },
+  "Jeffrey P Nguyen": {
+    "as": "Jeffrey P. Nguyen"
+  },
   "Edward Q.": {
     "as": "Edward Alberto Quijano"
   },

@@ -160,7 +160,9 @@
   ],
   "Mouhamed El-Hajjar": [
     {"e":"2016-ycs-toronto"},
-    {"e":"2019-north-america-wcq","cut":"Top 64"}
+    {"e":"2019-north-america-wcq","cut":"Top 64"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Garrett Morgan Windham": [
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
@@ -330,6 +332,7 @@
   ],
   "Timothy Michael Bahr-Meri": [
     {"e":"2019-ycs-pasadena"},
+    {"e":"2022-11-ycs-pasadena"},
     {"e":"2023-05-ycs-philadelphia"}
   ],
   "Adam Blair CA Carlson": [
@@ -362,9 +365,6 @@
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Robert January Santana Jr.": [
-    {"e":"2022-11-ycs-pasadena"}
-  ],
-  "Timothy Michael Bahrmeri": [
     {"e":"2022-11-ycs-pasadena"}
   ],
   "Rodrigo Giampier Hidalgo Cadenas": [
@@ -440,10 +440,6 @@
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-10-ycs-anaheim"}
   ],
-  "Mouhamed El Hajjar": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2026-08-quebec","f":"Advanced"}
-  ],
   "Christopher B.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
@@ -494,8 +490,11 @@
   "Raul Galvan III": [
     {"e":"2025-04-ycs-houston"}
   ],
-  "Adam Furgeson Mcclellan": [
-    {"e":"2025-04-ycs-houston"}
+  "Adam Furgeson McClellan": [
+    {"e":"2025-04-ycs-houston"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-north-america-wcq"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Marcus Alexander Holland": [
     {"e":"2025-11-ycs-pittsburgh-pa"}
@@ -505,11 +504,6 @@
   ],
   "Theo Irving Bewley": [
     {"e":"2025-11-ycs-pittsburgh-pa"}
-  ],
-  "Adam Furgeson McClellan": [
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Anthony Roberto Madruga": [
     {"e":"2025-ycs-buenos-aires-argentina"}
@@ -535,5 +529,14 @@
   ],
   "Saul Misael Galindo Rodriguez": [
     {"e":"wcq-2016-mexico"}
-  ]
+  ],
+  "Mouhamed El Hajjar": {
+    "as": "Mouhamed El-Hajjar"
+  },
+  "Timothy Michael Bahrmeri": {
+    "as": "Timothy Michael Bahr-Meri"
+  },
+  "Adam Furgeson Mcclellan": {
+    "as": "Adam Furgeson McClellan"
+  }
 }

@@ -87,8 +87,9 @@
   "Hector Joaquin Garcia Torres": [
     {"e":"2014-wcq-ca"}
   ],
-  "Jaime Rea-Salazar": [
-    {"e":"2014-ycs-dallas"}
+  "Jaime Rea Salazar": [
+    {"e":"2014-ycs-dallas"},
+    {"e":"2024-north-america-wcq"}
   ],
   "Sebastian Penn Rabalais": [
     {"e":"2014-ycs-dallas"}
@@ -439,9 +440,6 @@
   "Saul Alejandro Alvarez Vasquez": [
     {"e":"2024-12-ycs-anaheim"}
   ],
-  "Jaime Rea Salazar": [
-    {"e":"2024-north-america-wcq"}
-  ],
   "Michael Fan": [
     {"e":"2024-north-america-wcq"}
   ],
@@ -455,8 +453,9 @@
   "Kings Squad": [
     {"e":"2024-team-ycs-san-jose-costa-rica"}
   ],
-  "T.A.G TEAM": [
-    {"e":"2024-team-ycs-santiago-chile"}
+  "Tag Team": [
+    {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Saul Alejandro De la Cruz Velazquez": [
     {"e":"2024-ycs-guadalajara-mexico"}
@@ -487,9 +486,6 @@
   "Cameron Michael Bernard": [
     {"e":"2025-02-ycs-orlando"},
     {"e":"2026-04-team-ycs-las-vegas"}
-  ],
-  "Tag Team": [
-    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Jose Ricardo Jurado": [
     {"e":"2025-04-ycs-houston"}
@@ -547,6 +543,12 @@
   "Fabian Miguel Allen": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Jaime Rea-Salazar": {
+    "as": "Jaime Rea Salazar"
+  },
+  "T.A.G TEAM": {
+    "as": "Tag Team"
+  },
   "Otavio M.": {
     "as": "Otavio Machado"
   },

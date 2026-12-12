@@ -1,6 +1,7 @@
 {
   "Michael Ray Sean Boyd": [
-    {"e":"2011-ycs-kansas-city"}
+    {"e":"2011-ycs-kansas-city"},
+    {"e":"2019-ycs-portland"}
   ],
   "Larry R. Chapman": [
     {"e":"2011-ycs-kansas-city"},
@@ -122,7 +123,8 @@
     {"e":"2014-ycs-philadelphia-pa"}
   ],
   "Fa Da Liang": [
-    {"e":"2014-ycs-toronto"}
+    {"e":"2014-ycs-toronto"},
+    {"e":"2017-ycs-pittsburgh"}
   ],
   "Alexander Paul Kudloch": [
     {"e":"2015-150th-ycs-in-columbus"}
@@ -292,9 +294,6 @@
     {"e":"2017-ycs-guatemala-city-guatemala"},
     {"e":"2019-ycs-guatemala-city-guatemala"}
   ],
-  "Fada Liang": [
-    {"e":"2017-ycs-pittsburgh"}
-  ],
   "Justin Daniel Idler": [
     {"e":"2017-ycs-seattle"},
     {"e":"2019-ycs-portland"},
@@ -435,9 +434,6 @@
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Reece Byrne Dudley": [
-    {"e":"2019-ycs-portland"}
-  ],
-  "Michael Raysean Boyd": [
     {"e":"2019-ycs-portland"}
   ],
   "Alison Nicole Guaman Saldana": [
@@ -615,6 +611,7 @@
   "Zayn Z. Anthony Bukhari": [
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-ycs-vancouver"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
@@ -630,9 +627,6 @@
   ],
   "Sergio Romero Ogorodnikov": [
     {"e":"2025-ycs-buenos-aires-argentina"}
-  ],
-  "Zayn Z Anthony Bukhari": [
-    {"e":"2025-ycs-vancouver"}
   ],
   "Zavere Tory Robertson": [
     {"e":"2026-02-300th-na","f":"Advanced"}
@@ -668,6 +662,15 @@
   "Jose Eduardo Coria Ramirez": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Michael Raysean Boyd": {
+    "as": "Michael Ray Sean Boyd"
+  },
+  "Fada Liang": {
+    "as": "Fa Da Liang"
+  },
+  "Zayn Z Anthony Bukhari": {
+    "as": "Zayn Z. Anthony Bukhari"
+  },
   "Edmund B.": {
     "as": "Edmund Philip Beltran"
   },

@@ -364,8 +364,9 @@
     {"e":"2024-08-ycs-sacramento"},
     {"e":"2024-north-america-wcq"}
   ],
-  "Joe Michael Canton-Encarnacion": [
-    {"e":"2023-north-america-wcq"}
+  "Joe Michael Canton Encarnacion": [
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-ycs-raleigh"}
   ],
   "Nicholas B. Huynh": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -451,9 +452,6 @@
   "Juan Pablo Puerto Afanador": [
     {"e":"2024-ycs-medellin-colombia"}
   ],
-  "Joe Michael Canton Encarnacion": [
-    {"e":"2024-ycs-raleigh"}
-  ],
   "Alan Lin Truong": [
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2026-04-team-ycs-las-vegas","deck":"Ryzeal Mitsurugi"},
@@ -504,10 +502,13 @@
   "Jose Leonardo Pinto": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Jay S.": {
-    "as": "Jay Brandon Santiago"
+  "Joe Michael Canton-Encarnacion": {
+    "as": "Joe Michael Canton Encarnacion"
   },
   "Hayden B.": {
     "as": "Hayden Jacob Baker"
+  },
+  "Jay S.": {
+    "as": "Jay Brandon Santiago"
   }
 }

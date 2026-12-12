@@ -432,9 +432,10 @@
   "Edson Sixto Valencia Loayza": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"}
   ],
-  "ADreAn James Brings Him Back": [
+  "Adrean James Brings Him Back": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-north-america-wcq"}
+    {"e":"2024-north-america-wcq"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Alexander V.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -523,9 +524,6 @@
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
-  "Adrean James Brings Him Back": [
-    {"e":"2026-north-america-wcq"}
-  ],
   "Julian Jose Nunez": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
@@ -545,13 +543,16 @@
   "Bryan Portal Gutierrez": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "ADreAn James Brings Him Back": {
+    "as": "Adrean James Brings Him Back"
+  },
   "Jovani P.": {
     "as": "Jovani Joel Perea"
   },
-  "Vishnu P.": {
-    "as": "Vishnu Pandian"
-  },
   "Lucas H.": {
     "as": "Lucas James Henigan"
+  },
+  "Vishnu P.": {
+    "as": "Vishnu Pandian"
   }
 }

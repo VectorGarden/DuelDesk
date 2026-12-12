@@ -173,7 +173,8 @@
   "David Preston-Lee Lauing": [
     {"e":"201611-anaheim-ca"},
     {"e":"2018-11-sao-paulo-brazil"},
-    {"e":"2022-11-ycs-pasadena"}
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2024-12-ycs-anaheim"}
   ],
   "Zachary Ryan Cline": [
     {"e":"2017-ycs-atlanta"}
@@ -469,9 +470,6 @@
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "David Preston Lee Lauing": [
-    {"e":"2024-12-ycs-anaheim"}
-  ],
   "Stonks": [
     {"e":"2024-team-ycs-san-jose-costa-rica"}
   ],
@@ -550,10 +548,13 @@
   "Jean Paul Ocampo Ortega": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Vittorio G.": {
-    "as": "Vittorio Enrique Genovese"
+  "David Preston Lee Lauing": {
+    "as": "David Preston-Lee Lauing"
   },
   "Oscar O.": {
     "as": "Oscar David Ortiz"
+  },
+  "Vittorio G.": {
+    "as": "Vittorio Enrique Genovese"
   }
 }

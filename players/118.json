@@ -148,9 +148,11 @@
   "Mariano Jaspe Gonzalez Flores": [
     {"e":"201509-monterrey"}
   ],
-  "Julio Alexis Maldonado-Martinez": [
+  "Julio Alexis Maldonado Martinez": [
     {"e":"2016-north-american-wcq"},
-    {"e":"2018-north-america-wcq"}
+    {"e":"2018-north-america-wcq"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-richmond"}
   ],
   "Channan Washington Graham": [
     {"e":"2016-north-american-wcq"},
@@ -379,10 +381,6 @@
     {"e":"2024-ycs-medellin-colombia"},
     {"e":"2025-south-america-wcq"}
   ],
-  "Julio Alexis Maldonado Martinez": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-richmond"}
-  ],
   "Jordan Carter Wayne Roaten": [
     {"e":"2023-north-america-wcq"},
     {"e":"2024-north-america-wcq"},
@@ -522,6 +520,9 @@
   "Dany Sebastian Narvaez Quispe": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Julio Alexis Maldonado-Martinez": {
+    "as": "Julio Alexis Maldonado Martinez"
+  },
   "Sidney E.": {
     "as": "Sidney Theodore Elias"
   },

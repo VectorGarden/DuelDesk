@@ -422,9 +422,6 @@
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2024-ycs-indianapolis"}
   ],
-  "thomas John williams": [
-    {"e":"2023-05-ycs-philadelphia"}
-  ],
   "Jeremiah Watson Webster": [
     {"e":"2023-05-ycs-philadelphia"}
   ],
@@ -540,6 +537,9 @@
   "Jesus Romero Gonzalez": [
     {"e":"wcq-2016-mexico"}
   ],
+  "thomas John williams": {
+    "as": "Thomas John Williams"
+  },
   "João L.": {
     "as": "João Pedro Marin Lima"
   },

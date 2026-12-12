@@ -309,8 +309,9 @@
   "Bryan Jared Jaguith": [
     {"e":"2018-ycs-secaucus"}
   ],
-  "Alfredo Omar Ruiz-Grimaldi": [
-    {"e":"2018-ycs-secaucus"}
+  "Alfredo Omar Ruiz Grimaldi": [
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2025-05-ycs-providence"}
   ],
   "Joshua James Martin Lawritz Paulsen": [
     {"e":"2019-03-atlanta-ga"},
@@ -603,9 +604,6 @@
   "Giovanni Maldonado": [
     {"e":"2025-05-ycs-providence"}
   ],
-  "Alfredo Omar Ruiz Grimaldi": [
-    {"e":"2025-05-ycs-providence"}
-  ],
   "Edbert Han": [
     {"e":"2025-10-ycs-anaheim"}
   ],
@@ -647,10 +645,13 @@
   "Alexis Gutierrez Gonzalez": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
-  "Peter K.": {
-    "as": "Peter Michael Kontominas"
+  "Alfredo Omar Ruiz-Grimaldi": {
+    "as": "Alfredo Omar Ruiz Grimaldi"
   },
   "Samuel H.": {
     "as": "Samuel Levi Hess"
+  },
+  "Peter K.": {
+    "as": "Peter Michael Kontominas"
   }
 }

@@ -196,11 +196,15 @@
     {"e":"2017-central-american-wcq"},
     {"e":"2023-central-america-wcq"}
   ],
-  "Aaron Bernard Tinner-Rowe": [
+  "Aaron Bernard Tinner Rowe": [
     {"e":"2017-north-american-wcq"},
     {"e":"2017-ycs-atlanta"},
     {"e":"2017-ycs-pittsburgh"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Hakeem Xavier Thompson": [
     {"e":"2017-ycs-atlanta"}
@@ -416,7 +420,7 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2025-02-ycs-orlando"}
   ],
-  "Ben Charles davis": [
+  "Ben Charles Davis": [
     {"e":"2023-ycs-indianapolis"}
   ],
   "Nischay Vallabhaneni": [
@@ -427,19 +431,10 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-indianapolis"}
   ],
-  "Ben Charles Davis": [
-    {"e":"2023-ycs-indianapolis"}
-  ],
   "Brandon Michael Miller": [
     {"e":"2023-ycs-richmond"},
     {"e":"2024-north-america-wcq"},
     {"e":"2026-north-america-wcq"}
-  ],
-  "Aaron Bernard Tinner Rowe": [
-    {"e":"2023-ycs-richmond"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Tanner Ray Cecil": [
     {"e":"2023-ycs-richmond"},
@@ -555,25 +550,31 @@
   "Samuel Benito Espinoza Moscoso": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Aaron Bernard Tinner-Rowe": {
+    "as": "Aaron Bernard Tinner Rowe"
+  },
+  "Ben Charles davis": {
+    "as": "Ben Charles Davis"
+  },
   "Murilo T.": {
     "as": "Murilo Ranzani Trivella"
+  },
+  "Chimmey N.": {
+    "as": "Chimmey Nguyen"
   },
   "William J.": {
     "as": "William Donald Johnson"
   },
-  "Chimmey N.": {
-    "as": "Chimmey Nguyen"
+  "Alexander R.": {
+    "as": "Alexander Rey Roman"
+  },
+  "Matthew F.": {
+    "as": "Matthew Arden Fox"
   },
   "Vincent P.": {
     "as": "Vincent Quoc Pham"
   },
   "Dominic W.": {
     "as": "Dominic Lee Whalawitsa"
-  },
-  "Matthew F.": {
-    "as": "Matthew Arden Fox"
-  },
-  "Alexander R.": {
-    "as": "Alexander Rey Roman"
   }
 }

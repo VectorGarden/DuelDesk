@@ -56,6 +56,7 @@
     {"e":"2014-ycs-toronto"},
     {"e":"2017-ycs-toronto","cut":"Top 32"},
     {"e":"2019-ycs-niagara-falls"},
+    {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
   "Luis Benedicto Ramos": [
@@ -292,7 +293,8 @@
   "Paul Saad-Jeorgis Selim": [
     {"e":"2022-11-ycs-pasadena"},
     {"e":"2022-ycs-niagara-falls"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-ycs-indianapolis"}
   ],
   "Alexander Eugene Paz": [
     {"e":"2022-11-ycs-pasadena"},
@@ -365,9 +367,6 @@
   "Ken Kuroki Brudnak": [
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-indianapolis"}
-  ],
-  "Paul Saad Jeorgis Selim": [
-    {"e":"2023-ycs-indianapolis"}
   ],
   "Alex L. Kaltsounis": [
     {"e":"2023-ycs-vancouver"}
@@ -461,9 +460,6 @@
   "Richard B.": [
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
-  "Simon Voyzelle Poitras": [
-    {"e":"2026-08-quebec","f":"Advanced"}
-  ],
   "Agustin Gabriel Sejas": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"}
   ],
@@ -479,7 +475,10 @@
   "Aldo Jose Perich Barrios": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Armani R.": {
-    "as": "Armani Dejohn Richards"
+  "Simon Voyzelle Poitras": {
+    "as": "Simon Voyzelle-Poitras"
+  },
+  "Paul Saad Jeorgis Selim": {
+    "as": "Paul Saad-Jeorgis Selim"
   }
 }

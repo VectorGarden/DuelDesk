@@ -113,8 +113,10 @@
   "Miguel Andres Leon Tellez": [
     {"e":"201504-bogota-d-c-colombia"}
   ],
-  "George-Lewis Salinas": [
-    {"e":"2016-ycs-houston-texas"}
+  "George Lewis Salinas": [
+    {"e":"2016-ycs-houston-texas"},
+    {"e":"2019-ycs-ft-worth"},
+    {"e":"2025-04-ycs-houston"}
   ],
   "Alejandro Rodriguez Barquero": [
     {"e":"2016-yu-gi-oh-championship-series-san-jose-costa-rica"},
@@ -183,7 +185,8 @@
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
   "Yeon Soo Daniel Lee": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Christian Eduardo Escalona Zavala": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
@@ -227,10 +230,6 @@
   ],
   "Caeser A. Maneiro": [
     {"e":"2019-ycs-chicago"}
-  ],
-  "George Lewis Salinas": [
-    {"e":"2019-ycs-ft-worth"},
-    {"e":"2025-04-ycs-houston"}
   ],
   "Amador Cavazos III": [
     {"e":"2019-ycs-ft-worth"}
@@ -317,9 +316,6 @@
   "Leonardo Rafael Urrego Pena": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
   ],
-  "Yeonsoo Daniel Lee": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
   "Thomas Christopher Doublet": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
@@ -389,10 +385,6 @@
   ],
   "Brandon Paul Sirbas": [
     {"e":"2023-ycs-indianapolis"}
-  ],
-  "Jr Gregory Lopez": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2023-ycs-richmond"}
   ],
   "Jr, Gregory Lopez": [
     {"e":"2023-ycs-indianapolis"},
@@ -532,16 +524,25 @@
   "Hugo Hernan Rodriguez Perla": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "George-Lewis Salinas": {
+    "as": "George Lewis Salinas"
+  },
+  "Yeonsoo Daniel Lee": {
+    "as": "Yeon Soo Daniel Lee"
+  },
+  "Jr Gregory Lopez": {
+    "as": "Jr, Gregory Lopez"
+  },
   "Levi G.": {
     "as": "Levi Fernando Giarola"
   },
   "Givon H.": {
     "as": "Givon Allen Hester"
   },
-  "Jeong L.": {
-    "as": "Jeong Woo Lee"
-  },
   "Gabriel G.": {
     "as": "Gabriel Gutierrez"
+  },
+  "Jeong L.": {
+    "as": "Jeong Woo Lee"
   }
 }

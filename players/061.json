@@ -295,10 +295,13 @@
     {"e":"2025-05-ycs-providence"},
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Regenesis Vanquish Soul"}
   ],
-  "Dwayne O’Neal Worrell": [
+  "Dwayne ONeal Worrell": [
     {"e":"2018-ycs-secaucus"},
     {"e":"2019-03-atlanta-ga"},
-    {"e":"2019-north-america-wcq"}
+    {"e":"2019-north-america-wcq"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Johnmar Colombani": [
     {"e":"2018-ycs-secaucus"}
@@ -524,11 +527,6 @@
   "Jamichael Kyng Pollard": [
     {"e":"2024-ycs-indianapolis"}
   ],
-  "Dwayne ONeal Worrell": [
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
-  ],
   "Christopher Anthony Cardullo": [
     {"e":"2024-ycs-raleigh"}
   ],
@@ -616,13 +614,16 @@
   "Brandon Alexis Carrera Pina": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "Dwayne O’Neal Worrell": {
+    "as": "Dwayne ONeal Worrell"
+  },
   "Simon H.": {
     "as": "Simon Yu Xiang He"
   },
-  "Dario T.": {
-    "as": "Dario Xadani Trevino"
-  },
   "Brandon B.": {
     "as": "Brandon Jordan Baldonado"
+  },
+  "Dario T.": {
+    "as": "Dario Xadani Trevino"
   }
 }

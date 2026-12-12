@@ -320,7 +320,8 @@
     {"e":"2019-ycs-chicago"},
     {"e":"2022-ycs-niagara-falls"},
     {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-north-america-wcq"}
+    {"e":"2023-north-america-wcq"},
+    {"e":"na-ygoc-2022"}
   ],
   "Mitchell Daniel Roberge": [
     {"e":"2019-north-america-wcq"}
@@ -443,7 +444,8 @@
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Ricardo Manuel Lopez Perales": [
-    {"e":"2023-central-america-wcq"}
+    {"e":"2023-central-america-wcq"},
+    {"e":"2026-02-300th-na"}
   ],
   "Dustin Michael Webb": [
     {"e":"2023-north-america-wcq"},
@@ -473,7 +475,8 @@
   ],
   "Inan Khipa Martin Riveros Herrera": [
     {"e":"2023-ycs-santiago-chile"},
-    {"e":"2024-south-america-wcq"}
+    {"e":"2024-south-america-wcq"},
+    {"e":"2025-ycs-buenos-aires-argentina"}
   ],
   "Joshua Adrien Aguinaldo Santiago": [
     {"e":"2023-ycs-vancouver"},
@@ -555,9 +558,6 @@
   "Jaime Alexander Lopez Rivera": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
   ],
-  "Inan Khipa martin Riveros Herrera": [
-    {"e":"2025-ycs-buenos-aires-argentina"}
-  ],
   "Christopher Alvarado": [
     {"e":"2025-ycs-lima-peru"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
@@ -579,9 +579,6 @@
   ],
   "Jordan Alyssa Trevino": [
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Rose Dragon"}
-  ],
-  "Ricardo Manuel Lopez perales": [
-    {"e":"2026-02-300th-na"}
   ],
   "Enrique Balvastro": [
     {"e":"2026-04-team-ycs-las-vegas"}
@@ -613,12 +610,18 @@
   "Giuseppe Amoroso": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Nicolo Alan Laloggia": [
-    {"e":"na-ygoc-2022"}
-  ],
   "Paulo Ricardo Andre Da Luz": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "Nicolo Alan Laloggia": {
+    "as": "Nicolo Alan La Loggia"
+  },
+  "Ricardo Manuel Lopez perales": {
+    "as": "Ricardo Manuel Lopez Perales"
+  },
+  "Inan Khipa martin Riveros Herrera": {
+    "as": "Inan Khipa Martin Riveros Herrera"
+  },
   "Ahmed K.": {
     "as": "Ahmed Jamil Khalifa"
   }

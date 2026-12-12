@@ -537,8 +537,9 @@
     {"e":"2025-ycs-lima-peru"},
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Sergio Padilla de Anda": [
-    {"e":"2024-ycs-guadalajara-mexico"}
+  "Sergio Padilla De Anda": [
+    {"e":"2024-ycs-guadalajara-mexico"},
+    {"e":"2025-ycs-merida-mexico"}
   ],
   "Matthew Gerhard Walsh": [
     {"e":"2024-ycs-indianapolis"}
@@ -564,9 +565,6 @@
   ],
   "Alberto Alberto Gomez Prado": [
     {"e":"2025-ycs-lima-peru"}
-  ],
-  "Sergio Padilla De Anda": [
-    {"e":"2025-ycs-merida-mexico"}
   ],
   "Arturo Rivera Lozano": [
     {"e":"2025-ycs-mexico-city-mexico"}
@@ -608,14 +606,17 @@
   "Gustavo Adolfo Ugaz Cardenas": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Sergio Padilla de Anda": {
+    "as": "Sergio Padilla De Anda"
+  },
+  "Shane A.": {
+    "as": "Shane William Andrews"
+  },
   "Bridger M.": {
     "as": "Bridger Coleman Martin"
   },
   "Taylor O.": {
     "as": "Taylor Anthony Oakes"
-  },
-  "Shane A.": {
-    "as": "Shane William Andrews"
   },
   "Brian F.": {
     "as": "Brian James Fain"

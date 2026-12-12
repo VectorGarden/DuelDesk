@@ -42,6 +42,10 @@
     {"e":"2023-05-ycs-philadelphia","cut":"Top 16","deck":"Labrynth"},
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"},
     {"e":"na-ygoc-2022","cut":"Top 64","deck":"Sky Striker"}
   ],
   "Brian Donarly Canales Funes": [
@@ -150,8 +154,13 @@
     {"e":"2016-ycs-houston-texas"},
     {"e":"2017-ycs-dallas"}
   ],
-  "Hunter Michael DeGraw-Collins": [
-    {"e":"2016-ycs-minneapolis"}
+  "Hunter Michael DeGraw Collins": [
+    {"e":"2016-ycs-minneapolis"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-04-team-ycs-las-vegas","deck":"Fiendsmith Yummy"},
+    {"e":"2026-north-america-wcq"}
   ],
   "William Thomas Bashore": [
     {"e":"2016-ycs-origins"}
@@ -378,8 +387,10 @@
   "Jordan Sir Nicholas King": [
     {"e":"2019-ycs-pasadena"}
   ],
-  "Alejandro Ortega-Miranda": [
-    {"e":"2019-ycs-pasadena"}
+  "Alejandro Ortega Miranda": [
+    {"e":"2019-ycs-pasadena"},
+    {"e":"2024-08-ycs-sacramento"},
+    {"e":"2024-12-ycs-anaheim"}
   ],
   "Luken Brook Lake": [
     {"e":"2019-ycs-portland"},
@@ -484,12 +495,6 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2023-ycs-richmond"}
   ],
-  "James Jin Young Kim": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-10-ycs-anaheim"}
-  ],
   "Jared Pupo": [
     {"e":"2023-yu-gi-oh-tcg-remote-duel-extravaganza-main-event"}
   ],
@@ -498,10 +503,6 @@
   ],
   "Guillermo M.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
-  ],
-  "Alejandro Ortega Miranda": [
-    {"e":"2024-08-ycs-sacramento"},
-    {"e":"2024-12-ycs-anaheim"}
   ],
   "Isaac Garcia Patino": [
     {"e":"2024-central-america-wcq"},
@@ -526,13 +527,6 @@
   ],
   "Sonja Roy McClenny": [
     {"e":"2024-ycs-raleigh"}
-  ],
-  "Hunter Michael DeGraw Collins": [
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-04-team-ycs-las-vegas","deck":"Fiendsmith Yummy"},
-    {"e":"2026-north-america-wcq"}
   ],
   "Kaiba’s Goon Squad": [
     {"e":"2025-03-team-ycs-las-vegas"}
@@ -607,14 +601,23 @@
   "Juan Gonzalo Galindo Gutierrez": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "James Jin Young Kim": {
+    "as": "James Jin-Young Kim"
+  },
+  "Hunter Michael DeGraw-Collins": {
+    "as": "Hunter Michael DeGraw Collins"
+  },
+  "Alejandro Ortega-Miranda": {
+    "as": "Alejandro Ortega Miranda"
+  },
   "Lauro S.": {
     "as": "Lauro Pires Schlemper"
   },
-  "Jesse V.": {
-    "as": "Jesse Ray Valle"
-  },
   "Nicholas M.": {
     "as": "Nicholas Aksel Massinen"
+  },
+  "Jesse V.": {
+    "as": "Jesse Ray Valle"
   },
   "Luan D.": {
     "as": "Luan Kinh Duong"

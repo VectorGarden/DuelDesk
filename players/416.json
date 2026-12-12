@@ -272,6 +272,7 @@
     {"e":"2019-ycs-pasadena"},
     {"e":"2019-ycs-portland"},
     {"e":"2020-team-ycs-las-vegas"},
+    {"e":"2022-11-ycs-pasadena"},
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-team-ycs-las-vegas"},
     {"e":"2024-12-ycs-anaheim"},
@@ -420,9 +421,6 @@
   "Jose Miguel MN Valdez": [
     {"e":"2020-team-ycs-las-vegas"}
   ],
-  "Ryan Rico Dell’olio": [
-    {"e":"2022-11-ycs-pasadena"}
-  ],
   "Andrew James Cable": [
     {"e":"2022-january-remote-duel-ycs"}
   ],
@@ -501,8 +499,16 @@
   "Diaz – Sternin – Stationwala": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
-  "Dwayne Eric Howell Jr": [
-    {"e":"2023-ycs-indianapolis"}
+  "Dwayne Eric Howell Jr.": [
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Genesys","deck":"Utopia Onomat","cut":"Top 8"},
+    {"e":"2026-05-ycs-columbus","f":"Genesys","cut":"Top 8","deck":"Magnet DoomZ"},
+    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-north-america-wcq"},
+    {"e":"2026-ycs-houston","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Avery Jonathan Phillipi": [
     {"e":"2023-ycs-indianapolis"}
@@ -533,16 +539,6 @@
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2025-12-rdycs-na"}
-  ],
-  "Dwayne Eric Howell Jr.": [
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Genesys","deck":"Utopia Onomat","cut":"Top 8"},
-    {"e":"2026-05-ycs-columbus","f":"Genesys","cut":"Top 8","deck":"Magnet DoomZ"},
-    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Alberith Victor Quispe Cami": [
     {"e":"2024-south-america-wcq"},
@@ -610,13 +606,19 @@
   "Leonardo Emmanuel Herrera Lepiz": [
     {"e":"2026-ycs-cartagena-colombia"}
   ],
+  "Ryan Rico Dell’olio": {
+    "as": "Ryan Rico Dell Olio"
+  },
+  "Dwayne Eric Howell Jr": {
+    "as": "Dwayne Eric Howell Jr."
+  },
   "James Ricotta": {
     "as": "James P. Ricotta"
   },
-  "Karan S.": {
-    "as": "Karan Sharma"
-  },
   "Colby N.": {
     "as": "Colby Man Tsun Ng"
+  },
+  "Karan S.": {
+    "as": "Karan Sharma"
   }
 }

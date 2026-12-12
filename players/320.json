@@ -532,8 +532,10 @@
   "Christopher Michael Cunningham": [
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "Hael Roberto Cazares real": [
-    {"e":"2024-central-america-wcq"}
+  "Hael Roberto Cazares Real": [
+    {"e":"2024-central-america-wcq"},
+    {"e":"2025-ycs-mexico-city-mexico"},
+    {"e":"2026-02-300th-na"}
   ],
   "Leonardo Samuel Donn Gonzalez": [
     {"e":"2024-central-america-wcq"}
@@ -596,10 +598,6 @@
   "Arnulfo Martinez Bautista": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
-  "Hael Roberto Cazares Real": [
-    {"e":"2025-ycs-mexico-city-mexico"},
-    {"e":"2026-02-300th-na"}
-  ],
   "Donnovan Gael Garcia Fabila": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
@@ -649,8 +647,11 @@
   "John Alexander Wilken": [
     {"e":"yu-gi-oh-world-championship-2016","f":"Dragon Duel","deck":"Canada","cut":"Top 8"}
   ],
-  "Skyler S.": {
-    "as": "Skyler Weston Sprouse"
+  "Hael Roberto Cazares real": {
+    "as": "Hael Roberto Cazares Real"
+  },
+  "Erkam Y.": {
+    "as": "Erkam Omer Yilmaz"
   },
   "Andrew L.": {
     "as": "Andrew Lam"
@@ -658,8 +659,8 @@
   "Braxton H.": {
     "as": "Braxton Kendall Hodges"
   },
-  "Erkam Y.": {
-    "as": "Erkam Omer Yilmaz"
+  "Skyler S.": {
+    "as": "Skyler Weston Sprouse"
   },
   "Triston M.": {
     "as": "Triston Michael Mendez"

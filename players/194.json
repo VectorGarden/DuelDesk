@@ -289,10 +289,8 @@
   "Ephese Richard": [
     {"e":"2018-ycs-atlanta"}
   ],
-  "Michael K Beygelman": [
-    {"e":"2018-ycs-secaucus"}
-  ],
   "Michael K. Beygelman": [
+    {"e":"2018-ycs-secaucus"},
     {"e":"2019-03-atlanta-ga"},
     {"e":"2019-08-uds-summer-invitational-2019-indianapolis-in"},
     {"e":"2020-team-ycs-las-vegas"},
@@ -579,7 +577,8 @@
     {"e":"2025-05-ycs-providence"}
   ],
   "Bryan Humberto Marin De La O": [
-    {"e":"2025-central-america-wcq"}
+    {"e":"2025-central-america-wcq"},
+    {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
   "Jamie Daniel OBrien": [
     {"e":"2025-north-america-wcq"}
@@ -614,9 +613,6 @@
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"}
   ],
-  "Bryan Humberto Marin de la O": [
-    {"e":"2026-ycs-guatemala-city-guatemala"}
-  ],
   "Kevin Omar Gutierrez Garcia": [
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
@@ -645,6 +641,12 @@
   "Nahurm Heredia Estrada": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Michael K Beygelman": {
+    "as": "Michael K. Beygelman"
+  },
+  "Bryan Humberto Marin de la O": {
+    "as": "Bryan Humberto Marin De La O"
+  },
   "Elijah P.": {
     "as": "Elijah David Pablo"
   }

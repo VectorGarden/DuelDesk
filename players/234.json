@@ -418,8 +418,12 @@
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2025-05-ycs-providence"}
   ],
-  "Vincent Fayad Al-Birekdar": [
-    {"e":"2023-north-america-wcq"}
+  "Vincent Fayad Al Birekdar": [
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Hugo C.": [
     {"e":"2023-team-ycs-sao-paulo"}
@@ -459,12 +463,6 @@
   "Dylan Arthur Wilber": [
     {"e":"2024-north-america-wcq"},
     {"e":"2025-02-ycs-orlando"}
-  ],
-  "Vincent Fayad Al Birekdar": [
-    {"e":"2024-north-america-wcq"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-north-america-wcq"}
   ],
   "Matthew Chase Whitehurst": [
     {"e":"2024-north-america-wcq"},
@@ -519,6 +517,8 @@
   "Jacson Malaquias De Oliveira Moura": [
     {"e":"2025-south-america-wcq"},
     {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-south-america-wcq"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Nicolay Hilarion Villada": [
@@ -565,10 +565,6 @@
   "Mauricio Emmanuel Martinez": [
     {"e":"2026-central-america-wcq"}
   ],
-  "Jacson Malaquias de Oliveira Moura": [
-    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-south-america-wcq"}
-  ],
   "Jonathan Jacob Guzman Guzman": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -583,5 +579,11 @@
   ],
   "Gian Marco Bellido Ygreda": [
     {"e":"ycs-lima-peru-2023"}
-  ]
+  ],
+  "Vincent Fayad Al-Birekdar": {
+    "as": "Vincent Fayad Al Birekdar"
+  },
+  "Jacson Malaquias de Oliveira Moura": {
+    "as": "Jacson Malaquias De Oliveira Moura"
+  }
 }

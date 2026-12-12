@@ -88,6 +88,9 @@
     {"e":"2015-central-american-wcq","cut":"Top 64"},
     {"e":"201509-monterrey","won":true,"cut":"Final","deck":"Burning Abyss Deck"},
     {"e":"201703-uds-winter-invitational-las-vegas"},
+    {"e":"201711-san-diego-ca"},
+    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2018-11-sao-paulo-brazil"},
     {"e":"wcq-2016-mexico","cut":"Top 32"}
   ],
   "Sergio Duarte Ceniceros": [
@@ -170,8 +173,9 @@
     {"e":"201611-anaheim-ca"},
     {"e":"2018-11-sao-paulo-brazil"}
   ],
-  "Selvint Kinsserly Castillo-Orantes": [
-    {"e":"201611-anaheim-ca"}
+  "Selvint Kinsserly Castillo Orantes": [
+    {"e":"201611-anaheim-ca"},
+    {"e":"201711-san-diego-ca"}
   ],
   "Xavier Kahli Willett": [
     {"e":"201611-anaheim-ca"}
@@ -189,17 +193,9 @@
     {"e":"2017-ycs-toronto"},
     {"e":"2019-ycs-niagara-falls"}
   ],
-  "Selvint Kinsserly Castillo Orantes": [
-    {"e":"201711-san-diego-ca"}
-  ],
   "Tyler Andrew McIntee": [
     {"e":"201711-san-diego-ca"},
     {"e":"2018-north-america-wcq"}
-  ],
-  "Alan Daniel Santa Cruz Guzman": [
-    {"e":"201711-san-diego-ca"},
-    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
-    {"e":"2018-11-sao-paulo-brazil"}
   ],
   "David Zhou Zeng": [
     {"e":"201711-san-diego-ca"}
@@ -581,10 +577,16 @@
   "Ramon Antonio Arrasco Chavez": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Owen F.": {
-    "as": "Owen Samuel Ferrell"
+  "Alan Daniel Santa Cruz Guzman": {
+    "as": "Alan Daniel Santacruz Guzman"
+  },
+  "Selvint Kinsserly Castillo-Orantes": {
+    "as": "Selvint Kinsserly Castillo Orantes"
   },
   "Jesus D.": {
     "as": "Jesus Aron Davila"
+  },
+  "Owen F.": {
+    "as": "Owen Samuel Ferrell"
   }
 }

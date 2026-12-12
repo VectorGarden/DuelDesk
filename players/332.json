@@ -158,7 +158,8 @@
     {"e":"201503-guatemala"}
   ],
   "Santiago De La Rosa Quijano": [
-    {"e":"201504-bogota-d-c-colombia"}
+    {"e":"201504-bogota-d-c-colombia"},
+    {"e":"2016-sa-wcq"}
   ],
   "Diego Fernando Montealegre Diaz": [
     {"e":"201504-bogota-d-c-colombia"},
@@ -171,9 +172,6 @@
     {"e":"201504-bogota-d-c-colombia"},
     {"e":"201704-ycs-bogota-colombia"},
     {"e":"2023-250th-ycs-in-bogota-colombia"}
-  ],
-  "Santiago De la Rosa Quijano": [
-    {"e":"2016-sa-wcq"}
   ],
   "Patrick Xavier Bailey": [
     {"e":"2016-ycs-houston-texas"}
@@ -642,6 +640,12 @@
   "Weerapun Suebyoubol": [
     {"e":"yu-gi-oh-world-championship-2013","cut":"Top 8"}
   ],
+  "Santiago De la Rosa Quijano": {
+    "as": "Santiago De La Rosa Quijano"
+  },
+  "MONEDITA": {
+    "as": "Monedita"
+  },
   "Marcos D.": {
     "as": "Marcos Damaceno"
   },

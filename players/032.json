@@ -287,8 +287,10 @@
   "David Enrique Avendano Avalos": [
     {"e":"2018-ycs-santiago-chile"}
   ],
-  "Man-Kit Anh-Do Cheng": [
-    {"e":"2018-ycs-secaucus"}
+  "Man Kit Anh Do Cheng": [
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2024-ycs-raleigh"}
   ],
   "John Michael D’Angelo": [
     {"e":"2018-ycs-secaucus"}
@@ -364,6 +366,7 @@
   "Gabriel Fernando Llaguno-Giler": [
     {"e":"2019-ycs-knoxville"},
     {"e":"2022-january-remote-duel-ycs"},
+    {"e":"2025-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
   "Corey Robert Baldwin-Teal": [
@@ -426,15 +429,12 @@
   "Daniel Kevin Curran Jr.": [
     {"e":"2022-ycs-minneapolis"}
   ],
-  "Quinn Seong-Jin Olsen": [
-    {"e":"2023-05-ycs-philadelphia"}
+  "Quinn Seong Jin Olsen": [
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Rodney Martis Hudson": [
     {"e":"2023-05-ycs-philadelphia"}
-  ],
-  "Man Kit Anh Do Cheng": [
-    {"e":"2023-05-ycs-philadelphia"},
-    {"e":"2024-ycs-raleigh"}
   ],
   "Andres Felipe Jaimes Sanchez": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
@@ -559,18 +559,12 @@
   "Martin Junior Buitrago": [
     {"e":"2025-05-ycs-providence"}
   ],
-  "Quinn Seong Jin Olsen": [
-    {"e":"2025-11-ycs-pittsburgh-pa"}
-  ],
   "Thomas Garrett Labrie": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Jose Enrique Calderon Lasso": [
     {"e":"2025-central-america-wcq"}
-  ],
-  "Gabriel Fernando Llaguno Giler": [
-    {"e":"2025-north-america-wcq"}
   ],
   "Axel Ezequiel Chavez": [
     {"e":"2025-ycs-buenos-aires-argentina"}
@@ -620,6 +614,15 @@
   "Gabriele Scialpi": [
     {"e":"yu-gi-oh-world-championship-2016","f":"Dragon Duel","deck":"Italy","cut":"Top 8"}
   ],
+  "Man-Kit Anh-Do Cheng": {
+    "as": "Man Kit Anh Do Cheng"
+  },
+  "Gabriel Fernando Llaguno Giler": {
+    "as": "Gabriel Fernando Llaguno-Giler"
+  },
+  "Quinn Seong-Jin Olsen": {
+    "as": "Quinn Seong Jin Olsen"
+  },
   "Josue C.": {
     "as": "Josue Cervantes"
   }

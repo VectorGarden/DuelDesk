@@ -153,8 +153,9 @@
     {"e":"2016-ycs-mexico-city"},
     {"e":"2019-ycs-guadalajara"}
   ],
-  "Mark Ryan DePalos Foglietta": [
-    {"e":"2016-ycs-providence-rhode-island"}
+  "Mark Ryan de Palos Foglietta": [
+    {"e":"2016-ycs-providence-rhode-island"},
+    {"e":"2019-north-america-wcq"}
   ],
   "Ian Daniel McDowell": [
     {"e":"2016-ycs-providence-rhode-island"}
@@ -311,9 +312,6 @@
   "Thomas Katsoulas": [
     {"e":"2019-03-atlanta-ga"}
   ],
-  "Mark Ryan de Palos Foglietta": [
-    {"e":"2019-north-america-wcq"}
-  ],
   "Frank Luis Garcia Flores": [
     {"e":"2019-team-ycs-lima-peru"}
   ],
@@ -361,9 +359,10 @@
   "Brian Kaiser": [
     {"e":"2022-ycs-niagara-falls","cut":"Top 32"}
   ],
-  "Bruno de Oliveira Maziero": [
+  "Bruno De Oliveira Maziero": [
     {"e":"2022-ycs-rio-de-janeiro"},
-    {"e":"2023-team-ycs-sao-paulo"}
+    {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"2025-ycs-sao-paulo-brazil"}
   ],
   "Gavin Brice Camby": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -486,9 +485,6 @@
   "Lucas Ferreira De Oliveira": [
     {"e":"2025-ycs-sao-paulo-brazil"}
   ],
-  "Bruno De Oliveira Maziero": [
-    {"e":"2025-ycs-sao-paulo-brazil"}
-  ],
   "Samuel Fontes Pessanha": [
     {"e":"2025-ycs-sao-paulo-brazil"}
   ],
@@ -544,11 +540,17 @@
   "Shin En Huang": [
     {"e":"yu-gi-oh-world-championship-2013","won":true,"cut":"Final","deck":"Dragon Rulers"}
   ],
-  "Vincent G.": {
-    "as": "Vincent Edward Gallo"
+  "Mark Ryan DePalos Foglietta": {
+    "as": "Mark Ryan de Palos Foglietta"
+  },
+  "Bruno de Oliveira Maziero": {
+    "as": "Bruno De Oliveira Maziero"
   },
   "Duy N.": {
     "as": "Duy Cong Nguyen"
+  },
+  "Vincent G.": {
+    "as": "Vincent Edward Gallo"
   },
   "Ethan A.": {
     "as": "Ethan Sebastian Alvarez"

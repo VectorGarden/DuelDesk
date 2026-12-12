@@ -315,9 +315,17 @@
   "Andrew March Choi": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Bryan Mendoza-Ruiz": [
+  "Bryan Mendoza Ruiz": [
     {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2023-ycs-vancouver"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2025-ycs-vancouver"},
+    {"e":"2026-04-team-ycs-las-vegas"}
   ],
   "Xavier Daniel Flores": [
     {"e":"2023-250th-ycs-in-los-angeles"},
@@ -359,20 +367,11 @@
     {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Justin Taylor Lacharite": [
-    {"e":"2023-ycs-richmond"}
+    {"e":"2023-ycs-richmond"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Daniel Jesús Silva Fuentes": [
     {"e":"2023-ycs-santiago-chile"}
-  ],
-  "Bryan Mendoza Ruiz": [
-    {"e":"2023-ycs-vancouver"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2025-ycs-vancouver"},
-    {"e":"2026-04-team-ycs-las-vegas"}
   ],
   "Christian Rodr?guez Pech": [
     {"e":"2024-10-cancun-mexico"}
@@ -441,9 +440,6 @@
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-south-america-wcq"}
   ],
-  "Justin Taylor LaCharite": [
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "Hayden Michael Hogue": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
@@ -476,16 +472,22 @@
   "Luis Alfonso Lopez Mora": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Bryan Mendoza-Ruiz": {
+    "as": "Bryan Mendoza Ruiz"
+  },
+  "Justin Taylor LaCharite": {
+    "as": "Justin Taylor Lacharite"
+  },
   "Otavio L.": {
     "as": "Otavio Lira"
   },
   "Nikhil K.": {
     "as": "Nikhil Khalasi"
   },
-  "Avery S.": {
-    "as": "Avery Nicholas Sukienik"
-  },
   "Richard W.": {
     "as": "Richard Taylor Wallace"
+  },
+  "Avery S.": {
+    "as": "Avery Nicholas Sukienik"
   }
 }

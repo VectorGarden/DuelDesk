@@ -261,7 +261,8 @@
     {"e":"na-ygoc-2022","cut":"Top 64","deck":"P.U.N.K. Dragon Link"}
   ],
   "Ramon Teixeira Da Costa": [
-    {"e":"2016-ycs-rio-de-janeiro"}
+    {"e":"2016-ycs-rio-de-janeiro"},
+    {"e":"201712-buenos-aires-argentina","cut":"Top 16","deck":"SPYRAL"}
   ],
   "Ryan Edouard Tessier": [
     {"e":"2016-ycs-toronto"}
@@ -351,9 +352,6 @@
   ],
   "Matthew James Pagenkopp": [
     {"e":"201711-san-diego-ca"}
-  ],
-  "Ramon Teixeira da Costa": [
-    {"e":"201712-buenos-aires-argentina","cut":"Top 16","deck":"SPYRAL"}
   ],
   "Jerome Dae’Sean Clements": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -697,6 +695,9 @@
   "Sebastian Antonio Orias Rodriguez": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "Ramon Teixeira da Costa": {
+    "as": "Ramon Teixeira Da Costa"
+  },
   "Douglas P.": {
     "as": "Douglas Felix Pretto"
   },

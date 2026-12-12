@@ -365,6 +365,9 @@
   ],
   "Marlon Aguiar De Melo": [
     {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2022-ycs-rio-de-janeiro"},
+    {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-south-america-wcq"}
@@ -381,11 +384,6 @@
   ],
   "Ryan": [
     {"e":"2022-ycs-charlotte"}
-  ],
-  "Marlon Aguiar de Melo": [
-    {"e":"2022-ycs-rio-de-janeiro"},
-    {"e":"2023-team-ycs-sao-paulo"},
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
   ],
   "Lucas Medeiros": [
     {"e":"2022-ycs-rio-de-janeiro"}
@@ -477,10 +475,8 @@
     {"e":"2025-ycs-mexico-city-mexico"},
     {"e":"2026-central-america-wcq"}
   ],
-  "Anthony Jesus Romero blanco": [
-    {"e":"2024-central-america-wcq"}
-  ],
   "Anthony Jesus Romero Blanco": [
+    {"e":"2024-central-america-wcq"},
     {"e":"2024-team-ycs-san-jose-costa-rica"},
     {"e":"2024-undisputed-uds-championship"},
     {"e":"2025-02-ycs-orlando"},
@@ -561,16 +557,22 @@
   "Juan Pablo Vera": [
     {"e":"wcs-2010","deck":"Frog OTK"}
   ],
+  "Marlon Aguiar de Melo": {
+    "as": "Marlon Aguiar De Melo"
+  },
+  "Anthony Jesus Romero blanco": {
+    "as": "Anthony Jesus Romero Blanco"
+  },
   "Riley W.": {
     "as": "Riley Michael Wilhelm"
   },
   "Khoakevin V.": {
     "as": "Khoakevin Quoc Vo"
   },
-  "Ethan M.": {
-    "as": "Ethan Douglass Mammen"
-  },
   "Thomas P.": {
     "as": "Thomas Dang Pham"
+  },
+  "Ethan M.": {
+    "as": "Ethan Douglass Mammen"
   }
 }

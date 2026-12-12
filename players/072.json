@@ -298,12 +298,14 @@
   "Brandon Alexander Gabbin": [
     {"e":"2018-ycs-secaucus"}
   ],
-  "Robert M Hyer": [
-    {"e":"2018-ycs-secaucus"}
+  "Robert M. Hyer": [
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Julian A. Brantley": [
     {"e":"2018-ycs-secaucus"},
-    {"e":"202205-ycs-hartford-ct"}
+    {"e":"202205-ycs-hartford-ct"},
+    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Nathan Ray Thomason": [
     {"e":"2019-03-atlanta-ga"}
@@ -414,12 +416,6 @@
     {"e":"2025-02-ycs-orlando"}
   ],
   "David Donald McCollom": [
-    {"e":"2023-05-ycs-philadelphia"}
-  ],
-  "Robert M. Hyer": [
-    {"e":"2023-05-ycs-philadelphia"}
-  ],
-  "Julian A Brantley": [
     {"e":"2023-05-ycs-philadelphia"}
   ],
   "Andrew Scott Eales": [
@@ -579,6 +575,12 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
+  "Robert M Hyer": {
+    "as": "Robert M. Hyer"
+  },
+  "Julian A Brantley": {
+    "as": "Julian A. Brantley"
+  },
   "Romulo N.": {
     "as": "Romulo Neves Baptista Neto"
   },

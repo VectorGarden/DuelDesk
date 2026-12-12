@@ -336,7 +336,13 @@
     {"e":"2019-ycs-chicago"},
     {"e":"2022-11-ycs-pasadena"},
     {"e":"202205-ycs-hartford-ct"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Robert Shannon Phinazee": [
     {"e":"2017-uds-invitational-kissimmee-fl"},
@@ -560,14 +566,6 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Edward Burton Turnvall Proper III": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Barry Bennett Broadhead": [
     {"e":"2023-north-america-wcq"},
     {"e":"2024-12-ycs-anaheim"},
@@ -710,14 +708,17 @@
   "Luis Alberto Arce Llantoy": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Julian V.": {
-    "as": "Julian Edwardo Valero"
+  "Edward Burton Turnvall Proper III": {
+    "as": "Edward Burton Turnvall-Proper III"
+  },
+  "Uhan C.": {
+    "as": "Uhan Nazirtregeon Clarke"
   },
   "Ryan V.": {
     "as": "Ryan Douglas Villwock"
   },
-  "Uhan C.": {
-    "as": "Uhan Nazirtregeon Clarke"
+  "Julian V.": {
+    "as": "Julian Edwardo Valero"
   },
   "Bryce S.": {
     "as": "Bryce Thomas Sharp"

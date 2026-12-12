@@ -321,8 +321,9 @@
   "Emily Jean Orton": [
     {"e":"2020-team-ycs-las-vegas"}
   ],
-  "Rachamim-Yair Messica Brito": [
-    {"e":"2022-02-north-america-remote-duel-ycs"}
+  "Rachamim Yair Messica Brito": [
+    {"e":"2022-02-north-america-remote-duel-ycs"},
+    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Osiel Castillo Jr.": [
     {"e":"2022-11-ycs-pasadena"}
@@ -362,9 +363,6 @@
     {"e":"202205-ycs-hartford-ct"}
   ],
   "Adley Ho": [
-    {"e":"2023-05-ycs-philadelphia"}
-  ],
-  "Rachamim Yair Messica Brito": [
     {"e":"2023-05-ycs-philadelphia"}
   ],
   "Wilson Andres Navas Pinzon": [
@@ -511,16 +509,19 @@
   "Juan Luis Gonzalez Cano": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "Rachamim-Yair Messica Brito": {
+    "as": "Rachamim Yair Messica Brito"
+  },
   "Immanuel B.": {
     "as": "Immanuel Quanjai Banks"
   },
   "Micah G.": {
     "as": "Micah James Garcia"
   },
-  "Grant N.": {
-    "as": "Grant Daniel Napolitano"
-  },
   "Zackary R.": {
     "as": "Zackary Brian Reist"
+  },
+  "Grant N.": {
+    "as": "Grant Daniel Napolitano"
   }
 }

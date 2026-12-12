@@ -190,10 +190,16 @@
   "Traavis Jon Boyd": [
     {"e":"201711-san-diego-ca"}
   ],
-  "Joseph Ramos-Calderon": [
+  "Joseph Ramos Calderon": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2018-ycs-secaucus"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Charles Cody Wagner": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -461,14 +467,6 @@
   "Nicholas J. Garza": [
     {"e":"2023-north-america-wcq"}
   ],
-  "Joseph Ramos Calderon": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "George William Schobak": [
     {"e":"2023-north-america-wcq"},
     {"e":"na-ygoc-2022"}
@@ -613,13 +611,16 @@
   "Jean Paul Pacheco Cachuan": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Joseph Ramos-Calderon": {
+    "as": "Joseph Ramos Calderon"
+  },
   "2 and half men": {
     "as": "2 And A Half Men"
   },
-  "Anthony A.": {
-    "as": "Anthony Nicholas Accettura"
-  },
   "Jared D.": {
     "as": "Jared Michael Dorman"
+  },
+  "Anthony A.": {
+    "as": "Anthony Nicholas Accettura"
   }
 }

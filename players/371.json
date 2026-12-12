@@ -273,8 +273,9 @@
   "Nicholas Narayan Nath": [
     {"e":"2022-11-ycs-pasadena"}
   ],
-  "Juanjose Guadalupe Galvan Pena": [
-    {"e":"2022-latin-america-remote-duel-ycs"}
+  "Juan Jose Guadalupe Galvan Pena": [
+    {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2026-central-america-wcq"}
   ],
   "Carlos Humberto Moreno Carrillo": [
     {"e":"2022-latin-america-remote-duel-ycs"},
@@ -523,9 +524,6 @@
   "Michael Robert Lockley": [
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "Juan Jose Guadalupe Galvan Pena": [
-    {"e":"2026-central-america-wcq"}
-  ],
   "WACHOS": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -539,6 +537,9 @@
   "Gino Carlo Fernandini Mendoza": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Juanjose Guadalupe Galvan Pena": {
+    "as": "Juan Jose Guadalupe Galvan Pena"
+  },
   "Jeffrey L.": {
     "as": "Jeffrey Louangkhamhan"
   }

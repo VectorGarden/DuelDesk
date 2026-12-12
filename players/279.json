@@ -140,8 +140,14 @@
     {"e":"2017-north-american-wcq"},
     {"e":"2018-north-america-wcq"}
   ],
-  "Hamzah SAmuel Hasan": [
-    {"e":"2016-north-american-wcq"}
+  "Hamzah Samuel Hasan": [
+    {"e":"2016-north-american-wcq"},
+    {"e":"2017-north-american-wcq"},
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2018-north-america-wcq"},
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2019-north-america-wcq"},
+    {"e":"2020-team-ycs-las-vegas"}
   ],
   "Jason Daniel Kartanowicz": [
     {"e":"2016-north-american-wcq"},
@@ -227,14 +233,6 @@
   ],
   "Francisco J. Melro": [
     {"e":"2017-north-american-wcq"}
-  ],
-  "Hamzah Samuel Hasan": [
-    {"e":"2017-north-american-wcq"},
-    {"e":"2018-09-200th-ycs-columbus-oh"},
-    {"e":"2018-north-america-wcq"},
-    {"e":"2018-ycs-secaucus"},
-    {"e":"2019-north-america-wcq"},
-    {"e":"2020-team-ycs-las-vegas"}
   ],
   "Brendon Lee Qui": [
     {"e":"2017-uds-invitational-trinidad-and-tobago"}
@@ -571,6 +569,9 @@
   "Dillon Taylor": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
+  "Hamzah SAmuel Hasan": {
+    "as": "Hamzah Samuel Hasan"
+  },
   "Niklas F.": {
     "as": "Niklas Fabien Frey"
   },

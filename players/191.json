@@ -416,8 +416,9 @@
     {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2024-ycs-guadalajara-mexico"}
   ],
-  "Manuel de Jesus Juarez Marquez": [
-    {"e":"2022-ycs-guadalajara-mexico"}
+  "Manuel De Jesus Juarez Marquez": [
+    {"e":"2022-ycs-guadalajara-mexico"},
+    {"e":"2025-ycs-merida-mexico"}
   ],
   "Bazil Mingun Batise": [
     {"e":"2022-ycs-minneapolis"},
@@ -600,9 +601,6 @@
   "Stefano Sebastian Garcia Alcas": [
     {"e":"2025-ycs-lima-peru"}
   ],
-  "Manuel De Jesus Juarez Marquez": [
-    {"e":"2025-ycs-merida-mexico"}
-  ],
   "Leonardo David Armendariz Vazquez": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
@@ -637,10 +635,13 @@
   "Diego Fernando Rivas": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
-  "John R.": {
-    "as": "John Paul Ruiz"
+  "Manuel de Jesus Juarez Marquez": {
+    "as": "Manuel De Jesus Juarez Marquez"
   },
   "Yoshi M.": {
     "as": "Yoshi Joshua Miyagi"
+  },
+  "John R.": {
+    "as": "John Paul Ruiz"
   }
 }

@@ -218,8 +218,10 @@
     {"e":"2018-ycs-secaucus"},
     {"e":"202205-ycs-hartford-ct"}
   ],
-  "Tony Anthony-Yasir Gillard": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
+  "Tony Anthony Yasir Gillard": [
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2025-north-america-wcq"}
   ],
   "Mattias Stefan Weber": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
@@ -437,10 +439,6 @@
   "Marcelo A.": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
-  "Tony Anthony Yasir Gillard": [
-    {"e":"2023-ycs-richmond"},
-    {"e":"2025-north-america-wcq"}
-  ],
   "Isaac Raul Martinez": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
@@ -533,6 +531,9 @@
   "Izumi Yoshi": [
     {"e":"yu-gi-oh-world-championship-2016","f":"Dragon Duel","deck":"Japan","cut":"Top 8"}
   ],
+  "Tony Anthony-Yasir Gillard": {
+    "as": "Tony Anthony Yasir Gillard"
+  },
   "Adam A.": {
     "as": "Adam Michael Healiiolani Akiu"
   },

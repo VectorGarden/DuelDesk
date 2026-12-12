@@ -156,7 +156,9 @@
     {"e":"2019-north-america-wcq"},
     {"e":"2019-ycs-chicago"},
     {"e":"2022-ycs-minneapolis"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-ycs-raleigh"}
   ],
   "Jim Martin Garcia-Vieyra": [
     {"e":"2015-ycs-chicago"}
@@ -386,11 +388,27 @@
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
-  "Marc-Olivier Routhier": [
+  "Marc Olivier Routhier": [
     {"e":"2019-ycs-niagara-falls"},
     {"e":"2022-remote-duel-ycs-north-america"},
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-north-america-remote-duel-ycs"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-vancouver"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-10-ycs-niagara-falls"},
+    {"e":"2024-11-north-america-remote-duel-ycs"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Genesys"},
+    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
   "Andres Lynwood Hernandez": [
@@ -521,31 +539,9 @@
   "Thorinn Michaelangelo Garcia": [
     {"e":"2023-north-america-wcq"}
   ],
-  "Marc Olivier Routhier": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-vancouver"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-11-north-america-remote-duel-ycs"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Genesys"},
-    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Hulan Dayne Krejci": [
     {"e":"2023-north-america-wcq"},
     {"e":"2025-04-ycs-houston"}
-  ],
-  "Jordan Alexander Turingan Brockel": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-ycs-raleigh"}
   ],
   "Raiza and the Floo Gang": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -741,14 +737,20 @@
   "wins Luk Chi Hang": [
     {"e":"wcs-2010","deck":"Quickdraw Dandywarrior"}
   ],
-  "Marlon S.": {
-    "as": "Marlon Elgardo Salazar"
+  "Jordan Alexander Turingan Brockel": {
+    "as": "Jordan Alexander Turingan-Brockel"
+  },
+  "Marc-Olivier Routhier": {
+    "as": "Marc Olivier Routhier"
   },
   "Gabriel H.": {
     "as": "Gabriel Devonte Headley"
   },
   "Jason B.": {
     "as": "Jason Willard Bai"
+  },
+  "Marlon S.": {
+    "as": "Marlon Elgardo Salazar"
   },
   "Sebastian G.": {
     "as": "Sebastian Andres Guerra"

@@ -423,9 +423,6 @@
   "Joseph Shaquille Kelley": [
     {"e":"202205-ycs-hartford-ct"}
   ],
-  "william stanard monaghan": [
-    {"e":"202205-ycs-hartford-ct"}
-  ],
   "William Stanard Monaghan": [
     {"e":"202205-ycs-hartford-ct"}
   ],
@@ -572,6 +569,9 @@
   "Fabrizio Antonio Cabezas Castro": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "william stanard monaghan": {
+    "as": "William Stanard Monaghan"
+  },
   "Fernando H.": {
     "as": "Fernando Hernandez"
   }

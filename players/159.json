@@ -191,8 +191,31 @@
     {"e":"2017-ycs-dallas"},
     {"e":"2018-ycs-secaucus"}
   ],
-  "Michel Verissimo da Silva Luiz": [
-    {"e":"2016-ycs-rio-de-janeiro"}
+  "Michel Verissimo Da Silva Luiz": [
+    {"e":"2016-ycs-rio-de-janeiro"},
+    {"e":"2018-south-america-wcq"},
+    {"e":"2018-uds-invitational-monterrey-mexico","cut":"Top 8"},
+    {"e":"2019-03-atlanta-ga","won":true,"cut":"Top 4"},
+    {"e":"2019-south-america-wcq","cut":"Top 16"},
+    {"e":"2019-uds-invitational-panama-city","cut":"Top 8"},
+    {"e":"2019-ycs-guatemala-city-guatemala"},
+    {"e":"2019-ycs-quito-ecuador","cut":"Top 4"},
+    {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2022-team-ycs-quito","cut":"Top 16"},
+    {"e":"2022-ycs-bogota-colombia"},
+    {"e":"2022-ycs-rio-de-janeiro","cut":"Top 8","deck":"Tearlaments"},
+    {"e":"2023-250th-ycs-in-bogota-colombia"},
+    {"e":"2023-south-america-wcq","cut":"Top 16"},
+    {"e":"2023-team-ycs-sao-paulo","cut":"Top 8","deck":"Chimera Branded"},
+    {"e":"2023-ycs-santa-cruz-de-la-sierra","won":true,"cut":"Final"},
+    {"e":"2023-ycs-santiago-chile"},
+    {"e":"2024-02-team-ycs-las-vegas-nv","cut":"Top 4","deck":"Voiceless Voice"},
+    {"e":"2024-south-america-wcq"},
+    {"e":"2024-team-ycs-san-jose-costa-rica"},
+    {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2024-undisputed-uds-championship"},
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
+    {"e":"ycs-lima-peru-2023","cut":"Top 8"}
   ],
   "Sebastiao Silva Almeida": [
     {"e":"2016-ycs-rio-de-janeiro"},
@@ -284,31 +307,6 @@
   ],
   "Derek John Vonarx": [
     {"e":"2018-north-america-wcq"}
-  ],
-  "Michel Verissimo Da Silva Luiz": [
-    {"e":"2018-south-america-wcq"},
-    {"e":"2018-uds-invitational-monterrey-mexico","cut":"Top 8"},
-    {"e":"2019-03-atlanta-ga","won":true,"cut":"Top 4"},
-    {"e":"2019-south-america-wcq","cut":"Top 16"},
-    {"e":"2019-uds-invitational-panama-city","cut":"Top 8"},
-    {"e":"2019-ycs-guatemala-city-guatemala"},
-    {"e":"2019-ycs-quito-ecuador","cut":"Top 4"},
-    {"e":"2022-latin-america-remote-duel-ycs"},
-    {"e":"2022-team-ycs-quito","cut":"Top 16"},
-    {"e":"2022-ycs-bogota-colombia"},
-    {"e":"2022-ycs-rio-de-janeiro","cut":"Top 8","deck":"Tearlaments"},
-    {"e":"2023-250th-ycs-in-bogota-colombia"},
-    {"e":"2023-south-america-wcq","cut":"Top 16"},
-    {"e":"2023-team-ycs-sao-paulo","cut":"Top 8","deck":"Chimera Branded"},
-    {"e":"2023-ycs-santa-cruz-de-la-sierra","won":true,"cut":"Final"},
-    {"e":"2023-ycs-santiago-chile"},
-    {"e":"2024-02-team-ycs-las-vegas-nv","cut":"Top 4","deck":"Voiceless Voice"},
-    {"e":"2024-south-america-wcq"},
-    {"e":"2024-team-ycs-san-jose-costa-rica"},
-    {"e":"2024-team-ycs-santiago-chile"},
-    {"e":"2024-undisputed-uds-championship"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"ycs-lima-peru-2023","cut":"Top 8"}
   ],
   "Nemer Andres Aparicio Santa Cruz": [
     {"e":"2018-uds-invitational-santa-cruz-de-la-sierra-bolivia"},
@@ -614,14 +612,17 @@
   "Joel Benjamin Waldmann": [
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
+  "Michel Verissimo da Silva Luiz": {
+    "as": "Michel Verissimo Da Silva Luiz"
+  },
   "Eduardo B.": {
     "as": "Eduardo Baumgratz"
   },
-  "Payton P.": {
-    "as": "Payton Bishop Paris"
-  },
   "Dillon C.": {
     "as": "Dillon David Cohen"
+  },
+  "Payton P.": {
+    "as": "Payton Bishop Paris"
   },
   "Jackie S.": {
     "as": "Jackie Michael Swartz"

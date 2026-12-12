@@ -304,7 +304,8 @@
     {"e":"2024-12-ycs-anaheim"}
   ],
   "Erick Kargel Del Val": [
-    {"e":"2018-11-sao-paulo-brazil"}
+    {"e":"2018-11-sao-paulo-brazil"},
+    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Joseph Tac Bin Lee": [
     {"e":"2018-11-sao-paulo-brazil"}
@@ -365,7 +366,8 @@
   ],
   "Esteban Wolf Bernstein Gallegos": [
     {"e":"2022-11-ycs-pasadena"},
-    {"e":"2022-ycs-guadalajara-mexico"}
+    {"e":"2022-ycs-guadalajara-mexico"},
+    {"e":"2023-central-america-wcq"}
   ],
   "Drew Holden Meseck": [
     {"e":"2022-11-ycs-pasadena"},
@@ -422,14 +424,13 @@
   "David Louis Rooks": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Nicholas Hector Heras-Gonzalez": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
+  "Nicholas Hector Heras Gonzalez": [
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-12-ycs-anaheim"}
   ],
   "Efren Felix Reyes": [
     {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-central-america-wcq"}
-  ],
-  "Esteban Wolfbernstein Gallegos": [
     {"e":"2023-central-america-wcq"}
   ],
   "Nicholas Gill Smith": [
@@ -460,10 +461,6 @@
   ],
   "Riley Ronan Culver": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
-  ],
-  "Nicholas Hector Heras Gonzalez": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-12-ycs-anaheim"}
   ],
   "Francisco Melantoni": [
     {"e":"2024-08-ycs-sacramento"}
@@ -536,9 +533,6 @@
   "Erick Alberto Romero Lopez": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
-  "Erick Kargel del Val": [
-    {"e":"2025-ycs-mexico-city-mexico"}
-  ],
   "Gabriel Campelo de Azevedo": [
     {"e":"2025-ycs-sao-paulo-brazil"}
   ],
@@ -579,10 +573,19 @@
   "Sebastian Daniel Garcia Cruz": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Connor A.": {
-    "as": "Connor William Albury"
+  "Erick Kargel del Val": {
+    "as": "Erick Kargel Del Val"
+  },
+  "Esteban Wolfbernstein Gallegos": {
+    "as": "Esteban Wolf Bernstein Gallegos"
+  },
+  "Nicholas Hector Heras-Gonzalez": {
+    "as": "Nicholas Hector Heras Gonzalez"
   },
   "Benjamin Y.": {
     "as": "Benjamin Jay Yates"
+  },
+  "Connor A.": {
+    "as": "Connor William Albury"
   }
 }

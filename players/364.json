@@ -499,9 +499,6 @@
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2025-ycs-sao-paulo-brazil"}
   ],
-  "james paige wessels": [
-    {"e":"202205-ycs-hartford-ct"}
-  ],
   "James Paige Wessels": [
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-ycs-richmond"}
@@ -719,13 +716,16 @@
   "Brando Briones Matta": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "james paige wessels": {
+    "as": "James Paige Wessels"
+  },
   "Nicklaus D.": {
     "as": "Nicklaus Palmer Watkins Delpiero"
   },
-  "Braydin A.": {
-    "as": "Braydin Ryan Arnold"
-  },
   "Michael R.": {
     "as": "Michael Alexander Ramirez"
+  },
+  "Braydin A.": {
+    "as": "Braydin Ryan Arnold"
   }
 }

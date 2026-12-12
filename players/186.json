@@ -163,11 +163,18 @@
   "Wade A. Graham": [
     {"e":"2017-ycs-denver"}
   ],
-  "Jonathan David Lawrence-Miller": [
+  "Jonathan David Lawrence Miller": [
     {"e":"2017-ycs-denver"},
     {"e":"201711-san-diego-ca"},
     {"e":"2018-ycs-salt-lake-city"},
-    {"e":"2022-11-ycs-pasadena"}
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-03-team-ycs-las-vegas","cut":"Top 16"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Dracotail"}
   ],
   "Edwin Antonio Lopez Ordonez": [
     {"e":"2017-ycs-guatemala-city-guatemala"}
@@ -281,7 +288,8 @@
     {"e":"2019-ycs-chicago"}
   ],
   "Matthew de Shawn Garza": [
-    {"e":"2019-ycs-ft-worth"}
+    {"e":"2019-ycs-ft-worth"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Justin Kiki Javellana": [
     {"e":"2019-ycs-portland"}
@@ -416,15 +424,6 @@
   "Nicholas Harold Berger": [
     {"e":"2024-10-ycs-niagara-falls"}
   ],
-  "Jonathan David Lawrence Miller": [
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-03-team-ycs-las-vegas","cut":"Top 16"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Dracotail"}
-  ],
   "Nicholas Anthony Flowers": [
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-10-ycs-anaheim"}
@@ -532,9 +531,6 @@
   "Rodrigo Assis Assis": [
     {"e":"2026-south-america-wcq"}
   ],
-  "Matthew Deshawn Garza": [
-    {"e":"2026-ycs-houston","f":"Advanced"}
-  ],
   "Yxel Alejandro Sanchez": [
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
@@ -545,6 +541,12 @@
   "Julio Cesar Sanchez Rodriguez": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Jonathan David Lawrence-Miller": {
+    "as": "Jonathan David Lawrence Miller"
+  },
+  "Matthew Deshawn Garza": {
+    "as": "Matthew de Shawn Garza"
+  },
   "Fernando F.": {
     "as": "Fernando Maciel Ferreira"
   },

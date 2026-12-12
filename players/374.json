@@ -109,7 +109,8 @@
     {"e":"2016-ycs-houston-texas"}
   ],
   "Meng Yang": [
-    {"e":"2016-ycs-minneapolis"}
+    {"e":"2016-ycs-minneapolis"},
+    {"e":"2024-ycs-raleigh"}
   ],
   "Jefferson Brendo De Jesus": [
     {"e":"2016-ycs-rio-de-janeiro"}
@@ -297,8 +298,9 @@
   "Xao Lee": [
     {"e":"2019-ycs-pasadena"}
   ],
-  "Miguel Angel De la Rosa": [
-    {"e":"2019-ycs-pasadena"}
+  "Miguel Angel De La Rosa": [
+    {"e":"2019-ycs-pasadena"},
+    {"e":"2024-12-ycs-anaheim"}
   ],
   "Kevin Gustavo Macias Salamea": [
     {"e":"2019-ycs-quito-ecuador"}
@@ -463,9 +465,6 @@
   "Julien Christopher Wills": [
     {"e":"2024-10-ycs-niagara-falls"}
   ],
-  "Miguel Angel De La Rosa": [
-    {"e":"2024-12-ycs-anaheim"}
-  ],
   "Sergio August Alarcon": [
     {"e":"2024-12-ycs-anaheim"}
   ],
@@ -504,9 +503,6 @@
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Casey William Hayes": [
-    {"e":"2024-ycs-raleigh"}
-  ],
-  "Mengyang": [
     {"e":"2024-ycs-raleigh"}
   ],
   "Lucas Felipe Costa de Souza": [
@@ -581,6 +577,12 @@
   "Sebastian Catalan Munoz": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
+  "Mengyang": {
+    "as": "Meng Yang"
+  },
+  "Miguel Angel De la Rosa": {
+    "as": "Miguel Angel De La Rosa"
+  },
   "Jakob H.": {
     "as": "Jakob Donald Hardin"
   },

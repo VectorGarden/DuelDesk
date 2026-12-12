@@ -97,7 +97,9 @@
     {"e":"2017-ycs-pittsburgh"},
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2018-ycs-atlanta"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-richmond"}
   ],
   "O’Neil D. Williams": [
     {"e":"2014-ycs-toronto"}
@@ -299,7 +301,8 @@
   ],
   "Jacob Dehaven Night": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
-    {"e":"2019-08-uds-summer-invitational-2019-indianapolis-in"}
+    {"e":"2019-08-uds-summer-invitational-2019-indianapolis-in"},
+    {"e":"2023-ycs-indianapolis"}
   ],
   "James Michael Honan": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
@@ -425,10 +428,6 @@
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Nicholas Andrew Rodman Cupp": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-richmond"}
-  ],
   "One Brick At A Time": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
@@ -452,9 +451,6 @@
   "Patrick Joseph Green": [
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-indianapolis"}
-  ],
-  "Jacob DeHaven Night": [
-    {"e":"2023-ycs-indianapolis"}
   ],
   "Salvador Solis Campos": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -485,9 +481,6 @@
   ],
   "Pedro Gamba Armenta": [
     {"e":"2024-central-america-wcq"}
-  ],
-  "OJAMA TRIO": [
-    {"e":"2024-team-ycs-san-jose-costa-rica"}
   ],
   "Jack": [
     {"e":"2024-ycs-raleigh"}
@@ -552,6 +545,15 @@
   "Christian David Conde Obregon": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Nicholas Andrew Rodman Cupp": {
+    "as": "Nicholas Andrew Rodman-Cupp"
+  },
+  "Jacob DeHaven Night": {
+    "as": "Jacob Dehaven Night"
+  },
+  "OJAMA TRIO": {
+    "as": "Ojama Trio"
+  },
   "Santiago D.": {
     "as": "Santiago Alvin Dinsmore"
   },

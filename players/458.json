@@ -444,10 +444,8 @@
   "Jay": [
     {"e":"2022-ycs-charlotte"}
   ],
-  "Muntasir I Smith": [
-    {"e":"202205-ycs-hartford-ct"}
-  ],
   "Muntasir I. Smith": [
+    {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"}
   ],
   "Danielle Grace Kalaskas": [
@@ -661,11 +659,14 @@
   "Leonardo Esteban Guerrero Ormeno": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
-  "Isacc Z.": {
-    "as": "Isacc Aaron Zepeda"
+  "Muntasir I Smith": {
+    "as": "Muntasir I. Smith"
   },
   "Nicolo M.": {
     "as": "Nicolo Matela Magallanes"
+  },
+  "Isacc Z.": {
+    "as": "Isacc Aaron Zepeda"
   },
   "Mohammad S.": {
     "as": "Mohammad Ishaq Sumaira"

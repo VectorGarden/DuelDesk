@@ -19,7 +19,8 @@
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2018-ycs-atlanta"},
     {"e":"2018-ycs-secaucus"},
-    {"e":"2019-north-america-wcq"}
+    {"e":"2019-north-america-wcq"},
+    {"e":"2019-ycs-chicago"}
   ],
   "Jacob Daniel Zboinski": [
     {"e":"2013-north-american-wcq"},
@@ -369,9 +370,6 @@
   "Edward Armando Guevara": [
     {"e":"2019-ycs-chicago"}
   ],
-  "Edgar Luis Collazo-Perez": [
-    {"e":"2019-ycs-chicago"}
-  ],
   "Alan Ronald Chernoff": [
     {"e":"2019-ycs-chicago"}
   ],
@@ -601,5 +599,8 @@
   ],
   "Tan Sung Lee": [
     {"e":"wcs-2010","deck":"Gigavise"}
-  ]
+  ],
+  "Edgar Luis Collazo-Perez": {
+    "as": "Edgar Luis Collazo Perez"
+  }
 }

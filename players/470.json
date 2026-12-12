@@ -366,7 +366,8 @@
     {"e":"2023-team-ycs-las-vegas"}
   ],
   "Rulers Of The World": [
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-team-ycs-san-jose-costa-rica"}
   ],
   "Otavio S.": [
     {"e":"2023-team-ycs-sao-paulo"}
@@ -411,9 +412,6 @@
   "Francisco Javier Alvarado Fernandez": [
     {"e":"2024-team-ycs-san-jose-costa-rica"},
     {"e":"2024-undisputed-uds-championship"}
-  ],
-  "Rulers of the World": [
-    {"e":"2024-team-ycs-san-jose-costa-rica"}
   ],
   "Araucarias": [
     {"e":"2024-team-ycs-santiago-chile"}
@@ -487,6 +485,12 @@
   "Joseph Anthony Morales": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
+  "Rulers of the world": {
+    "as": "Rulers Of The World"
+  },
+  "Rulers of the World": {
+    "as": "Rulers Of The World"
+  },
   "Connor R.": {
     "as": "Connor Kai Rosenstein"
   }

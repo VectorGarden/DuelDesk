@@ -198,7 +198,8 @@
   ],
   "Aly Salvador Cisne Zeledon": [
     {"e":"2016-yu-gi-oh-championship-series-san-jose-costa-rica"},
-    {"e":"2018-ycs-san-jose-costa-rica"}
+    {"e":"2018-ycs-san-jose-costa-rica"},
+    {"e":"2025-central-america-wcq"}
   ],
   "David Austin Alives": [
     {"e":"201611-anaheim-ca"},
@@ -448,8 +449,11 @@
   "Ignacio Andres Gutierrez Mosqueira": [
     {"e":"2023-ycs-santiago-chile"}
   ],
-  "luis enrique torres davila": [
-    {"e":"2023-ycs-santiago-chile"}
+  "Luis Enrique Torres Davila": [
+    {"e":"2023-ycs-santiago-chile"},
+    {"e":"2024-team-ycs-santiago-chile","cut":"Top 8"},
+    {"e":"2026-south-america-wcq"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
   "Calvin S.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
@@ -502,11 +506,6 @@
     {"e":"2026-central-america-wcq"},
     {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
-  "Luis Enrique Torres Davila": [
-    {"e":"2024-team-ycs-santiago-chile","cut":"Top 8"},
-    {"e":"2026-south-america-wcq"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
-  ],
   "Ben Allen Ebig": [
     {"e":"2024-ycs-indianapolis"}
   ],
@@ -540,9 +539,6 @@
     {"e":"2025-10-ycs-anaheim"}
   ],
   "Jose Guevara Duarte": [
-    {"e":"2025-central-america-wcq"}
-  ],
-  "Aly Salvador Cisne zeledon": [
     {"e":"2025-central-america-wcq"}
   ],
   "Tony Anokye": [
@@ -591,6 +587,12 @@
   "Franco Enrique Quezada Cornejo": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Aly Salvador Cisne zeledon": {
+    "as": "Aly Salvador Cisne Zeledon"
+  },
+  "luis enrique torres davila": {
+    "as": "Luis Enrique Torres Davila"
+  },
   "Caio S.": {
     "as": "Caio Martins Silva Sanches"
   },

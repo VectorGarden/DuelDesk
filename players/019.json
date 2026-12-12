@@ -502,8 +502,9 @@
   "Mario Ricardo Castaneda Camacho": [
     {"e":"2026-central-america-wcq"}
   ],
-  "Nilo Edson Menezes da Silva": [
-    {"e":"2026-south-america-genesys-championship","f":"Genesys"}
+  "Nilo Edson Menezes Da Silva": [
+    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Francisco Antonio Medrano Pablo": [
     {"e":"2026-ycs-guatemala-city-guatemala"}
@@ -514,17 +515,17 @@
   "Eduardo Alonso Galvez Emparan": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
-  "Nilo Edson Menezes Da Silva": [
-    {"e":"remote-duel-ycs-january-2026"}
-  ],
-  "Kristofer M.": {
-    "as": "Kristofer Allen MacNeal"
+  "Nilo Edson Menezes da Silva": {
+    "as": "Nilo Edson Menezes Da Silva"
+  },
+  "Angelique R.": {
+    "as": "Angelique Nicole Rivera"
   },
   "Oscar V.": {
     "as": "Oscar Uriel Velez"
   },
-  "Angelique R.": {
-    "as": "Angelique Nicole Rivera"
+  "Kristofer M.": {
+    "as": "Kristofer Allen MacNeal"
   },
   "Zachary P.": {
     "as": "Zachary Alexander Patterson"

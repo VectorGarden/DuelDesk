@@ -198,8 +198,9 @@
     {"e":"2019-ycs-pasadena"},
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Richard Ramirez Jr": [
-    {"e":"201611-anaheim-ca"}
+  "Richard Ramirez Jr.": [
+    {"e":"201611-anaheim-ca"},
+    {"e":"201711-san-diego-ca"}
   ],
   "Steven Michael Hallada": [
     {"e":"201611-anaheim-ca"},
@@ -220,9 +221,6 @@
   ],
   "Shaun Anthony Michel": [
     {"e":"2017-ycs-seattle"}
-  ],
-  "Richard Ramirez Jr.": [
-    {"e":"201711-san-diego-ca"}
   ],
   "Matias Ariel Rojas": [
     {"e":"201712-buenos-aires-argentina"}
@@ -368,7 +366,8 @@
     {"e":"2022-team-ycs-quito","cut":"Final"}
   ],
   "Darrell A. Nevard": [
-    {"e":"2022-ycs-charlotte"}
+    {"e":"2022-ycs-charlotte"},
+    {"e":"202205-ycs-hartford-ct"}
   ],
   "Pablo Garcia Garcia": [
     {"e":"2022-ycs-guadalajara-mexico"},
@@ -388,9 +387,6 @@
     {"e":"2023-ycs-vancouver"},
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2026-08-quebec","f":"Advanced"}
-  ],
-  "Darrell A Nevard": [
-    {"e":"202205-ycs-hartford-ct"}
   ],
   "Cristian Jesus Maldonado": [
     {"e":"202205-ycs-hartford-ct"}
@@ -569,17 +565,23 @@
   "Robert Benjamin Astudillo Aquino": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Richard Ramirez Jr": {
+    "as": "Richard Ramirez Jr."
+  },
+  "Darrell A Nevard": {
+    "as": "Darrell A. Nevard"
+  },
   "Lior Kheiman": {
     "as": "Lior J. Kheiman"
   },
   "Hani J.": {
     "as": "Hani Yasser Jawhari"
   },
-  "Troy Y.": {
-    "as": "Troy Shizuo Yamaguchi"
-  },
   "Robert S.": {
     "as": "Robert Anthony Solorio"
+  },
+  "Troy Y.": {
+    "as": "Troy Shizuo Yamaguchi"
   },
   "Alex G.": {
     "as": "Alex Michael May Gutierrez"

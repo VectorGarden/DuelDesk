@@ -676,7 +676,8 @@
   ],
   "Juan ignacio Bojanich": [
     {"e":"2025-ycs-buenos-aires-argentina"},
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
+    {"e":"remote-duel-ycs-february-2025"}
   ],
   "Alfredo Romero Hernandez": [
     {"e":"2025-ycs-merida-mexico"}
@@ -730,9 +731,6 @@
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"wcq-2016-mexico"}
   ],
-  "Juan Ignacio Bojanich": [
-    {"e":"remote-duel-ycs-february-2025"}
-  ],
   "Hector Mauricio Robayo Acevedo": [
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024"}
@@ -740,20 +738,23 @@
   "Rodrigo Herrera Centurion": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Juan Ignacio Bojanich": {
+    "as": "Juan ignacio Bojanich"
+  },
   "Julio G.": {
     "as": "Julio Gomes"
   },
   "Diego H.": {
     "as": "Diego Henrique"
   },
-  "Leo F.": {
-    "as": "Leo Feria"
+  "Aidan C.": {
+    "as": "Aidan Alexander Clarke"
   },
   "Demario J.": {
     "as": "Demario Montae Jester"
   },
-  "Aidan C.": {
-    "as": "Aidan Alexander Clarke"
+  "Leo F.": {
+    "as": "Leo Feria"
   },
   "Rico E.": {
     "as": "Rico Carlos Eichelberger"

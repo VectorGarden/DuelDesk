@@ -408,7 +408,7 @@
     {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2024-ycs-guadalajara-mexico"}
   ],
-  "Philip ROSTOCK Rabbow": [
+  "Philip Rostock Rabbow": [
     {"e":"2022-ycs-minneapolis"}
   ],
   "Tyler James Trizila": [
@@ -416,9 +416,6 @@
     {"e":"2023-north-america-wcq"},
     {"e":"2024-ycs-indianapolis"},
     {"e":"na-ygoc-2022"}
-  ],
-  "Philip Rostock Rabbow": [
-    {"e":"2022-ycs-minneapolis"}
   ],
   "Michael David Fletcher": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -627,19 +624,22 @@
   "Gustavo Reyes Rodriguez": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Gerardo G.": {
-    "as": "Gerardo Garza"
+  "Philip ROSTOCK Rabbow": {
+    "as": "Philip Rostock Rabbow"
   },
   "Quoc H.": {
     "as": "Quoc Minh Huynh"
   },
+  "Gerardo G.": {
+    "as": "Gerardo Garza"
+  },
   "Rich C.": {
     "as": "Rich Cheng"
   },
-  "Marshall M.": {
-    "as": "Marshall James Marengo"
-  },
   "Jesus L.": {
     "as": "Jesus Landeros Loera"
+  },
+  "Marshall M.": {
+    "as": "Marshall James Marengo"
   }
 }

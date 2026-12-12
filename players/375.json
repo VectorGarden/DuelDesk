@@ -23,8 +23,26 @@
   "Camille E. Arnett": [
     {"e":"2012-ycs-indianapolis"}
   ],
-  "Javier Alberto RiofrioBustamante": [
-    {"e":"2013-south-american-wcq-championships"}
+  "Javier Alberto Riofrio Bustamante": [
+    {"e":"2013-south-american-wcq-championships"},
+    {"e":"2014-ycs-lima-peru"},
+    {"e":"2015-south-american-wcq"},
+    {"e":"201504-bogota-d-c-colombia"},
+    {"e":"2016-sa-wcq"},
+    {"e":"201704-ycs-bogota-colombia"},
+    {"e":"2019-ycs-quito-ecuador"},
+    {"e":"2020-uds-invitational-bogota"},
+    {"e":"2022-ycs-bogota-colombia"},
+    {"e":"2023-250th-ycs-in-bogota-colombia"},
+    {"e":"2023-south-america-wcq"},
+    {"e":"2024-south-america-wcq"},
+    {"e":"2024-ycs-guayaquil-ecuador"},
+    {"e":"2024-ycs-medellin-colombia"},
+    {"e":"2025-south-america-wcq"},
+    {"e":"2025-ycs-lima-peru"},
+    {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
+    {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"},
+    {"e":"remote-duel-ycs-january-2024"}
   ],
   "Gabriel Armazan": [
     {"e":"2013-south-american-wcq-championships"}
@@ -84,26 +102,6 @@
   "Tadeo Emmanuel Llanes Martinez": [
     {"e":"2014-wcq-ca","f":"Dragon Duel"}
   ],
-  "Javier Alberto Riofrio Bustamante": [
-    {"e":"2014-ycs-lima-peru"},
-    {"e":"2015-south-american-wcq"},
-    {"e":"201504-bogota-d-c-colombia"},
-    {"e":"2016-sa-wcq"},
-    {"e":"201704-ycs-bogota-colombia"},
-    {"e":"2019-ycs-quito-ecuador"},
-    {"e":"2020-uds-invitational-bogota"},
-    {"e":"2022-ycs-bogota-colombia"},
-    {"e":"2023-250th-ycs-in-bogota-colombia"},
-    {"e":"2023-south-america-wcq"},
-    {"e":"2024-south-america-wcq"},
-    {"e":"2024-ycs-guayaquil-ecuador"},
-    {"e":"2024-ycs-medellin-colombia"},
-    {"e":"2025-south-america-wcq"},
-    {"e":"2025-ycs-lima-peru"},
-    {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
-    {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"},
-    {"e":"remote-duel-ycs-january-2024"}
-  ],
   "Li A. Glosson": [
     {"e":"2014-ycs-philadelphia-pa"}
   ],
@@ -125,7 +123,8 @@
     {"e":"2015-north-american-wcq"},
     {"e":"2016-north-american-wcq"},
     {"e":"2017-north-american-wcq"},
-    {"e":"2017-ycs-pittsburgh"}
+    {"e":"2017-ycs-pittsburgh"},
+    {"e":"2024-ycs-indianapolis"}
   ],
   "William Hendrik VanDeventer": [
     {"e":"2015-ycs-charleston"}
@@ -226,8 +225,9 @@
     {"e":"201704-ycs-bogota-colombia"},
     {"e":"2024-ycs-medellin-colombia"}
   ],
-  "Andres Gustavo Tabeira Montes de Oca": [
-    {"e":"201712-buenos-aires-argentina"}
+  "Andres Gustavo Tabeira Montes De Oca": [
+    {"e":"201712-buenos-aires-argentina"},
+    {"e":"2025-ycs-lima-peru"}
   ],
   "Bradon Michael Nocera": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -385,8 +385,14 @@
     {"e":"2023-ycs-richmond"},
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Enrique Rodriguez-Jimenez": [
-    {"e":"2023-05-ycs-philadelphia"}
+  "Enrique Rodriguez Jimenez": [
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2026-02-300th-na","f":"Genesys","deck":"Gishki"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Juan Sebastian Bautista Hernandez": [
     {"e":"2023-250th-ycs-in-bogota-colombia"},
@@ -428,14 +434,6 @@
   "Bryan Michael Prichard": [
     {"e":"2023-ycs-indianapolis"}
   ],
-  "Enrique Rodriguez Jimenez": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2023-ycs-richmond"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2026-02-300th-na","f":"Genesys","deck":"Gishki"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Bryce James Meckes": [
     {"e":"2023-ycs-indianapolis"},
     {"e":"na-ygoc-2022"}
@@ -444,7 +442,8 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"na-ygoc-2022"}
   ],
   "Jorge Luis Garcia Limachi": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"},
@@ -503,9 +502,6 @@
   "Aldo Erick Borjas Vazuez": [
     {"e":"2024-ycs-guadalajara-mexico"}
   ],
-  "Tremael Marquis Arrington Collins": [
-    {"e":"2024-ycs-indianapolis"}
-  ],
   "Emmett Scott Lehto": [
     {"e":"2024-ycs-indianapolis"},
     {"e":"2025-north-america-wcq"},
@@ -526,9 +522,6 @@
   "Juan Carlos Sagastume": [
     {"e":"2025-04-ycs-houston"},
     {"e":"2026-ycs-houston","f":"Advanced"}
-  ],
-  "Joseph Arriola": [
-    {"e":"2025-10-ycs-anaheim"}
   ],
   "Edwin Cornelius Anderson IV": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
@@ -554,9 +547,6 @@
   ],
   "Matias Damian Peralta": [
     {"e":"2025-ycs-buenos-aires-argentina"}
-  ],
-  "Andres Gustavo Tabeira Montes De Oca": [
-    {"e":"2025-ycs-lima-peru"}
   ],
   "Angelica Sabas Robles": [
     {"e":"2025-ycs-mexico-city-mexico"}
@@ -620,9 +610,6 @@
   "Jhann Sebastian Soto Quispe": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
-  "Jakob Michael-John Mojeske": [
-    {"e":"na-ygoc-2022"}
-  ],
   "Habib Felipe Nassar Parra": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
@@ -632,10 +619,28 @@
   "Savio Gutierrez Andia": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Ezrael G.": {
-    "as": "Ezrael Mario Gomez"
+  "Javier Alberto RiofrioBustamante": {
+    "as": "Javier Alberto Riofrio Bustamante"
+  },
+  "Tremael Marquis Arrington Collins": {
+    "as": "Tremael Marquis Arrington-Collins"
+  },
+  "Andres Gustavo Tabeira Montes de Oca": {
+    "as": "Andres Gustavo Tabeira Montes De Oca"
+  },
+  "Enrique Rodriguez-Jimenez": {
+    "as": "Enrique Rodriguez Jimenez"
+  },
+  "Jakob Michael-John Mojeske": {
+    "as": "Jakob Michael John Mojeske"
+  },
+  "Joseph Arriola": {
+    "as": "Joseph M. Arriola"
   },
   "Parker N.": {
     "as": "Parker Logan Newbury"
+  },
+  "Ezrael G.": {
+    "as": "Ezrael Mario Gomez"
   }
 }

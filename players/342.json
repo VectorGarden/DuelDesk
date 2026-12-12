@@ -221,7 +221,8 @@
     {"e":"2016-ycs-providence-rhode-island"}
   ],
   "Maicon Salvino Nunes De Almeida": [
-    {"e":"2016-ycs-rio-de-janeiro"}
+    {"e":"2016-ycs-rio-de-janeiro"},
+    {"e":"2022-ycs-rio-de-janeiro"}
   ],
   "Victor Hugo Viana Falcao": [
     {"e":"2016-ycs-rio-de-janeiro"}
@@ -320,8 +321,9 @@
     {"e":"2019-central-america-wcq"},
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
-  "Kennedy S Nou": [
-    {"e":"2018-11-sao-paulo-brazil"}
+  "Kennedy S. Nou": [
+    {"e":"2018-11-sao-paulo-brazil"},
+    {"e":"2020-team-ycs-las-vegas"}
   ],
   "Juan Pablo Palacios Mendoza": [
     {"e":"2018-central-america-wcq"}
@@ -393,12 +395,6 @@
   "Team Imperium B Sangan Fiends”: De los Santos Soriano": [
     {"e":"2020-team-ycs-las-vegas"}
   ],
-  "Kennedy S. Nou": [
-    {"e":"2020-team-ycs-las-vegas"}
-  ],
-  "Team Imperium B Sangan Fiends: De los Santos Soriano": [
-    {"e":"2020-team-ycs-las-vegas"}
-  ],
   "Rodrigo OR Rojas Morales": [
     {"e":"2020-team-ycs-las-vegas"}
   ],
@@ -447,9 +443,6 @@
   "Matheus de Sousa Romero": [
     {"e":"2022-ycs-rio-de-janeiro"},
     {"e":"2024-ycs-rio-de-janeiro-brazil"}
-  ],
-  "Maicon Salvino Nunes de Almeida": [
-    {"e":"2022-ycs-rio-de-janeiro"}
   ],
   "Tim Kenneth Michael Dahl": [
     {"e":"202205-ycs-hartford-ct"}
@@ -647,17 +640,26 @@
   "Josh Kelly": [
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Final","deck":"Light and Darkness Ritual"}
   ],
+  "Maicon Salvino Nunes de Almeida": {
+    "as": "Maicon Salvino Nunes De Almeida"
+  },
+  "Kennedy S Nou": {
+    "as": "Kennedy S. Nou"
+  },
+  "Team Imperium B Sangan Fiends: De los Santos Soriano": {
+    "as": "Team Imperium B Sangan Fiends”: De los Santos Soriano"
+  },
   "Etienne B.": {
     "as": "Etienne Jose Bonin"
-  },
-  "Peter N.": {
-    "as": "Peter Phuong Nguyen"
   },
   "James E.": {
     "as": "James Robert Esquibel"
   },
   "Dylan G.": {
     "as": "Dylan Maxwell Graves"
+  },
+  "Peter N.": {
+    "as": "Peter Phuong Nguyen"
   },
   "Jared P.": {
     "as": "Jared Mikel Perez"

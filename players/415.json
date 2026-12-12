@@ -271,16 +271,13 @@
     {"e":"2019-ycs-chicago"},
     {"e":"2025-north-america-wcq"}
   ],
-  "Keith A Zimmerman": [
+  "Keith A. Zimmerman": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
   "Cody Noah Reed Young": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
   "Brandon Elliot Simes": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
-  ],
-  "Keith A. Zimmerman": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
   "Oscar Torres Castaneda": [
@@ -547,6 +544,9 @@
   "Tomas Andres Pozo Nunez": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Keith A Zimmerman": {
+    "as": "Keith A. Zimmerman"
+  },
   "Javius S.": {
     "as": "Javius Jerfle Shorter"
   }

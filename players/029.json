@@ -455,6 +455,8 @@
   ],
   "Diego Armando Villanueva Lugo": [
     {"e":"2023-250th-ycs-in-bogota-colombia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-north-america-wcq"},
     {"e":"2025-north-america-wcq"}
   ],
   "Cristian Murrieta Illescas": [
@@ -470,10 +472,6 @@
   "Moises Armando Cruz Morales": [
     {"e":"2023-central-america-wcq"},
     {"e":"2024-central-america-wcq"}
-  ],
-  "Diego Armando Villanuevalugo": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-north-america-wcq"}
   ],
   "Marcus Colunga": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -637,13 +635,16 @@
   "Jheremy Jesus Alfaro Espinoza": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Diego Armando Villanuevalugo": {
+    "as": "Diego Armando Villanueva Lugo"
+  },
   "Adeilson F.": {
     "as": "Adeilson Ferreira Freitas"
   },
-  "Elijah Q.": {
-    "as": "Elijah Graham Quinby"
-  },
   "Brooke M.": {
     "as": "Brooke Roy Mason"
+  },
+  "Elijah Q.": {
+    "as": "Elijah Graham Quinby"
   }
 }

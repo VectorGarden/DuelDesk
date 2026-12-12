@@ -152,8 +152,9 @@
   "Jose Mario Cervantes Cepeda": [
     {"e":"2014-ycs-mexico-d-f"}
   ],
-  "Jean-Marlon Lazarre": [
-    {"e":"2014-ycs-philadelphia-pa"}
+  "Jean Marlon Lazarre": [
+    {"e":"2014-ycs-philadelphia-pa"},
+    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Cleivis Robalo Alfama": [
     {"e":"2014-ycs-philadelphia-pa"},
@@ -366,9 +367,6 @@
   "Jacqueline Sue Ann Uhler": [
     {"e":"202205-ycs-hartford-ct"}
   ],
-  "Jean Marlon Lazarre": [
-    {"e":"2023-05-ycs-philadelphia"}
-  ],
   "Daniela Caseli Sanz": [
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2026-north-america-wcq"}
@@ -557,6 +555,9 @@
   "Mauricio Silva Santisteban Inchaustegui": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Jean-Marlon Lazarre": {
+    "as": "Jean Marlon Lazarre"
+  },
   "Joaquin P.": {
     "as": "Joaquin Pojaghi"
   },

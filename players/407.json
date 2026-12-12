@@ -203,7 +203,8 @@
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
     {"e":"2019-central-america-wcq"},
     {"e":"2023-central-america-wcq"},
-    {"e":"2024-central-america-wcq"}
+    {"e":"2024-central-america-wcq"},
+    {"e":"2026-central-america-wcq"}
   ],
   "Rodrigo Fajardo Angeles": [
     {"e":"2014-ycs-mexico-d-f"}
@@ -381,9 +382,11 @@
   "Jose Dario Casillas Avalos": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
   ],
-  "Esteban Cardonacastro": [
+  "Esteban Cardona Castro": [
     {"e":"2018-11-sao-paulo-brazil"},
-    {"e":"2019-ycs-pasadena"}
+    {"e":"2019-ycs-pasadena"},
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Samuel Malacuso": [
     {"e":"2018-11-sao-paulo-brazil"}
@@ -501,10 +504,6 @@
   ],
   "Albino Hernandez": [
     {"e":"2022-11-ycs-pasadena"}
-  ],
-  "Esteban Cardona Castro": [
-    {"e":"2022-11-ycs-pasadena"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Jose Antonio Garcia Madrigal": [
     {"e":"2022-latin-america-remote-duel-ycs"},
@@ -690,9 +689,6 @@
   "Oscar Daniel Garcia": [
     {"e":"2026-central-america-genesys-championship","f":"Genesys"}
   ],
-  "Angel De Jesus Garcia Tenorio": [
-    {"e":"2026-central-america-wcq"}
-  ],
   "Skyler James Oakley": [
     {"e":"2026-north-america-wcq"}
   ],
@@ -707,6 +703,12 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
+  "Angel De Jesus Garcia Tenorio": {
+    "as": "Angel de Jesus Garcia Tenorio"
+  },
+  "Esteban Cardonacastro": {
+    "as": "Esteban Cardona Castro"
+  },
   "Ondrae M.": {
     "as": "Ondrae Charles Mathews"
   },

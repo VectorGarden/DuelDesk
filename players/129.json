@@ -213,8 +213,15 @@
   "Mario Alexys Hernandez Hernandez": [
     {"e":"2016-ycs-mexico-city"}
   ],
-  "Rafael Soler Jr": [
-    {"e":"2016-ycs-origins"}
+  "Rafael Soler Jr.": [
+    {"e":"2016-ycs-origins"},
+    {"e":"2017-north-american-wcq"},
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2018-north-america-wcq"},
+    {"e":"2018-ycs-atlanta"},
+    {"e":"2018-ycs-memphis"},
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2020-team-ycs-las-vegas"}
   ],
   "Yuri Nunes dos Santos": [
     {"e":"2016-ycs-rio-de-janeiro"}
@@ -245,15 +252,6 @@
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Rafael Soler Jr.": [
-    {"e":"2017-north-american-wcq"},
-    {"e":"2018-09-200th-ycs-columbus-oh"},
-    {"e":"2018-north-america-wcq"},
-    {"e":"2018-ycs-atlanta"},
-    {"e":"2018-ycs-memphis"},
-    {"e":"2018-ycs-secaucus"},
-    {"e":"2020-team-ycs-las-vegas"}
-  ],
   "Taylor Lynn Sicard": [
     {"e":"2017-ycs-atlanta"}
   ],
@@ -272,8 +270,10 @@
   "Alexis Jose Ramos Grande": [
     {"e":"2017-ycs-guatemala-city-guatemala"}
   ],
-  "Connor Patrick O’Gorman": [
-    {"e":"2017-ycs-pittsburgh"}
+  "Connor Patrick OGorman": [
+    {"e":"2017-ycs-pittsburgh"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-02-ycs-orlando"}
   ],
   "Dali Fernando Silva Arango": [
     {"e":"201704-ycs-bogota-colombia"},
@@ -370,7 +370,10 @@
     {"e":"2019-north-america-wcq"},
     {"e":"2019-ycs-knoxville"},
     {"e":"2019-ycs-niagara-falls"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Alessandro Rafael Villanueva Parasi": [
     {"e":"2019-team-ycs-lima-peru"},
@@ -471,8 +474,9 @@
     {"e":"2022-ycs-niagara-falls"},
     {"e":"2023-05-ycs-philadelphia"}
   ],
-  "Lucas de Castro Leite": [
-    {"e":"2022-ycs-rio-de-janeiro"}
+  "Lucas De Castro Leite": [
+    {"e":"2022-ycs-rio-de-janeiro"},
+    {"e":"2024-ycs-rio-de-janeiro-brazil"}
   ],
   "Keono Long": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -556,17 +560,13 @@
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-04-team-ycs-las-vegas","deck":"Tri-Brigade Yummy"}
   ],
-  "Cristian Angel Espinosa Lomax": [
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "Andrew Anthony Parisi": [
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-ycs-vancouver"}
   ],
   "Cesar Aguirre Maya": [
-    {"e":"2024-central-america-wcq"}
+    {"e":"2024-central-america-wcq"},
+    {"e":"2026-central-america-wcq"}
   ],
   "Valeria Elena Aguilar": [
     {"e":"2024-central-america-wcq"}
@@ -584,18 +584,11 @@
   "Paulina Azoños Matheu": [
     {"e":"2024-ycs-guadalajara-mexico"}
   ],
-  "Connor Patrick OGorman": [
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-02-ycs-orlando"}
-  ],
   "Miguel Patrick Smith": [
     {"e":"2024-ycs-indianapolis"},
     {"e":"2025-02-ycs-orlando"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
-  ],
-  "Lucas De Castro Leite": [
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
   ],
   "Leandro dos Santos da Silva": [
     {"e":"2024-ycs-rio-de-janeiro-brazil"}
@@ -643,9 +636,6 @@
   "Jose Daniel Trejo Nava": [
     {"e":"2026-central-america-wcq"}
   ],
-  "Cesar Aguirre maya": [
-    {"e":"2026-central-america-wcq"}
-  ],
   "Brandon Mahkai Sevilla": [
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
@@ -665,31 +655,46 @@
   "Kevin Leo Hinostroza Munoz": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Rafael Soler Jr": {
+    "as": "Rafael Soler Jr."
+  },
+  "Connor Patrick O’Gorman": {
+    "as": "Connor Patrick OGorman"
+  },
+  "Cristian Angel Espinosa Lomax": {
+    "as": "Cristian Angel Espinosa-Lomax"
+  },
+  "Lucas de Castro Leite": {
+    "as": "Lucas De Castro Leite"
+  },
+  "Cesar Aguirre maya": {
+    "as": "Cesar Aguirre Maya"
+  },
   "Fabio S.": {
     "as": "Fabio Henrique Andrade Silva"
   },
   "Caique F.": {
     "as": "Caique Souza Ferreira"
   },
-  "Justin S.": {
-    "as": "Justin Andrew Singh"
-  },
-  "Daniel P.": {
-    "as": "Daniel Palacios"
+  "Russell C.": {
+    "as": "Russell Foster Chizek"
   },
   "Evan B.": {
     "as": "Evan Matthew Burlaga"
   },
-  "Russell C.": {
-    "as": "Russell Foster Chizek"
-  },
   "Bradd C.": {
     "as": "Bradd Richard Cyr"
   },
-  "Alan D.": {
-    "as": "Alan Evan Dale"
+  "Daniel P.": {
+    "as": "Daniel Palacios"
+  },
+  "Justin S.": {
+    "as": "Justin Andrew Singh"
   },
   "Jacob S.": {
     "as": "Jacob Douglas Selle"
+  },
+  "Alan D.": {
+    "as": "Alan Evan Dale"
   }
 }

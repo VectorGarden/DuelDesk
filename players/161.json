@@ -326,12 +326,22 @@
   "Anderson IL Laureano Matos": [
     {"e":"2020-team-ycs-las-vegas"}
   ],
-  "Jacob St-Pierre": [
+  "Jacob St. Pierre": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
-    {"e":"2022-ycs-niagara-falls"}
+    {"e":"2022-ycs-niagara-falls"},
+    {"e":"2023-ycs-vancouver"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Genesys"}
   ],
-  "J’Vaughn Tyrie Penn": [
-    {"e":"2022-02-north-america-remote-duel-ycs"}
+  "Jvaughn Tyrie Penn": [
+    {"e":"2022-02-north-america-remote-duel-ycs"},
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-north-america-wcq"}
   ],
   "Niegel G. Johnson": [
     {"e":"2022-january-remote-duel-ycs"}
@@ -362,13 +372,6 @@
   "Kevin Francis Brown": [
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
-  "Jvaughn Tyrie Penn": [
-    {"e":"2023-05-ycs-philadelphia"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2025-north-america-wcq"}
   ],
   "Davelle Zachariah Smith": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -419,9 +422,6 @@
   "Carlos Gabriel Rodenas Munoz": [
     {"e":"2023-ycs-santiago-chile"}
   ],
-  "Jacob St Pierre": [
-    {"e":"2023-ycs-vancouver"}
-  ],
   "Hunter Jacob McDonald": [
     {"e":"2024-08-ycs-sacramento"},
     {"e":"2024-11-north-america-remote-duel-ycs"},
@@ -469,12 +469,6 @@
     {"e":"2024-north-america-wcq"},
     {"e":"2025-north-america-wcq"}
   ],
-  "Jacob St. Pierre": [
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Genesys"}
-  ],
   "Emmanuel Nicolas Padilla Lopez": [
     {"e":"2024-ycs-guadalajara-mexico"}
   ],
@@ -503,7 +497,7 @@
   "2 Doods": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
-  "B.R.B": [
+  "B.R.B.": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Our Wincon is Luck": [
@@ -575,6 +569,18 @@
   "Victor Sanchez Torres": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Jacob St-Pierre": {
+    "as": "Jacob St. Pierre"
+  },
+  "Jacob St Pierre": {
+    "as": "Jacob St. Pierre"
+  },
+  "J’Vaughn Tyrie Penn": {
+    "as": "Jvaughn Tyrie Penn"
+  },
+  "B.R.B": {
+    "as": "B.R.B."
+  },
   "Dawson G.": {
     "as": "Dawson Maxwell Graves"
   },

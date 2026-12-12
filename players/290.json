@@ -278,8 +278,11 @@
     {"e":"2018-ycs-atlanta"},
     {"e":"2025-02-ycs-orlando"}
   ],
-  "Jason lynn Davis": [
-    {"e":"2018-ycs-memphis"}
+  "Jason Lynn Davis": [
+    {"e":"2018-ycs-memphis"},
+    {"e":"2019-03-atlanta-ga"},
+    {"e":"2019-ycs-chicago"},
+    {"e":"2019-ycs-knoxville"}
   ],
   "Justin David Brinton": [
     {"e":"2018-ycs-salt-lake-city"}
@@ -296,11 +299,6 @@
   ],
   "Jonathan David FL West": [
     {"e":"2019-03-atlanta-ga"}
-  ],
-  "Jason Lynn Davis": [
-    {"e":"2019-03-atlanta-ga"},
-    {"e":"2019-ycs-chicago"},
-    {"e":"2019-ycs-knoxville"}
   ],
   "John Andrew Hurst": [
     {"e":"2019-03-atlanta-ga"}
@@ -509,9 +507,6 @@
   "John Vincent Roca Jr.": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
-  "Jr. Gary David Thomas": [
-    {"e":"2026-ycs-orlando","f":"Genesys"}
-  ],
   "Jr., Gary David Thomas": [
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
@@ -521,6 +516,12 @@
   "Finn Rory Bakewell": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"United Kingdom"}
   ],
+  "Jason lynn Davis": {
+    "as": "Jason Lynn Davis"
+  },
+  "Jr. Gary David Thomas": {
+    "as": "Jr., Gary David Thomas"
+  },
   "Lenin S.": {
     "as": "Lenin Pessoto Santana"
   },

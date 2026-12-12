@@ -406,10 +406,12 @@
   "Joel Jardon Celis": [
     {"e":"2023-team-ycs-mexico-city"}
   ],
-  "Manuel Reyes de la Cruz": [
+  "Manuel Reyes De La Cruz": [
     {"e":"2023-team-ycs-mexico-city"},
     {"e":"2024-central-america-wcq"},
-    {"e":"2025-ycs-mexico-city-mexico"}
+    {"e":"2025-ycs-mexico-city-mexico"},
+    {"e":"2026-02-300th-na"},
+    {"e":"2026-central-america-wcq"}
   ],
   "Raul Zacarias Errasquin": [
     {"e":"2023-team-ycs-mexico-city"}
@@ -511,10 +513,6 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
-  "Manuel Reyes De La Cruz": [
-    {"e":"2026-02-300th-na"},
-    {"e":"2026-central-america-wcq"}
-  ],
   "Jorge Adrian Rivas Lareto": [
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
@@ -539,14 +537,17 @@
   "Daniel Hernandez Rodriguez": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Manuel Reyes de la Cruz": {
+    "as": "Manuel Reyes De La Cruz"
+  },
   "Benjamin C.": {
     "as": "Benjamin Ho Chau"
   },
-  "Kevin W.": {
-    "as": "Kevin Wu"
-  },
   "Joseph D.": {
     "as": "Joseph Francis Dietrich"
+  },
+  "Kevin W.": {
+    "as": "Kevin Wu"
   },
   "Kyle L.": {
     "as": "Kyle Robert Lo"

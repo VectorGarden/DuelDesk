@@ -195,13 +195,14 @@
   "Jake Seifert": [
     {"e":"201711-san-diego-ca"}
   ],
-  "Michaelviet H Ngo": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
+  "Michael Viet H. Ngo": [
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"na-ygoc-2022"}
   ],
   "Ivar Christopher Schultz": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
-  ],
-  "Michaelviet H. Ngo": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
   "Rene Rodriguez Hernandez": [
@@ -300,6 +301,7 @@
   "Luis Ramon Lopez Medina": [
     {"e":"2019-ycs-guadalajara"},
     {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2023-central-america-wcq"},
     {"e":"2024-ycs-guadalajara-mexico"},
     {"e":"2025-ycs-mexico-city-mexico"}
@@ -349,9 +351,6 @@
   ],
   "Gabriel De Medeiros Jacques": [
     {"e":"2022-latin-america-remote-duel-ycs"}
-  ],
-  "Luis ramon Lopez medina": [
-    {"e":"2022-ycs-guadalajara-mexico"}
   ],
   "Edgardo Rocha Ugalde": [
     {"e":"2022-ycs-guadalajara-mexico"}
@@ -410,12 +409,6 @@
   ],
   "James Roberts Stephens": [
     {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Michael Viet H. Ngo": [
-    {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"na-ygoc-2022"}
   ],
   "Remy Joseph McGrath": [
     {"e":"2023-north-america-wcq"},
@@ -575,13 +568,22 @@
   "Israel Tonatiuh Flores Hernandez": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
+  "Michaelviet H Ngo": {
+    "as": "Michael Viet H. Ngo"
+  },
+  "Michaelviet H. Ngo": {
+    "as": "Michael Viet H. Ngo"
+  },
+  "Luis ramon Lopez medina": {
+    "as": "Luis Ramon Lopez Medina"
+  },
+  "Zhen L.": {
+    "as": "Zhen Hao Lee"
+  },
   "Rennard W.": {
     "as": "Rennard Renfred Whitehead"
   },
   "Tristan F.": {
     "as": "Tristan Aric Franz"
-  },
-  "Zhen L.": {
-    "as": "Zhen Hao Lee"
   }
 }

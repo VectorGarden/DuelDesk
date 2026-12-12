@@ -45,8 +45,11 @@
     {"e":"2014-ycs-philadelphia-pa"},
     {"e":"2015-ycs-chicago"}
   ],
-  "Patricio Andres ToroValenzuela": [
-    {"e":"2013-south-american-wcq-championships"}
+  "Patricio Andres Toro Valenzuela": [
+    {"e":"2013-south-american-wcq-championships"},
+    {"e":"2015-south-american-wcq","cut":"Top 64"},
+    {"e":"201603-santiago-chile"},
+    {"e":"2023-ycs-santiago-chile"}
   ],
   "Yang Yang": [
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"}
@@ -166,11 +169,6 @@
   ],
   "Dustin Robert Olson": [
     {"e":"2015-north-american-wcq"}
-  ],
-  "Patricio Andres Toro Valenzuela": [
-    {"e":"2015-south-american-wcq","cut":"Top 64"},
-    {"e":"201603-santiago-chile"},
-    {"e":"2023-ycs-santiago-chile"}
   ],
   "Deven James Aman": [
     {"e":"2015-ycs-chicago"},
@@ -637,6 +635,9 @@
   "Chris Mattiske": [
     {"e":"yu-gi-oh-world-championship-2013"}
   ],
+  "Patricio Andres ToroValenzuela": {
+    "as": "Patricio Andres Toro Valenzuela"
+  },
   "Oliver D.": {
     "as": "Oliver Wallace Desmond"
   },
@@ -646,13 +647,13 @@
   "Haoran G.": {
     "as": "Haoran Gan"
   },
-  "Roy N.": {
-    "as": "Roy Quoc To Nguyen"
-  },
   "William Z.": {
     "as": "William Ziyun Zhou"
   },
   "Francis A.": {
     "as": "Francis Jose London Aguinaldo"
+  },
+  "Roy N.": {
+    "as": "Roy Quoc To Nguyen"
   }
 }

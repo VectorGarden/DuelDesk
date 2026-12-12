@@ -112,8 +112,10 @@
     {"e":"2016-north-american-wcq"},
     {"e":"2017-ycs-dallas"}
   ],
-  "Antonio De Jesus Yeh Magana": [
-    {"e":"2015-central-american-wcq"}
+  "Antonio de Jesus Yeh Magana": [
+    {"e":"2015-central-american-wcq"},
+    {"e":"2024-10-cancun-mexico"},
+    {"e":"2025-ycs-merida-mexico"}
   ],
   "Willy Silva Jr.": [
     {"e":"2015-north-american-wcq"},
@@ -298,7 +300,10 @@
     {"e":"2024-south-america-wcq","cut":"Top 32"},
     {"e":"2024-team-ycs-santiago-chile","cut":"Top 16"},
     {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2025-12-rdycs-na"},
     {"e":"2025-south-america-wcq"},
+    {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024","cut":"Top 16"}
   ],
   "Tanner James Franklin": [
@@ -472,10 +477,6 @@
   "Hao Wen": [
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "Antonio de Jesus Yeh Magana": [
-    {"e":"2024-10-cancun-mexico"},
-    {"e":"2025-ycs-merida-mexico"}
-  ],
   "Nicholas Timothy Perrin": [
     {"e":"2024-north-america-wcq"},
     {"e":"2025-north-america-wcq"},
@@ -521,11 +522,6 @@
   "Antonio De Jesus Martinez": [
     {"e":"2025-10-ycs-anaheim"}
   ],
-  "Johan De Castilho Hallack": [
-    {"e":"2025-12-rdycs-na"},
-    {"e":"2025-ycs-sao-paulo-brazil"},
-    {"e":"remote-duel-ycs-february-2025"}
-  ],
   "Alejandro Jose Porras Villegas": [
     {"e":"2025-central-america-wcq"}
   ],
@@ -566,14 +562,20 @@
   "Matt Charles Spitzer": [
     {"e":"na-ygoc-2022"}
   ],
+  "Antonio De Jesus Yeh Magana": {
+    "as": "Antonio de Jesus Yeh Magana"
+  },
+  "Johan De Castilho Hallack": {
+    "as": "Johan de Castilho Hallack"
+  },
   "Antwann McCall": {
     "as": "Antwann T. McCall"
   },
-  "Jaden M.": {
-    "as": "Jaden M. Malek"
-  },
   "Jacob C.": {
     "as": "Jacob Daniel Clements"
+  },
+  "Jaden M.": {
+    "as": "Jaden M. Malek"
   },
   "Kelii A.": {
     "as": "Kelii Kamau Agee"

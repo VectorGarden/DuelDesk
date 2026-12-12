@@ -47,11 +47,18 @@
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-ycs-richmond"}
   ],
-  "Hong-Huy Tran-Vuong": [
+  "Hong Huy Tran Vuong": [
     {"e":"2014-north-american-wcq"},
     {"e":"2014-ycs-toronto"},
     {"e":"2015-north-american-wcq"},
-    {"e":"2017-ycs-toronto"}
+    {"e":"2017-ycs-toronto"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2023-ycs-vancouver"},
+    {"e":"2024-10-ycs-niagara-falls"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Gavin Elijah Vannoorden Scott-Miller": [
     {"e":"2014-north-american-wcq"}
@@ -296,9 +303,6 @@
   "Andres Pasten Guadarrama": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
   ],
-  "francisco e gonzalez": [
-    {"e":"2018-11-sao-paulo-brazil"}
-  ],
   "Francisco E Gonzalez": [
     {"e":"2018-11-sao-paulo-brazil"}
   ],
@@ -529,24 +533,16 @@
   "Daniel Belio Nieto": [
     {"e":"2023-team-ycs-mexico-city"}
   ],
-  "Ricardo Lisboa da Cruz": [
+  "Ricardo Lisboa Da Cruz": [
     {"e":"2023-team-ycs-sao-paulo"},
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2025-ycs-sao-paulo-brazil"}
   ],
   "Bruno S.": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
   "Os Sinistros são de Bel": [
     {"e":"2023-team-ycs-sao-paulo"}
-  ],
-  "Hong Huy Tran Vuong": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2023-ycs-vancouver"},
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Juan Pablo Vargas Garcia": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"}
@@ -649,9 +645,6 @@
   "Fernando Navarro Tesillo": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
-  "Ricardo Lisboa Da Cruz": [
-    {"e":"2025-ycs-sao-paulo-brazil"}
-  ],
   "Zachary Brian Sullivan": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
@@ -673,6 +666,15 @@
   "Kristopher Kyle Ivan Blay": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Hong-Huy Tran-Vuong": {
+    "as": "Hong Huy Tran Vuong"
+  },
+  "francisco e gonzalez": {
+    "as": "Francisco E Gonzalez"
+  },
+  "Ricardo Lisboa da Cruz": {
+    "as": "Ricardo Lisboa Da Cruz"
+  },
   "Simon Trottier-Lacasse": {
     "as": "Simon T. Trottier-Lacasse"
   },

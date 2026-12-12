@@ -329,13 +329,21 @@
     {"e":"2019-03-atlanta-ga"},
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Felix Girard-Boily": [
+  "Felix Girard Boily": [
     {"e":"2019-north-america-wcq"},
     {"e":"2022-02-north-america-remote-duel-ycs"},
     {"e":"2022-january-remote-duel-ycs"},
     {"e":"2022-remote-duel-ycs-north-america"},
     {"e":"2022-ycs-niagara-falls"},
     {"e":"2023-north-america-remote-duel-ycs"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-10-ycs-niagara-falls"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"na-ygoc-2022"}
   ],
   "Luis Alberto Paico Mori": [
@@ -426,16 +434,6 @@
   "Luis Nicolas Zaragoza": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Felix Girard Boily": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Genesys"}
-  ],
   "Dominique Deshawn White": [
     {"e":"2023-north-america-wcq"},
     {"e":"2025-02-ycs-orlando"},
@@ -444,7 +442,7 @@
   "Steve Jeremy Nihei": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
-  "Montreal’s finesse": [
+  "Montreals Finesse": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
   "Luis Fidel Mena Ortiz": [
@@ -574,6 +572,15 @@
   "Luis Francisco Garcia Leon": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Felix Girard-Boily": {
+    "as": "Felix Girard Boily"
+  },
+  "Montreal?s finesse": {
+    "as": "Montreals Finesse"
+  },
+  "Montreal’s finesse": {
+    "as": "Montreals Finesse"
+  },
   "Randy Canepa": {
     "as": "Randy F Canepa"
   },

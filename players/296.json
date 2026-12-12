@@ -133,7 +133,8 @@
     {"e":"2026-central-america-wcq"}
   ],
   "Jordan Chi-yung Woo": [
-    {"e":"2014-ycs-toronto"}
+    {"e":"2014-ycs-toronto"},
+    {"e":"2016-ycs-toronto"}
   ],
   "Peyton Kyle Grewell": [
     {"e":"2015-150th-ycs-in-columbus"},
@@ -259,9 +260,6 @@
   ],
   "Brandon W Prettyman": [
     {"e":"2016-ycs-minneapolis"}
-  ],
-  "Jordan Chi-Yung Woo": [
-    {"e":"2016-ycs-toronto"}
   ],
   "Christopher Ace Pacheco": [
     {"e":"201611-anaheim-ca"}
@@ -666,8 +664,8 @@
   "Siri Antonio Pineda Jaramillo": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Peter C.": {
-    "as": "Peter Man Chun Chung"
+  "Jordan Chi-Yung Woo": {
+    "as": "Jordan Chi-yung Woo"
   },
   "Carson C.": {
     "as": "Carson Joseph Cichocki"
@@ -675,10 +673,13 @@
   "Marko K.": {
     "as": "Marko Kovacevic"
   },
-  "Yiming H.": {
-    "as": "Yiming Huang"
+  "Peter C.": {
+    "as": "Peter Man Chun Chung"
   },
   "Belle N.": {
     "as": "Belle Song Nguyen"
+  },
+  "Yiming H.": {
+    "as": "Yiming Huang"
   }
 }

@@ -356,6 +356,7 @@
   ],
   "Kevin Alexis Fonseca Sabogal": [
     {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2022-ycs-bogota-colombia"},
     {"e":"2023-250th-ycs-in-bogota-colombia"},
     {"e":"2024-ycs-medellin-colombia"}
   ],
@@ -384,9 +385,6 @@
   ],
   "Xavier Valencia": [
     {"e":"2022-team-ycs-quito"}
-  ],
-  "kevin Alexis Fonseca Sabogal": [
-    {"e":"2022-ycs-bogota-colombia"}
   ],
   "Christian": [
     {"e":"2022-ycs-charlotte"}
@@ -596,6 +594,9 @@
   "Leonardo Victor Andrade Donato": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
+  "kevin Alexis Fonseca Sabogal": {
+    "as": "Kevin Alexis Fonseca Sabogal"
+  },
   "Huawa X.": {
     "as": "Huawa Xiong"
   }

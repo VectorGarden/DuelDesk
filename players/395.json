@@ -147,8 +147,9 @@
   "Brandon Dennis Williams": [
     {"e":"201611-anaheim-ca"}
   ],
-  "Hung-Yi Yuan": [
-    {"e":"201611-anaheim-ca"}
+  "Hung Yi Yuan": [
+    {"e":"201611-anaheim-ca"},
+    {"e":"2018-11-sao-paulo-brazil"}
   ],
   "Pedro Merino Jimenez": [
     {"e":"201611-anaheim-ca"}
@@ -200,9 +201,6 @@
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Trace Anthony Robert Hendrix": [
-    {"e":"2018-11-sao-paulo-brazil"}
-  ],
-  "Hung Yi Yuan": [
     {"e":"2018-11-sao-paulo-brazil"}
   ],
   "Gonzalo Magallon Lopez": [
@@ -312,9 +310,6 @@
   "Andrew Casey Stanley": [
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2025-12-rdycs-na"}
-  ],
-  "Team Imperium B Sangan Fiends: Vences Brito": [
-    {"e":"2020-team-ycs-las-vegas"}
   ],
   "Andres Alberto NV Rosas Campillo": [
     {"e":"2020-team-ycs-las-vegas"}
@@ -597,10 +592,16 @@
   "Edward Benny Soto Aybar": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Hector O.": {
-    "as": "Hector Josue Orellana"
+  "Hung-Yi Yuan": {
+    "as": "Hung Yi Yuan"
+  },
+  "Team Imperium B Sangan Fiends: Vences Brito": {
+    "as": "Team Imperium B Sangan Fiends”: Vences Brito"
   },
   "Andy G.": {
     "as": "Andy July Garcia"
+  },
+  "Hector O.": {
+    "as": "Hector Josue Orellana"
   }
 }

@@ -252,6 +252,8 @@
   ],
   "Felipe De Jesus Tadeo Benitez Retana": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2019-ycs-guadalajara"},
+    {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-genesys-championship","f":"Genesys"}
   ],
@@ -332,10 +334,6 @@
   ],
   "Santiago Emmanuel Bernal Guzman": [
     {"e":"2019-ycs-guadalajara"}
-  ],
-  "Felipe de Jesus Tadeo Benitez Retana": [
-    {"e":"2019-ycs-guadalajara"},
-    {"e":"2022-ycs-guadalajara-mexico"}
   ],
   "Sherwood Eric Stevenson Mendis": [
     {"e":"2019-ycs-niagara-falls"},
@@ -608,11 +606,11 @@
   "Luciano Jovany Javier Guerrero Cabello": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
+  "Felipe de Jesus Tadeo Benitez Retana": {
+    "as": "Felipe De Jesus Tadeo Benitez Retana"
+  },
   "Raul E.": {
     "as": "Raul Barbosa Eluan"
-  },
-  "Emmanuel A.": {
-    "as": "Emmanuel Lulseged Abate"
   },
   "Kevin K.": {
     "as": "Kevin H. Kim"
@@ -620,10 +618,13 @@
   "Colton A.": {
     "as": "Colton Blane Anderson"
   },
-  "Tyler D.": {
-    "as": "Tyler Austin Desotel"
+  "Emmanuel A.": {
+    "as": "Emmanuel Lulseged Abate"
   },
   "Curtis T.": {
     "as": "Curtis Dean Trammell"
+  },
+  "Tyler D.": {
+    "as": "Tyler Austin Desotel"
   }
 }

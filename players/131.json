@@ -354,9 +354,12 @@
     {"e":"2022-ycs-niagara-falls"},
     {"e":"2024-10-ycs-niagara-falls"}
   ],
-  "Vinicius dos Santos Fernandes": [
+  "Vinicius Dos Santos Fernandes": [
     {"e":"2022-ycs-rio-de-janeiro"},
-    {"e":"2023-team-ycs-sao-paulo"}
+    {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-south-america-wcq"}
   ],
   "Pedro Antonio Vieira": [
     {"e":"2022-ycs-rio-de-janeiro","cut":"Top 32","deck":"Mathmech"}
@@ -531,11 +534,6 @@
     {"e":"2025-south-america-wcq"},
     {"e":"remote-duel-ycs-january-2024"}
   ],
-  "Vinicius Dos Santos Fernandes": [
-    {"e":"2025-ycs-sao-paulo-brazil"},
-    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-south-america-wcq"}
-  ],
   "Riley Thomas Polacik": [
     {"e":"2025-ycs-vancouver"}
   ],
@@ -573,6 +571,9 @@
   "Rishi Nishant Doodhnath Tripathi": [
     {"e":"wcq-2016-mexico","cut":"Top 32"}
   ],
+  "Vinicius dos Santos Fernandes": {
+    "as": "Vinicius Dos Santos Fernandes"
+  },
   "Brandon W.": {
     "as": "Brandon Michael Wold"
   },

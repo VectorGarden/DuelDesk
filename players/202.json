@@ -328,7 +328,8 @@
     {"e":"2023-team-ycs-sao-paulo"},
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2025-ycs-sao-paulo-brazil"},
-    {"e":"2026-south-america-wcq"}
+    {"e":"2026-south-america-wcq"},
+    {"e":"remote-duel-ycs-february-2025"}
   ],
   "Corey Daniel Porter": [
     {"e":"2022-ycs-charlotte"},
@@ -547,9 +548,9 @@
   "Kaleb Austin Morgan": [
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
-  "Victor Castro Nacif De Faria": [
-    {"e":"remote-duel-ycs-february-2025"}
-  ],
+  "Victor Castro Nacif De Faria": {
+    "as": "Victor Castro Nacif de Faria"
+  },
   "Jose L.": {
     "as": "Jose Antonio Lopes"
   },

@@ -292,7 +292,10 @@
     {"e":"2019-ycs-pasadena"},
     {"e":"2019-ycs-portland"},
     {"e":"2022-11-ycs-pasadena"},
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2026-04-team-ycs-las-vegas","deck":"Mitsurugi"}
   ],
   "David Gregory Corbin": [
     {"e":"2019-ycs-chicago"},
@@ -436,11 +439,6 @@
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "Jordan Sans Miles Ochoa": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2026-04-team-ycs-las-vegas","deck":"Mitsurugi"}
-  ],
   "Luke Edward Morman": [
     {"e":"2024-08-ycs-sacramento"},
     {"e":"2025-10-ycs-anaheim"}
@@ -566,6 +564,9 @@
   "Dunnie Matthews Bernedo Rios": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Jordan Sans Miles Ochoa": {
+    "as": "Jordan Sans Miles-Ochoa"
+  },
   "Martin P.": {
     "as": "Martin Ivan Perez"
   },

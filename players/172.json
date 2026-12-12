@@ -373,8 +373,9 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
-  "Benjamin Malartre-Bureau": [
-    {"e":"2022-ycs-niagara-falls"}
+  "Benjamin Malartre Bureau": [
+    {"e":"2022-ycs-niagara-falls"},
+    {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Kong Hui Chen": [
     {"e":"202205-ycs-hartford-ct"},
@@ -401,8 +402,9 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Recner Alvarado Lugardo Jr": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
+  "Recner Alvarado Lugardo Jr.": [
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2025-10-ycs-anaheim"}
   ],
   "Daniel De Meza Gutierrez": [
     {"e":"2023-250th-ycs-in-los-angeles"},
@@ -458,8 +460,9 @@
   "Elizabeth Lucielle Agni": [
     {"e":"2024-11-north-america-remote-duel-ycs"}
   ],
-  "YUKI TAKAO": [
-    {"e":"2024-12-ycs-anaheim"}
+  "Yuki Takao": [
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-10-ycs-anaheim"}
   ],
   "Daniel Jay Shultz": [
     {"e":"2024-12-ycs-anaheim"}
@@ -538,12 +541,6 @@
   "Nail Husidic": [
     {"e":"2025-05-ycs-providence"}
   ],
-  "Recner Alvarado Lugardo Jr.": [
-    {"e":"2025-10-ycs-anaheim"}
-  ],
-  "Yuki Takao": [
-    {"e":"2025-10-ycs-anaheim"}
-  ],
   "Timothy Quang Le Van": [
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-ycs-houston","f":"Advanced"}
@@ -580,9 +577,6 @@
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Red Dragon Archfiend"},
     {"e":"2026-05-ycs-columbus","f":"Genesys"}
   ],
-  "Benjamin Malartre Bureau": [
-    {"e":"2026-08-quebec","f":"Advanced"}
-  ],
   "Joseph Balea": [
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
@@ -598,6 +592,15 @@
   "Chimera-tech": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
+  "Benjamin Malartre-Bureau": {
+    "as": "Benjamin Malartre Bureau"
+  },
+  "Recner Alvarado Lugardo Jr": {
+    "as": "Recner Alvarado Lugardo Jr."
+  },
+  "YUKI TAKAO": {
+    "as": "Yuki Takao"
+  },
   "Vinicius V.": {
     "as": "Vinicius Gabriel Santos Vidal"
   },

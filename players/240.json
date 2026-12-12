@@ -510,7 +510,7 @@
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
-  "DEMOLITION BOYS": [
+  "Demolition Boys": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
   "Gabriel Eduardo Pineda Hernandez": [
@@ -528,13 +528,16 @@
   "Jose Daniel Ixquiactap Tuc": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
-  "Kyle A.": {
-    "as": "Kyle Jacob Belmonte Abellada"
+  "DEMOLITION BOYS": {
+    "as": "Demolition Boys"
   },
   "Derek F.": {
     "as": "Derek DeAndre Freeman"
   },
   "Peyton B.": {
     "as": "Peyton Matthew Brown"
+  },
+  "Kyle A.": {
+    "as": "Kyle Jacob Belmonte Abellada"
   }
 }

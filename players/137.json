@@ -140,7 +140,9 @@
     {"e":"2018-ycs-secaucus"},
     {"e":"2019-north-america-wcq"},
     {"e":"202205-ycs-hartford-ct"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2024-ycs-indianapolis"}
   ],
   "Nathan Jonael Denning": [
     {"e":"2017-ycs-dallas"}
@@ -415,10 +417,6 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
-  "John Albert Alcantara Collazo": [
-    {"e":"2023-ycs-richmond"},
-    {"e":"2024-ycs-indianapolis"}
-  ],
   "Aaron Duval Aguilar Checa": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"},
     {"e":"2026-team-ycs-la-paz-bolivia"}
@@ -502,5 +500,11 @@
   ],
   "Julio Adolfo Rodas Vasquez": [
     {"e":"2026-ycs-guatemala-city-guatemala"}
-  ]
+  ],
+  "John Albert Alcantara Collazo": {
+    "as": "John Albert Alcantara-Collazo"
+  },
+  "Charlies Angels": {
+    "as": "Charlie’s Angels"
+  }
 }

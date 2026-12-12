@@ -350,7 +350,8 @@
   ],
   "Ivan de Jesus Garcia Reyes": [
     {"e":"2022-ycs-guadalajara-mexico"},
-    {"e":"2024-ycs-guadalajara-mexico"}
+    {"e":"2024-ycs-guadalajara-mexico"},
+    {"e":"2026-02-300th-na"}
   ],
   "Luke Jacob Scheidegger": [
     {"e":"2022-ycs-minneapolis"}
@@ -516,9 +517,6 @@
   "Ivan Perez Sanchez": [
     {"e":"2026-02-300th-na","f":"Genesys"}
   ],
-  "Ivan De Jesus Garcia Reyes": [
-    {"e":"2026-02-300th-na"}
-  ],
   "Pierce Allen Jones": [
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
@@ -535,11 +533,14 @@
   "Ryan Charles Krueger": [
     {"e":"na-ygoc-2022"}
   ],
-  "Johnathan L.": {
-    "as": "Johnathan Van Luu"
+  "Ivan De Jesus Garcia Reyes": {
+    "as": "Ivan de Jesus Garcia Reyes"
   },
   "Taylor S.": {
     "as": "Taylor Justin Sager"
+  },
+  "Johnathan L.": {
+    "as": "Johnathan Van Luu"
   },
   "Herman H.": {
     "as": "Herman Hans Hansson"

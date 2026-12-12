@@ -252,7 +252,13 @@
     {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-north-america-remote-duel-ycs"},
-    {"e":"2024-ycs-guadalajara-mexico"}
+    {"e":"2023-ycs-richmond"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-08-ycs-sacramento"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2024-ycs-guadalajara-mexico"},
+    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Colin Matthew Phillips": [
     {"e":"2018-ycs-memphis"},
@@ -344,8 +350,15 @@
   "David Michael Olavarria": [
     {"e":"2023-05-ycs-philadelphia"}
   ],
-  "Raul Luis Velez-Ferrer": [
-    {"e":"2023-05-ycs-philadelphia"}
+  "Raul Luis Velez Ferrer": [
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Juan Camilo Fernandez Marin": [
     {"e":"2023-250th-ycs-in-bogota-colombia"},
@@ -367,15 +380,6 @@
     {"e":"2023-north-america-wcq"},
     {"e":"2024-north-america-wcq"},
     {"e":"2025-10-ycs-anaheim"}
-  ],
-  "Raul Luis Velez Ferrer": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-richmond"},
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Tri Tai Nguyen": [
     {"e":"2023-team-ycs-las-vegas","cut":"Top 16"}
@@ -400,14 +404,6 @@
   ],
   "Nicholas William Spagnola": [
     {"e":"2023-ycs-indianapolis"}
-  ],
-  "Fernando Zarinana Padilla Jr.": [
-    {"e":"2023-ycs-richmond"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-08-ycs-sacramento"},
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Brandon Wesley Davoren Ali": [
     {"e":"2023-ycs-richmond"},
@@ -526,6 +522,12 @@
   "Dante Herson Arbildo Tafur": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Fernando Zarinana Padilla Jr.": {
+    "as": "Fernando Zarinana-Padilla Jr."
+  },
+  "Raul Luis Velez-Ferrer": {
+    "as": "Raul Luis Velez Ferrer"
+  },
   "Justin T.": {
     "as": "Justin Anthony Thomas"
   },

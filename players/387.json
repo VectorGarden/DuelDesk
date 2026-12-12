@@ -88,6 +88,7 @@
   "Carl Edouard Manigat": [
     {"e":"2014-north-american-wcq"},
     {"e":"2015-150th-ycs-in-columbus"},
+    {"e":"2015-north-american-wcq"},
     {"e":"2015-ycs-charleston"},
     {"e":"2015-ycs-chicago"},
     {"e":"2016-ycs-minneapolis","cut":"Top 32"},
@@ -135,9 +136,6 @@
   "Omar Sebastian Gaspar": [
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2019-ycs-chicago"}
-  ],
-  "Carl-Edouard Manigat": [
-    {"e":"2015-north-american-wcq"}
   ],
   "Miguel Jose Valencia": [
     {"e":"2015-ycs-chicago"}
@@ -533,8 +531,8 @@
   "Diego Alessandro Aguirre Barreño": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Chris N.": {
-    "as": "Chris Chi Tsun Ng"
+  "Carl-Edouard Manigat": {
+    "as": "Carl Edouard Manigat"
   },
   "Junior C.": {
     "as": "Junior J. Chala"
@@ -542,11 +540,11 @@
   "Hamzeh S.": {
     "as": "Hamzeh Hassan Salti"
   },
-  "Skyla M.": {
-    "as": "Skyla Wayne Miller"
-  },
   "Ryne H.": {
     "as": "Ryne Michael Macari Hanson"
+  },
+  "Skyla M.": {
+    "as": "Skyla Wayne Miller"
   },
   "Warner M.": {
     "as": "Warner Ottoneil Morales"

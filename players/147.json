@@ -248,7 +248,9 @@
     {"e":"2019-ycs-pasadena"},
     {"e":"2019-ycs-portland"},
     {"e":"202205-ycs-hartford-ct"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-ycs-indianapolis"}
   ],
   "Jorge Eduardo Alfaro Barrera": [
     {"e":"2019-team-ycs-lima-peru"}
@@ -379,10 +381,6 @@
   ],
   "Carlos Mauricio Sedano Arenas": [
     {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Hugo Sebastian Rivas Lanche": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-ycs-indianapolis"}
   ],
   "Robert Richard Van Buren III": [
     {"e":"2023-north-america-wcq"},
@@ -618,11 +616,14 @@
   "Seigo Enokizono": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
-  "Blake T.": {
-    "as": "Blake Austin Taylor"
+  "Hugo Sebastian Rivas Lanche": {
+    "as": "Hugo Sebastian Rivas-Lanche"
   },
   "Dablessin W.": {
     "as": "Dablessin Jaquise Wilson"
+  },
+  "Blake T.": {
+    "as": "Blake Austin Taylor"
   },
   "William E.": {
     "as": "William Joseph Melgoza Espinosa"

@@ -69,8 +69,14 @@
     {"e":"2022-ycs-minneapolis"},
     {"e":"2023-05-ycs-philadelphia"}
   ],
-  "Santos G Baytown Garcia": [
-    {"e":"2014-ycs-dallas","cut":"Top 4"}
+  "Santos G. Baytown Garcia": [
+    {"e":"2014-ycs-dallas","cut":"Top 4"},
+    {"e":"2015-north-american-wcq"},
+    {"e":"2016-north-american-wcq"},
+    {"e":"2016-ycs-houston-texas"},
+    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia","cut":"Top 8"},
+    {"e":"2017-ycs-atlanta"},
+    {"e":"2018-north-america-wcq"}
   ],
   "Micheal Matthew Tolentino": [
     {"e":"2014-ycs-dallas"},
@@ -128,14 +134,6 @@
     {"e":"2015-central-american-wcq"},
     {"e":"2019-central-america-wcq"},
     {"e":"wcq-2016-mexico"}
-  ],
-  "Santos G. Baytown Garcia": [
-    {"e":"2015-north-american-wcq"},
-    {"e":"2016-north-american-wcq"},
-    {"e":"2016-ycs-houston-texas"},
-    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia","cut":"Top 8"},
-    {"e":"2017-ycs-atlanta"},
-    {"e":"2018-north-america-wcq"}
   ],
   "Jose Luis Zavala Hinojosa": [
     {"e":"2015-south-american-wcq"}
@@ -582,16 +580,19 @@
   "Nathan Matthew Lahman": [
     {"e":"na-ygoc-2022"}
   ],
+  "Santos G Baytown Garcia": {
+    "as": "Santos G. Baytown Garcia"
+  },
   "Salvador N.": {
     "as": "Salvador Angel September Navarro"
   },
   "Ronald B.": {
     "as": "Ronald Steven Barrows"
   },
-  "Mikel L.": {
-    "as": "Mikel DeAndre Luster"
-  },
   "Caleb B.": {
     "as": "Caleb James Becker"
+  },
+  "Mikel L.": {
+    "as": "Mikel DeAndre Luster"
   }
 }

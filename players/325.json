@@ -399,8 +399,14 @@
   "Bryan Onell Cardona Gonzalez": [
     {"e":"2023-north-america-wcq"}
   ],
-  "Jayson Fernando Sierra-Sanchez": [
-    {"e":"2023-north-america-wcq"}
+  "Jayson Fernando Sierra Sanchez": [
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Christian Marcelo Borja Barragan": [
     {"e":"2023-south-america-wcq"}
@@ -426,14 +432,6 @@
     {"e":"2023-ycs-richmond"},
     {"e":"2024-ycs-indianapolis"},
     {"e":"2024-ycs-raleigh"}
-  ],
-  "Jayson Fernando Sierra Sanchez": [
-    {"e":"2023-ycs-richmond"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
   ],
   "John C. Njoku": [
     {"e":"2023-ycs-richmond"}
@@ -560,6 +558,12 @@
   "Jean Piere Flores Hualla": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Jayson Fernando Sierra-Sanchez": {
+    "as": "Jayson Fernando Sierra Sanchez"
+  },
+  "LOS POLLOS HERMANOS": {
+    "as": "Los Pollos Hermanos"
+  },
   "Tariq M.": {
     "as": "Tariq Andrew McMaster"
   },

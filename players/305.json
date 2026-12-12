@@ -268,7 +268,8 @@
     {"e":"2026-02-300th-na"}
   ],
   "Walter Rivera Jr.": [
-    {"e":"2019-ycs-pasadena"}
+    {"e":"2019-ycs-pasadena"},
+    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Francisco Daniel January Sandoval": [
     {"e":"2019-ycs-pasadena"}
@@ -381,9 +382,6 @@
   ],
   "Gustavo Rueda Martinez": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
-  ],
-  "Walter Rivera Jr": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Uriel Maldonado Velasquez": [
     {"e":"2023-250th-ycs-in-los-angeles"}
@@ -529,5 +527,8 @@
   ],
   "Juan Carlos Sandoval Leon": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
-  ]
+  ],
+  "Walter Rivera Jr": {
+    "as": "Walter Rivera Jr."
+  }
 }

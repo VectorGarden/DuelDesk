@@ -57,7 +57,8 @@
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2017-north-american-wcq"},
     {"e":"2019-08-uds-summer-invitational-2019-indianapolis-in"},
-    {"e":"2019-ycs-chicago"}
+    {"e":"2019-ycs-chicago"},
+    {"e":"2024-ycs-indianapolis"}
   ],
   "Jose Miguel Palmeros Zavala": [
     {"e":"2015-central-american-wcq"}
@@ -101,6 +102,7 @@
   ],
   "Rory Anthony D’Alessandro": [
     {"e":"2016-north-american-wcq"},
+    {"e":"2016-ycs-providence-rhode-island"},
     {"e":"2017-north-american-wcq"},
     {"e":"2018-north-america-wcq"},
     {"e":"2018-ycs-atlanta"},
@@ -125,9 +127,6 @@
   "Kai-Uwe Ernst": [
     {"e":"2016-ycs-minneapolis"},
     {"e":"2017-ycs-denver"}
-  ],
-  "Rory Anthony D/Alessandro": [
-    {"e":"2016-ycs-providence-rhode-island"}
   ],
   "Luke Charles Yagman": [
     {"e":"2016-ycs-providence-rhode-island"},
@@ -211,8 +210,9 @@
   "Gustavo Licona Carbajal": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
   ],
-  "Jhodad Gomez de la Fuente": [
-    {"e":"2018-09-200th-ycs-mexico-city-mexico"}
+  "Jhodad Gomez De La Fuente": [
+    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Jimmy March Tran": [
     {"e":"2018-11-sao-paulo-brazil"}
@@ -419,9 +419,6 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Magistus Dracotail"}
   ],
-  "Julian Leyva Alvarado": [
-    {"e":"2024-ycs-indianapolis"}
-  ],
   "Shane Tristan Callahan": [
     {"e":"2025-02-ycs-orlando"}
   ],
@@ -462,9 +459,6 @@
     {"e":"2025-ycs-lima-peru"},
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Jhodad Gomez De La Fuente": [
-    {"e":"2025-ycs-mexico-city-mexico"}
-  ],
   "Pedro Aparicio Cortes": [
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"remote-duel-ycs-february-2025"}
@@ -500,6 +494,18 @@
   "Ginga Moriuchi": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
+  "Julian Leyva Alvarado": {
+    "as": "Julian Leyva-Alvarado"
+  },
+  "Rory Anthony D/Alessandro": {
+    "as": "Rory Anthony D’Alessandro"
+  },
+  "Jhodad Gomez de la Fuente": {
+    "as": "Jhodad Gomez De La Fuente"
+  },
+  "Cleos TCG": {
+    "as": "Cleo’s TCG"
+  },
   "Richard C.": {
     "as": "Richard Fernando Carter Cisneros"
   },

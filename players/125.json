@@ -561,7 +561,7 @@
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-ycs-vancouver"}
   ],
-  "Projectccg": [
+  "Project CCG": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
   "Benjamin Gutierrez Martinez": [
@@ -699,5 +699,8 @@
   ],
   "Ivan Roberto San Martin Barrera": [
     {"e":"remote-duel-ycs-january-2024"}
-  ]
+  ],
+  "Projectccg": {
+    "as": "Project CCG"
+  }
 }

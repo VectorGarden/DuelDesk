@@ -308,8 +308,10 @@
   "Joshua Gabel Greenwood": [
     {"e":"2018-ycs-salt-lake-city"}
   ],
-  "Saul Normando Ruiz Sr": [
-    {"e":"2018-ycs-san-jose-costa-rica"}
+  "Saul Normando Ruiz Sr.": [
+    {"e":"2018-ycs-san-jose-costa-rica"},
+    {"e":"2019-ycs-chicago"},
+    {"e":"2019-ycs-guadalajara"}
   ],
   "Aaron Fernando Ravanal Chavez": [
     {"e":"2018-ycs-santiago-chile"}
@@ -341,10 +343,6 @@
   ],
   "Joao Paulo Meza Carbo": [
     {"e":"2019-team-ycs-lima-peru"}
-  ],
-  "Saul Normando Ruiz Sr.": [
-    {"e":"2019-ycs-chicago"},
-    {"e":"2019-ycs-guadalajara"}
   ],
   "Maresh J. Escoffery": [
     {"e":"2019-ycs-chicago"}
@@ -599,10 +597,10 @@
   "Daniel Christian Vega Lazo": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Saul Normando Ruiz Sr": {
+    "as": "Saul Normando Ruiz Sr."
+  },
   "Michael Z.": {
     "as": "Michael Zhen"
-  },
-  "Tyler A.": {
-    "as": "Tyler Avery Kenji Aguirre"
   }
 }

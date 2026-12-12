@@ -55,8 +55,12 @@
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2015-ycs-chicago"}
   ],
-  "Admassu Williams – Ademe": [
-    {"e":"2015-north-american-wcq"}
+  "Admassu Williams-Ademe": [
+    {"e":"2015-north-american-wcq"},
+    {"e":"2016-north-american-wcq","cut":"Top 4","deck":"Domain Monarch"},
+    {"e":"2017-ycs-denver"},
+    {"e":"201703-uds-winter-invitational-las-vegas"},
+    {"e":"yu-gi-oh-world-championship-2016","deck":"United States","cut":"Top 8"}
   ],
   "Frank J. Melro": [
     {"e":"2015-north-american-wcq"},
@@ -77,12 +81,6 @@
   "Luis Felipe Dominguez Coria": [
     {"e":"201509-monterrey"},
     {"e":"2019-ycs-guadalajara"}
-  ],
-  "Admassu Williams-Ademe": [
-    {"e":"2016-north-american-wcq","cut":"Top 4","deck":"Domain Monarch"},
-    {"e":"2017-ycs-denver"},
-    {"e":"201703-uds-winter-invitational-las-vegas"},
-    {"e":"yu-gi-oh-world-championship-2016","deck":"United States","cut":"Top 8"}
   ],
   "Paul Leonard Elias": [
     {"e":"2016-north-american-wcq"},
@@ -463,10 +461,8 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Morgan Mcdougall": [
-    {"e":"2025-05-ycs-providence"}
-  ],
   "Morgan McDougall": [
+    {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
@@ -543,6 +539,12 @@
   "Ryohei Kobayashi": [
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Top 8","deck":"Kewl Tune"}
   ],
+  "Admassu Williams – Ademe": {
+    "as": "Admassu Williams-Ademe"
+  },
+  "Morgan Mcdougall": {
+    "as": "Morgan McDougall"
+  },
   "Jesse K.": {
     "as": "Jesse Dean Kotton"
   },

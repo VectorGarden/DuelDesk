@@ -482,13 +482,11 @@
     {"e":"2025-10-ycs-anaheim"}
   ],
   "Sebastian Jose Benites Munive": [
-    {"e":"2025-south-america-wcq"}
+    {"e":"2025-south-america-wcq"},
+    {"e":"2025-ycs-lima-peru"}
   ],
   "Daniel Alonso Lizama Cartagena": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
-  ],
-  "SEBASTIAN JOSE BENITES MUNIVE": [
-    {"e":"2025-ycs-lima-peru"}
   ],
   "Marco Kwan Ching Yeung": [
     {"e":"2025-ycs-vancouver"}
@@ -513,6 +511,9 @@
   "Henry Luis Oviol Bravo": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
+  "SEBASTIAN JOSE BENITES MUNIVE": {
+    "as": "Sebastian Jose Benites Munive"
+  },
   "Fernando O.": {
     "as": "Fernando Augusto Neves Oliveira"
   },

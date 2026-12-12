@@ -189,9 +189,15 @@
     {"e":"2016-north-american-wcq"},
     {"e":"2019-north-america-wcq"}
   ],
-  "Sebastian X’zaviar Leonard-Tucker": [
+  "Sebastian XZaviar Leonard Tucker": [
     {"e":"2016-north-american-wcq"},
-    {"e":"201711-san-diego-ca"}
+    {"e":"201711-san-diego-ca"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Edwin Alexander Portillo": [
     {"e":"2016-ycs-houston-texas"},
@@ -316,7 +322,8 @@
   "Jose de Jesus Rodriguez Lopez": [
     {"e":"2018-central-america-wcq"},
     {"e":"2019-central-america-wcq"},
-    {"e":"2019-ycs-guadalajara"}
+    {"e":"2019-ycs-guadalajara"},
+    {"e":"2026-02-300th-na"}
   ],
   "Paul Khanh Pham": [
     {"e":"2018-north-america-wcq"},
@@ -493,14 +500,6 @@
   "Mijhail Alexander Bolanos Ovando": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"}
   ],
-  "Sebastian XZaviar Leonard Tucker": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
-    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"}
-  ],
   "Erik P.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
@@ -598,9 +597,6 @@
   "Anthony Robert Whittie": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Jose De Jesus Rodriguez Lopez": [
-    {"e":"2026-02-300th-na"}
-  ],
   "Lucas Simao Carvalho Rodrigues Silva": [
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
@@ -641,6 +637,12 @@
   "Fernando Tiziano Tenorio Martinez": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Sebastian X’zaviar Leonard-Tucker": {
+    "as": "Sebastian XZaviar Leonard Tucker"
+  },
+  "Jose De Jesus Rodriguez Lopez": {
+    "as": "Jose de Jesus Rodriguez Lopez"
+  },
   "Jaden H.": {
     "as": "Jaden William Fisher Hassebrock"
   }

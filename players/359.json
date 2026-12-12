@@ -109,8 +109,11 @@
   "Brandon Michael Collins": [
     {"e":"2015-ycs-tacoma"}
   ],
-  "andres julian cruz barrera": [
-    {"e":"201504-bogota-d-c-colombia"}
+  "Andres Julian Cruz Barrera": [
+    {"e":"201504-bogota-d-c-colombia"},
+    {"e":"2022-ycs-bogota-colombia"},
+    {"e":"2023-250th-ycs-in-bogota-colombia"},
+    {"e":"2025-south-america-wcq"}
   ],
   "Kenneth Chung-Jeng Kuo": [
     {"e":"2016-north-american-wcq"},
@@ -128,7 +131,14 @@
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2022-02-north-america-remote-duel-ycs"},
     {"e":"2022-11-ycs-pasadena"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-08-ycs-sacramento","cut":"Top 8","deck":"Fiendsmith Snake-Eye"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Leonard Rodriguez": [
     {"e":"2016-ycs-houston-texas"}
@@ -413,11 +423,6 @@
   "Sebastian Romero": [
     {"e":"2022-ycs-bogota-colombia"}
   ],
-  "Andres Julian Cruz Barrera": [
-    {"e":"2022-ycs-bogota-colombia"},
-    {"e":"2023-250th-ycs-in-bogota-colombia"},
-    {"e":"2025-south-america-wcq"}
-  ],
   "Edmilson Oliveira Floriano": [
     {"e":"2022-ycs-rio-de-janeiro"},
     {"e":"2024-ycs-rio-de-janeiro-brazil"}
@@ -459,8 +464,10 @@
   "Julian Dario Colmenares Saenz": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
   ],
-  "Felipe William Valenzuela-Celle": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
+  "Felipe William Valenzuela Celle": [
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Jose Matilda Aguilar Jr.": [
     {"e":"2023-250th-ycs-in-los-angeles"},
@@ -495,15 +502,6 @@
   ],
   "Addison James Pranter": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
-  ],
-  "Kenneth Chung Jeng Kuo": [
-    {"e":"2024-08-ycs-sacramento","cut":"Top 8","deck":"Fiendsmith Snake-Eye"},
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-north-america-wcq"}
   ],
   "Raul Rene Sanchez": [
     {"e":"2024-08-ycs-sacramento"},
@@ -543,10 +541,6 @@
   ],
   "Quinton Deon Cross": [
     {"e":"2025-04-ycs-houston"}
-  ],
-  "Felipe William Valenzuela Celle": [
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Ibrahim Eduardo Echeverria Diaz": [
     {"e":"2025-south-america-wcq"},
@@ -603,20 +597,29 @@
   "Felipe Antonio Munoz Salinas": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "andres julian cruz barrera": {
+    "as": "Andres Julian Cruz Barrera"
+  },
+  "Kenneth Chung Jeng Kuo": {
+    "as": "Kenneth Chung-Jeng Kuo"
+  },
+  "Felipe William Valenzuela-Celle": {
+    "as": "Felipe William Valenzuela Celle"
+  },
   "Lucas T.": {
     "as": "Lucas Cardoso Toniol"
-  },
-  "Raul M.": {
-    "as": "Raul Machuca"
-  },
-  "Delbert F.": {
-    "as": "Delbert Lee Feltenberger"
   },
   "Zackary W.": {
     "as": "Zackary Jacob Wilkinson"
   },
+  "Raul M.": {
+    "as": "Raul Machuca"
+  },
   "Logan J.": {
     "as": "Logan Patrick Johnson"
+  },
+  "Delbert F.": {
+    "as": "Delbert Lee Feltenberger"
   },
   "Andre C.": {
     "as": "Andre Hou Gin Chan"

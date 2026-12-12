@@ -159,7 +159,9 @@
     {"e":"2017-ycs-atlanta"}
   ],
   "Abhishek Malhotra": [
-    {"e":"2017-ycs-atlanta"}
+    {"e":"2017-ycs-atlanta"},
+    {"e":"2018-ycs-atlanta"},
+    {"e":"2019-03-atlanta-ga"}
   ],
   "Kyle Blake Hutchens": [
     {"e":"2017-ycs-atlanta"}
@@ -249,10 +251,6 @@
     {"e":"2018-ycs-secaucus"},
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
-  ],
-  "Abhishek MalHotra": [
-    {"e":"2018-ycs-atlanta"},
-    {"e":"2019-03-atlanta-ga"}
   ],
   "Robert Andrew Moncova": [
     {"e":"2018-ycs-secaucus"}
@@ -553,6 +551,9 @@
   "Hassan M. Lewis": [
     {"e":"na-ygoc-2022"}
   ],
+  "Abhishek MalHotra": {
+    "as": "Abhishek Malhotra"
+  },
   "Elvi S.": {
     "as": "Elvi Stofella"
   },

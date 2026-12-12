@@ -86,9 +86,6 @@
   "Scott Allen Moore": [
     {"e":"2015-150th-ycs-in-columbus"}
   ],
-  "Roy S Hart": [
-    {"e":"2015-150th-ycs-in-columbus"}
-  ],
   "Roy S. Hart": [
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2016-ycs-origins"}
@@ -278,9 +275,14 @@
     {"e":"2019-south-america-wcq"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Jason Stephen Seymore-Henderson": [
+  "Jason Stephen Seymore Henderson": [
     {"e":"2019-north-america-wcq"},
-    {"e":"2022-11-ycs-pasadena"}
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Johannes Jurgen Wurttele Igari": [
     {"e":"2019-team-ycs-lima-peru"}
@@ -353,7 +355,8 @@
     {"e":"na-ygoc-2022"}
   ],
   "Matheus Coelho De Moura Ribeiro": [
-    {"e":"2022-latin-america-remote-duel-ycs"}
+    {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2025-ycs-sao-paulo-brazil"}
   ],
   "Jose Freire Santos": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -410,13 +413,6 @@
   ],
   "Luis Enrique Tarqui Bustamante": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"}
-  ],
-  "Jason Stephen Seymore Henderson": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Dalton James High": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
@@ -517,9 +513,6 @@
   "Angel Augusto Herrera Ramirez": [
     {"e":"2025-ycs-merida-mexico"}
   ],
-  "matheus coelho de moura ribeiro": [
-    {"e":"2025-ycs-sao-paulo-brazil"}
-  ],
   "Tyler Allen Chipman": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
@@ -554,19 +547,28 @@
   "Dawn Lim": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
+  "Roy S Hart": {
+    "as": "Roy S. Hart"
+  },
+  "Jason Stephen Seymore-Henderson": {
+    "as": "Jason Stephen Seymore Henderson"
+  },
+  "matheus coelho de moura ribeiro": {
+    "as": "Matheus Coelho De Moura Ribeiro"
+  },
   "Leonardo B.": {
     "as": "Leonardo Luan Barbosa Bitterncourt"
-  },
-  "Bradul O.": {
-    "as": "Bradul Antonyo Ortiz"
   },
   "Gauge B.": {
     "as": "Gauge Brand Baxter"
   },
-  "Alexander A.": {
-    "as": "Alexander Joshua Aviles"
+  "Bradul O.": {
+    "as": "Bradul Antonyo Ortiz"
   },
   "Mikaylah K.": {
     "as": "Mikaylah Anne Krebbs"
+  },
+  "Alexander A.": {
+    "as": "Alexander Joshua Aviles"
   }
 }

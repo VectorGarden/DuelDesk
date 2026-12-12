@@ -180,10 +180,17 @@
   "Sergio Nicolas Pino Perez": [
     {"e":"201603-santiago-chile"}
   ],
-  "Vincent Mankith Wong": [
+  "Vincent Man Kith Wong": [
     {"e":"201611-anaheim-ca"},
     {"e":"201711-san-diego-ca"},
-    {"e":"2018-11-sao-paulo-brazil"}
+    {"e":"2018-11-sao-paulo-brazil"},
+    {"e":"2019-ycs-pasadena"},
+    {"e":"2022-11-ycs-pasadena","cut":"Top 4","deck":"Bystial Spright"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-08-ycs-sacramento"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-ycs-vancouver"}
   ],
   "Erick Bernardo Vega Quezada": [
     {"e":"2017-central-american-wcq"},
@@ -291,7 +298,8 @@
   ],
   "Brandon James Moore-Cooper": [
     {"e":"2018-11-sao-paulo-brazil"},
-    {"e":"2018-ycs-salt-lake-city"}
+    {"e":"2018-ycs-salt-lake-city"},
+    {"e":"2024-12-ycs-anaheim"}
   ],
   "David Philip Cannon Jr.": [
     {"e":"2018-11-sao-paulo-brazil"},
@@ -355,15 +363,6 @@
   ],
   "Carlos Gabriel Olitan": [
     {"e":"2019-ycs-pasadena"}
-  ],
-  "Vincent Man Kith Wong": [
-    {"e":"2019-ycs-pasadena"},
-    {"e":"2022-11-ycs-pasadena","cut":"Top 4","deck":"Bystial Spright"},
-    {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2024-08-ycs-sacramento"},
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-ycs-vancouver"}
   ],
   "Nicholas Baldwin Park Hernandez": [
     {"e":"2019-ycs-pasadena"},
@@ -517,9 +516,6 @@
   "Garrett Daniel LaPlant": [
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "Brandon James Moore Cooper": [
-    {"e":"2024-12-ycs-anaheim"}
-  ],
   "Jordan Wahhab Al Salihi": [
     {"e":"2024-north-america-wcq"},
     {"e":"2025-04-ycs-houston"}
@@ -604,13 +600,19 @@
   "Dean Edward Watkins": [
     {"e":"na-ygoc-2022"}
   ],
+  "Vincent Mankith Wong": {
+    "as": "Vincent Man Kith Wong"
+  },
+  "Brandon James Moore Cooper": {
+    "as": "Brandon James Moore-Cooper"
+  },
   "Omar Ceja": {
     "as": "Omar A. Ceja"
   },
-  "Jesse S.": {
-    "as": "Jesse Simnegar"
-  },
   "Yuwei P.": {
     "as": "Yuwei Peng"
+  },
+  "Jesse S.": {
+    "as": "Jesse Simnegar"
   }
 }

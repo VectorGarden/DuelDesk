@@ -122,9 +122,6 @@
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2015-north-american-wcq"}
   ],
-  "Paige M Zitter": [
-    {"e":"2015-150th-ycs-in-columbus"}
-  ],
   "Paige M. Zitter": [
     {"e":"2015-150th-ycs-in-columbus"}
   ],
@@ -473,8 +470,9 @@
   "Michael Aboutanous": [
     {"e":"2024-10-ycs-niagara-falls"}
   ],
-  "Angel Enrique De la Fuente Campa": [
-    {"e":"2024-central-america-wcq"}
+  "Angel Enrique De La Fuente Campa": [
+    {"e":"2024-central-america-wcq"},
+    {"e":"2026-central-america-wcq"}
   ],
   "For Glory": [
     {"e":"2024-team-ycs-san-jose-costa-rica"}
@@ -533,9 +531,6 @@
   "Alfredo Alejandro Hernandez Castro": [
     {"e":"2025-ycs-merida-mexico"}
   ],
-  "Angel Enrique De La Fuente Campa": [
-    {"e":"2026-central-america-wcq"}
-  ],
   "Jacob Christopher Sproat": [
     {"e":"2026-north-america-wcq"}
   ],
@@ -554,6 +549,12 @@
   "Gabriel Alejandro Orellana Ramirez": [
     {"e":"uds-2016-elsalvador"}
   ],
+  "Paige M Zitter": {
+    "as": "Paige M. Zitter"
+  },
+  "Angel Enrique De la Fuente Campa": {
+    "as": "Angel Enrique De La Fuente Campa"
+  },
   "Cole K.": {
     "as": "Cole Michael Kelley"
   }

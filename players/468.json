@@ -258,10 +258,16 @@
   "David Ignacio Velasquez Ignacio": [
     {"e":"2022-latin-america-remote-duel-ycs"}
   ],
-  "Salvatore Michael D’Angelo Jr.": [
+  "Salvatore Michael DAngelo Jr.": [
     {"e":"2022-remote-duel-ycs-north-america"},
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
   "Lijia Xie": [
@@ -319,14 +325,6 @@
   ],
   "Iliya Sergey Simon": [
     {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Salvatore Michael DAngelo Jr.": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
   ],
   "Swerve Knightz": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -508,6 +506,9 @@
   "Anthony Jeampierre Castro Zamora": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Salvatore Michael D’Angelo Jr.": {
+    "as": "Salvatore Michael DAngelo Jr."
+  },
   "Eric Y.": {
     "as": "Eric Daniel Yeager"
   },

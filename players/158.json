@@ -81,8 +81,9 @@
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
-  "Hector Rafael ArauzSamayoa": [
-    {"e":"201503-guatemala"}
+  "Hector Rafael Arauz Samayoa": [
+    {"e":"201503-guatemala"},
+    {"e":"2017-ycs-guatemala-city-guatemala"}
   ],
   "Diego Alfredo Robles Lerma": [
     {"e":"201509-monterrey"}
@@ -143,9 +144,6 @@
     {"e":"2019-ycs-pasadena"},
     {"e":"2022-11-ycs-pasadena"},
     {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Hector Rafael Arauz Samayoa": [
-    {"e":"2017-ycs-guatemala-city-guatemala"}
   ],
   "Josh Kelly Ford": [
     {"e":"2017-ycs-seattle"}
@@ -447,6 +445,9 @@
   "Javier Nieto Mejia": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Hector Rafael ArauzSamayoa": {
+    "as": "Hector Rafael Arauz Samayoa"
+  },
   "Denny V.": {
     "as": "Denny Ngo Vu"
   }

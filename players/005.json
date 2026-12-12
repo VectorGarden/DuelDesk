@@ -223,7 +223,8 @@
   ],
   "Rhudy O’Neal Marshall": [
     {"e":"201611-anaheim-ca"},
-    {"e":"2022-11-ycs-pasadena"}
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Ivan Lee": [
     {"e":"201611-anaheim-ca"},
@@ -266,8 +267,9 @@
     {"e":"2017-ycs-atlanta"},
     {"e":"2017-ycs-pittsburgh"}
   ],
-  "Manuel Delarosa": [
-    {"e":"2017-ycs-atlanta"}
+  "Manuel De la Rosa": [
+    {"e":"2017-ycs-atlanta"},
+    {"e":"2018-ycs-atlanta"}
   ],
   "Anthony Terrel Marshall": [
     {"e":"2017-ycs-atlanta"},
@@ -331,9 +333,6 @@
     {"e":"2018-north-america-wcq"},
     {"e":"2019-north-america-wcq"},
     {"e":"2019-ycs-portland"}
-  ],
-  "Manuel De la Rosa": [
-    {"e":"2018-ycs-atlanta"}
   ],
   "Julio Alberto Vega Yavi": [
     {"e":"2018-ycs-santiago-chile"}
@@ -458,11 +457,9 @@
   "Tien Hui Ma": [
     {"e":"2023-05-ycs-philadelphia"}
   ],
-  "MARCO ANDRES TAMI GALVIS": [
-    {"e":"2023-250th-ycs-in-bogota-colombia"}
-  ],
-  "Rhudy ONeal Marshall": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
+  "Marco Andres Tamigalvis": [
+    {"e":"2023-250th-ycs-in-bogota-colombia"},
+    {"e":"2024-ycs-medellin-colombia"}
   ],
   "Kam Nicholas Naeole": [
     {"e":"2023-250th-ycs-in-los-angeles"}
@@ -543,9 +540,6 @@
   ],
   "Sergio Adan Navarro Navarro": [
     {"e":"2024-ycs-guadalajara-mexico"}
-  ],
-  "Marco Andres Tamigalvis": [
-    {"e":"2024-ycs-medellin-colombia"}
   ],
   "Colby Grant Sorrell": [
     {"e":"2024-ycs-raleigh"}
@@ -632,6 +626,15 @@
   "Josue Andres Dieguez Osorio": [
     {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
+  "Rhudy ONeal Marshall": {
+    "as": "Rhudy O’Neal Marshall"
+  },
+  "Manuel Delarosa": {
+    "as": "Manuel De la Rosa"
+  },
+  "MARCO ANDRES TAMI GALVIS": {
+    "as": "Marco Andres Tamigalvis"
+  },
   "Shane G.": {
     "as": "Shane Gould"
   },
@@ -641,16 +644,16 @@
   "Abdulraheem Y.": {
     "as": "Abdulraheem Yaseen Yusuff"
   },
-  "Marquise J.": {
-    "as": "Marquise Daveon Jenkins"
-  },
-  "Chad F.": {
-    "as": "Chad Austin Fowler"
-  },
   "Samuel D.": {
     "as": "Samuel M.A. Derenge"
   },
   "Cody M.": {
     "as": "Cody Jay Bennett Morris"
+  },
+  "Chad F.": {
+    "as": "Chad Austin Fowler"
+  },
+  "Marquise J.": {
+    "as": "Marquise Daveon Jenkins"
   }
 }

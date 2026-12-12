@@ -57,8 +57,9 @@
   "Gudalupe Galvan Pena": [
     {"e":"2014-ycs-mexico-d-f"}
   ],
-  "Andrew P Fitz": [
-    {"e":"2014-ycs-philadelphia-pa"}
+  "Andrew P. Fitz": [
+    {"e":"2014-ycs-philadelphia-pa"},
+    {"e":"2019-ycs-chicago"}
   ],
   "Ted E Black": [
     {"e":"2014-ycs-philadelphia-pa"}
@@ -359,9 +360,6 @@
   "Erick Alvarez": [
     {"e":"2019-ycs-chicago"}
   ],
-  "Andrew P. Fitz": [
-    {"e":"2019-ycs-chicago"}
-  ],
   "Markes R. Spears": [
     {"e":"2019-ycs-chicago"}
   ],
@@ -653,10 +651,13 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"}
   ],
-  "Bill T.": {
-    "as": "Bill Andrew Catacutan Teves"
+  "Andrew P Fitz": {
+    "as": "Andrew P. Fitz"
   },
   "Jeremy G.": {
     "as": "Jeremy Ryan Glassman"
+  },
+  "Bill T.": {
+    "as": "Bill Andrew Catacutan Teves"
   }
 }

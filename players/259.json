@@ -217,8 +217,12 @@
   "Gabriel Ezra Navia Pinto": [
     {"e":"201603-santiago-chile"}
   ],
-  "Alejandro De Jesus Turriza Colli": [
-    {"e":"2017-central-american-wcq"}
+  "Alejandro de Jesus Turriza Colli": [
+    {"e":"2017-central-american-wcq"},
+    {"e":"2019-central-america-wcq"},
+    {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2024-central-america-wcq"},
+    {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Trenton Chattoor": [
     {"e":"2017-uds-invitational-trinidad-and-tobago"}
@@ -323,12 +327,6 @@
   ],
   "Esteban Alonso Lopez Lopez": [
     {"e":"2018-ycs-san-jose-costa-rica"}
-  ],
-  "Alejandro de Jesus Turriza Colli": [
-    {"e":"2019-central-america-wcq"},
-    {"e":"2022-latin-america-remote-duel-ycs"},
-    {"e":"2024-central-america-wcq"},
-    {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Jose Andres Carabajar Castano": [
     {"e":"2019-south-america-wcq"}
@@ -565,13 +563,16 @@
   "Luciano Daniel Lossio Reyes": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Alejandro De Jesus Turriza Colli": {
+    "as": "Alejandro de Jesus Turriza Colli"
+  },
   "Ian E.": {
     "as": "Ian Gerald Engel"
   },
-  "Zach L.": {
-    "as": "Zach Mason Levin"
-  },
   "Julien K.": {
     "as": "Julien Leo Kehon"
+  },
+  "Zach L.": {
+    "as": "Zach Mason Levin"
   }
 }

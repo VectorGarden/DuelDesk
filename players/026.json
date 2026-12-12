@@ -361,8 +361,10 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "Simon Alonso Contreras del Rio": [
-    {"e":"2023-central-america-wcq"}
+  "Simon Alonso Contreras Del Rio": [
+    {"e":"2023-central-america-wcq"},
+    {"e":"2023-ycs-cancun-mexico"},
+    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Daniel Uriel Arias Hernandez": [
     {"e":"2023-central-america-wcq"},
@@ -411,10 +413,6 @@
   ],
   "Joshua Esau Berzunza Canul": [
     {"e":"2023-ycs-cancun-mexico"}
-  ],
-  "Simon Alonso Contreras Del Rio": [
-    {"e":"2023-ycs-cancun-mexico"},
-    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Corey Gaines Farmer": [
     {"e":"2023-ycs-indianapolis"},
@@ -556,11 +554,14 @@
   "Jessica Debrodie": [
     {"e":"na-ygoc-2022"}
   ],
-  "Zakarie G.": {
-    "as": "Zakarie Lanier Guivas"
+  "Simon Alonso Contreras del Rio": {
+    "as": "Simon Alonso Contreras Del Rio"
   },
   "Isaac H.": {
     "as": "Isaac Hernandez"
+  },
+  "Zakarie G.": {
+    "as": "Zakarie Lanier Guivas"
   },
   "Tim N.": {
     "as": "Tim Thien Nguyen"

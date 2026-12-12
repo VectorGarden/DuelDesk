@@ -336,7 +336,8 @@
     {"e":"2020-team-ycs-las-vegas"}
   ],
   "Maxime Gigure": [
-    {"e":"2022-january-remote-duel-ycs"}
+    {"e":"2022-january-remote-duel-ycs"},
+    {"e":"202205-ycs-hartford-ct"}
   ],
   "Mauricio Jimenez Garcia": [
     {"e":"2022-latin-america-remote-duel-ycs"},
@@ -401,9 +402,6 @@
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"}
   ],
-  "Maxime Gigu?re": [
-    {"e":"202205-ycs-hartford-ct"}
-  ],
   "Carlos D. Marrero": [
     {"e":"2023-05-ycs-philadelphia"}
   ],
@@ -428,8 +426,14 @@
   "Marco Angel Nava": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Toby Chun-Dong Lin": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
+  "Toby Chun Dong Lin": [
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2023-ycs-vancouver"},
+    {"e":"2024-08-ycs-sacramento"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-10-ycs-anaheim"}
   ],
   "Anthony Alexander Avila": [
     {"e":"2023-250th-ycs-in-los-angeles"}
@@ -480,14 +484,6 @@
   ],
   "Jesus Salvador Osegera Barragan": [
     {"e":"2023-ycs-cancun-mexico"}
-  ],
-  "Toby Chun Dong Lin": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2023-ycs-richmond"},
-    {"e":"2023-ycs-vancouver"},
-    {"e":"2024-08-ycs-sacramento"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-10-ycs-anaheim"}
   ],
   "matias ignacio pacheco mattheus": [
     {"e":"2023-ycs-santiago-chile"}
@@ -601,6 +597,12 @@
   "Carlos Antonio Lastarria Macedo": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Maxime Gigu?re": {
+    "as": "Maxime Gigure"
+  },
+  "Toby Chun-Dong Lin": {
+    "as": "Toby Chun Dong Lin"
+  },
   "Junxiang S.": {
     "as": "Junxiang Shao"
   }

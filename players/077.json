@@ -99,8 +99,9 @@
   "Nahuel Alberto Losana": [
     {"e":"2015-south-american-wcq"}
   ],
-  "juan david davila sulbaran": [
-    {"e":"201504-bogota-d-c-colombia"}
+  "Juan David Davila Sulbaran": [
+    {"e":"201504-bogota-d-c-colombia"},
+    {"e":"201704-ycs-bogota-colombia"}
   ],
   "Santiago Jimenez Gamboa": [
     {"e":"201504-bogota-d-c-colombia"},
@@ -194,9 +195,6 @@
   ],
   "Ciro Solache Jr.": [
     {"e":"2017-ycs-dallas"}
-  ],
-  "Juan David Davila Sulbaran": [
-    {"e":"201704-ycs-bogota-colombia"}
   ],
   "Steven Paul Eastwood": [
     {"e":"201711-san-diego-ca"}
@@ -429,8 +427,9 @@
   "Thomas Lee Nguyen": [
     {"e":"2024-12-ycs-anaheim"}
   ],
-  "Juan Jorge Rodriguez de la Rosa": [
-    {"e":"2024-central-america-wcq"}
+  "Juan Jorge Rodriguez De La Rosa": [
+    {"e":"2024-central-america-wcq"},
+    {"e":"remote-duel-ycs-january-2024"}
   ],
   "Tan Thanh Nguyen Phan": [
     {"e":"2024-north-america-wcq"}
@@ -520,15 +519,18 @@
   "Vincent Robert Lubertazo": [
     {"e":"na-ygoc-2022"}
   ],
-  "Juan Jorge Rodriguez De La Rosa": [
-    {"e":"remote-duel-ycs-january-2024"}
-  ],
   "Christopher Moises Sasiga Arrieta": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
   "Gianmarco Ocampo Ortega": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "juan david davila sulbaran": {
+    "as": "Juan David Davila Sulbaran"
+  },
+  "Juan Jorge Rodriguez de la Rosa": {
+    "as": "Juan Jorge Rodriguez De La Rosa"
+  },
   "Daniel I.": {
     "as": "Daniel Simon Izrailevsky"
   }

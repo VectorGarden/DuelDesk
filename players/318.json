@@ -121,8 +121,9 @@
     {"e":"2019-ycs-ft-worth"},
     {"e":"2023-north-america-wcq"}
   ],
-  "***BYE***": [
-    {"e":"2017-ycs-denver"}
+  "*** BYE ***": [
+    {"e":"2017-ycs-denver"},
+    {"e":"202205-ycs-hartford-ct"}
   ],
   "Ernesto Lopez": [
     {"e":"201711-san-diego-ca"},
@@ -188,8 +189,10 @@
   "Sean Sharif Wilkerson": [
     {"e":"2018-ycs-secaucus"}
   ],
-  "Cruz Cubias Jr": [
-    {"e":"2018-ycs-secaucus"}
+  "Cruz Cubias Jr.": [
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2019-north-america-wcq"},
+    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Joseph Steven FL Kaiser": [
     {"e":"2019-03-atlanta-ga"}
@@ -199,10 +202,6 @@
   ],
   "Richard McArthur": [
     {"e":"2019-03-atlanta-ga"}
-  ],
-  "Cruz Cubias Jr.": [
-    {"e":"2019-north-america-wcq"},
-    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Cristian Raul Cortes Jara": [
     {"e":"2019-south-america-wcq"}
@@ -292,9 +291,6 @@
   "Oscar Steven Reyes": [
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"}
-  ],
-  "*** BYE ***": [
-    {"e":"202205-ycs-hartford-ct"}
   ],
   "Kyree Jovan Treadwell": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -506,6 +502,15 @@
   "Christian Danilo Penagos Rojas": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "***BYE***": {
+    "as": "*** BYE ***"
+  },
+  "BYE": {
+    "as": "*** BYE ***"
+  },
+  "Cruz Cubias Jr": {
+    "as": "Cruz Cubias Jr."
+  },
   "Erick G.": {
     "as": "Erick Serrano Gutierrez"
   },

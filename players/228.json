@@ -174,8 +174,9 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-indianapolis"}
   ],
-  "Brandon David-Daniel Enslen": [
-    {"e":"2014-north-american-wcq"}
+  "Brandon David Daniel Enslen": [
+    {"e":"2014-north-american-wcq"},
+    {"e":"2015-north-american-wcq"}
   ],
   "Anthony John Jaworowski Jr.": [
     {"e":"2014-north-american-wcq"},
@@ -224,9 +225,6 @@
   ],
   "Michael Delynn Duncan": [
     {"e":"2015-north-american-wcq","f":"Dragon Duel"}
-  ],
-  "Brandon David Daniel Enslen": [
-    {"e":"2015-north-american-wcq"}
   ],
   "Austin Michael Wood": [
     {"e":"2015-ycs-charleston"}
@@ -473,10 +471,12 @@
   ],
   "J. Jesus Moreno Armenta": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2018-central-america-wcq","cut":"Top 64"},
     {"e":"2019-ycs-guadalajara"},
     {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2023-central-america-wcq","cut":"Top 64"},
     {"e":"2024-central-america-wcq"},
+    {"e":"2026-central-america-wcq"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Felix Omar Ortega Arana": [
@@ -489,9 +489,6 @@
   "Christopher Jeremiah Hernandez": [
     {"e":"2018-11-sao-paulo-brazil"},
     {"e":"2020-team-ycs-las-vegas"}
-  ],
-  "J Jesus Moreno Armenta": [
-    {"e":"2018-central-america-wcq","cut":"Top 64"}
   ],
   "Nestor Alexis Barajas Santos": [
     {"e":"2018-central-america-wcq"}
@@ -763,9 +760,6 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Genesys"}
   ],
-  "J. Jesus Moreno armenta": [
-    {"e":"2026-central-america-wcq"}
-  ],
   "Cesar Miguel Santos Arruda": [
     {"e":"2026-south-america-wcq"},
     {"e":"remote-duel-ycs-january-2024","cut":"Top 16"}
@@ -788,6 +782,15 @@
   "Jose Miguel Lara Galdos": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Brandon David-Daniel Enslen": {
+    "as": "Brandon David Daniel Enslen"
+  },
+  "J Jesus Moreno Armenta": {
+    "as": "J. Jesus Moreno Armenta"
+  },
+  "J. Jesus Moreno armenta": {
+    "as": "J. Jesus Moreno Armenta"
+  },
   "Amit D.": {
     "as": "Amit Singh Deol"
   },

@@ -214,8 +214,10 @@
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
     {"e":"2019-central-america-wcq"}
   ],
-  "Joel Hernandez-Onofre": [
-    {"e":"2018-11-sao-paulo-brazil"}
+  "Joel Hernandez Onofre": [
+    {"e":"2018-11-sao-paulo-brazil"},
+    {"e":"2019-north-america-wcq"},
+    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Marco David Morales Gomez": [
     {"e":"2018-11-sao-paulo-brazil"},
@@ -249,10 +251,6 @@
   ],
   "Lucas Allen Duffy": [
     {"e":"2019-03-atlanta-ga"}
-  ],
-  "Joel Hernandez Onofre": [
-    {"e":"2019-north-america-wcq"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Yerko Sebastian Urrea Hernandez": [
     {"e":"2019-south-america-wcq"},
@@ -547,6 +545,9 @@
   "Ryuki Shitagaki": [
     {"e":"yu-gi-oh-world-championship-2016","f":"Dragon Duel","deck":"Japan"}
   ],
+  "Joel Hernandez-Onofre": {
+    "as": "Joel Hernandez Onofre"
+  },
   "Andrew X.": {
     "as": "Andrew David Xie"
   },

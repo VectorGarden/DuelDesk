@@ -285,9 +285,12 @@
   "Ivis Yanely Martinez Pacheco": [
     {"e":"2019-ycs-pasadena"}
   ],
-  "Hai Si Hoang Nguyen": [
+  "Hai Sihoang Nguyen": [
     {"e":"2020-team-ycs-las-vegas"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-team-ycs-las-vegas"},
     {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-08-ycs-sacramento"},
     {"e":"2024-north-america-wcq"},
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2026-04-team-ycs-las-vegas"}
@@ -378,11 +381,6 @@
   ],
   "Kenneth James Keawe Gutierrez": [
     {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Hai Sihoang Nguyen": [
-    {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-team-ycs-las-vegas"},
-    {"e":"2024-08-ycs-sacramento"}
   ],
   "Everardo Villanueva": [
     {"e":"2023-250th-ycs-in-los-angeles"},
@@ -553,6 +551,9 @@
   "Tarcisio Kelson da Conceicao": [
     {"e":"remote-duel-ycs-january-2024"}
   ],
+  "Hai Si Hoang Nguyen": {
+    "as": "Hai Sihoang Nguyen"
+  },
   "Lexi H.": {
     "as": "Lexi Walter Hart"
   }

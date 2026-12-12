@@ -53,7 +53,9 @@
   ],
   "Angel De Jesus Gomez Olguin Duran": [
     {"e":"2014-ycs-mexico-d-f"},
-    {"e":"2016-ycs-mexico-city"}
+    {"e":"2016-ycs-mexico-city"},
+    {"e":"2018-central-america-wcq"},
+    {"e":"wcq-2016-mexico"}
   ],
   "Ryan Arthur Levine": [
     {"e":"2014-ycs-philadelphia-pa"},
@@ -138,8 +140,10 @@
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
-  "Andrew Mckenzie Watson": [
-    {"e":"2015-north-american-wcq"}
+  "Andrew McKenzie Watson": [
+    {"e":"2015-north-american-wcq"},
+    {"e":"2017-north-american-wcq"},
+    {"e":"2017-ycs-pittsburgh"}
   ],
   "Byron Alejandro Morales Serrano": [
     {"e":"201503-guatemala"}
@@ -193,10 +197,6 @@
     {"e":"2017-ycs-guatemala-city-guatemala"},
     {"e":"2017-ycs-pittsburgh"},
     {"e":"2023-team-ycs-mexico-city"}
-  ],
-  "Andrew McKenzie Watson": [
-    {"e":"2017-north-american-wcq"},
-    {"e":"2017-ycs-pittsburgh"}
   ],
   "Luis Miguel Valeriano Vega": [
     {"e":"2017-uds-invitational-lima-peru"}
@@ -293,11 +293,9 @@
     {"e":"2024-08-ycs-sacramento"},
     {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-03-team-ycs-las-vegas"}
-  ],
-  "Angel de Jesus Gomez Olguin Duran": [
-    {"e":"2018-central-america-wcq"},
-    {"e":"wcq-2016-mexico"}
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2026-04-team-ycs-las-vegas"}
   ],
   "Jackson Hill Brischler": [
     {"e":"2018-north-america-wcq"},
@@ -413,8 +411,9 @@
   "Damian Zarate Grivalja": [
     {"e":"2022-ycs-guadalajara-mexico"}
   ],
-  "Zachary Tyler-Scott Larkins": [
-    {"e":"2022-ycs-minneapolis"}
+  "Zachary Tyler Scott Larkins": [
+    {"e":"2022-ycs-minneapolis"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Pedro Henrique Santos Texeira": [
     {"e":"2022-ycs-rio-de-janeiro"}
@@ -565,10 +564,6 @@
   "Nerdy Jersey": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
-  "Rigoberto De Jesus Nunez": [
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2026-04-team-ycs-las-vegas"}
-  ],
   "Don Edward Lewis jr": [
     {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
@@ -620,9 +615,6 @@
   "Tommy Gauthier": [
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "Zachary Tyler Scott Larkins": [
-    {"e":"2026-north-america-wcq"}
-  ],
   "Pierce Alexander Edwards": [
     {"e":"na-ygoc-2022"}
   ],
@@ -635,6 +627,18 @@
   "Steven John Diaz Diaz": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Angel de Jesus Gomez Olguin Duran": {
+    "as": "Angel De Jesus Gomez Olguin Duran"
+  },
+  "Andrew Mckenzie Watson": {
+    "as": "Andrew McKenzie Watson"
+  },
+  "Rigoberto De Jesus Nunez": {
+    "as": "Rigoberto de Jesus Nunez"
+  },
+  "Zachary Tyler-Scott Larkins": {
+    "as": "Zachary Tyler Scott Larkins"
+  },
   "Daniel Schmidt": {
     "as": "Daniel J. Schmidt"
   }

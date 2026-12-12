@@ -113,6 +113,7 @@
     {"e":"2022-ycs-charlotte"},
     {"e":"2022-ycs-minneapolis"},
     {"e":"202205-ycs-hartford-ct"},
+    {"e":"2023-north-america-wcq","cut":"Top 64","deck":"Purrely"},
     {"e":"na-ygoc-2022","cut":"Top 64","deck":"Therion P.U.N.K."}
   ],
   "Aaron C. Higgins": [
@@ -161,7 +162,8 @@
     {"e":"2014-north-american-wcq","f":"Dragon Duel"}
   ],
   "Brooke Anthony Montroy Malone": [
-    {"e":"2014-north-american-wcq"}
+    {"e":"2014-north-american-wcq"},
+    {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
   "Edgar Jose Ocejo Gonzalez": [
     {"e":"2014-wcq-ca"},
@@ -339,9 +341,6 @@
   "Joshua Matthew Manning": [
     {"e":"201711-san-diego-ca"}
   ],
-  "Brooke Anthony Montroy-Malone": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
-  ],
   "Aaron Michael Brown": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
@@ -483,6 +482,7 @@
     {"e":"2023-team-ycs-sao-paulo"},
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-south-america-wcq"},
+    {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024"}
   ],
   "Marios Tsankov Petrov": [
@@ -538,9 +538,6 @@
   ],
   "Matthew Gabriel Lopez": [
     {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Jerome Porter Waugh": [
-    {"e":"2023-north-america-wcq","cut":"Top 64","deck":"Purrely"}
   ],
   "Blake Anthony Miller": [
     {"e":"2023-north-america-wcq"},
@@ -685,29 +682,35 @@
   "John Michael Sigler": [
     {"e":"na-ygoc-2022"}
   ],
-  "Eliel Rodrigues Dos Santos Junior": [
-    {"e":"remote-duel-ycs-february-2025"}
-  ],
   "Charles Loo Wei Jing": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
+  "Jerome Porter Waugh": {
+    "as": "Jerome Porter-Waugh"
+  },
+  "Brooke Anthony Montroy-Malone": {
+    "as": "Brooke Anthony Montroy Malone"
+  },
+  "Eliel Rodrigues Dos Santos Junior": {
+    "as": "Eliel Rodrigues dos Santos Junior"
+  },
   "Kelvin B.": {
     "as": "Kelvin Shibuya Benini"
   },
   "Jazmin H.": {
     "as": "Jazmin Hodzic"
   },
+  "Michio R.": {
+    "as": "Michio Ayden Randall"
+  },
   "Khang H.": {
     "as": "Khang Manh Hoang"
-  },
-  "Quinton B.": {
-    "as": "Quinton DeVante Marvin Brown"
   },
   "Darian H.": {
     "as": "Darian Joshua Riley Wolver Hahn"
   },
-  "Michio R.": {
-    "as": "Michio Ayden Randall"
+  "Quinton B.": {
+    "as": "Quinton DeVante Marvin Brown"
   },
   "Cole B.": {
     "as": "Cole Wayne Beck"

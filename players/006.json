@@ -471,14 +471,12 @@
     {"e":"2025-south-america-wcq"}
   ],
   "Eduardo Ruben Huaman Cuenca": [
-    {"e":"2025-ycs-buenos-aires-argentina"}
+    {"e":"2025-ycs-buenos-aires-argentina"},
+    {"e":"2025-ycs-lima-peru"}
   ],
   "Franco Alejandro Chavez": [
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
-  ],
-  "EDUARDO RUBEN HUAMAN CUENCA": [
-    {"e":"2025-ycs-lima-peru"}
   ],
   "Juan Carlos Cruz Suarez": [
     {"e":"2025-ycs-mexico-city-mexico"}
@@ -531,5 +529,8 @@
   ],
   "wins Vincent Paglia": [
     {"e":"wcs-2010","deck":"Blackwings"}
-  ]
+  ],
+  "EDUARDO RUBEN HUAMAN CUENCA": {
+    "as": "Eduardo Ruben Huaman Cuenca"
+  }
 }

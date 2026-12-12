@@ -403,8 +403,9 @@
     {"e":"2022-january-remote-duel-ycs"},
     {"e":"na-ygoc-2022"}
   ],
-  "Jesus Jose Del Vallin-Bouza": [
-    {"e":"2019-ycs-niagara-falls"}
+  "Jesus Jose Del Vallin Bouza": [
+    {"e":"2019-ycs-niagara-falls"},
+    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Daniel Reign Pers": [
     {"e":"2019-ycs-portland"}
@@ -415,6 +416,7 @@
   "Erick Jose Sampedro Pallo": [
     {"e":"2019-ycs-quito-ecuador"},
     {"e":"2022-team-ycs-quito"},
+    {"e":"2022-ycs-bogota-colombia"},
     {"e":"2023-250th-ycs-in-bogota-colombia"},
     {"e":"2023-south-america-wcq"},
     {"e":"2024-south-america-wcq"},
@@ -476,7 +478,8 @@
     {"e":"2022-remote-duel-ycs-north-america"}
   ],
   "Jairo David Joma Lopez": [
-    {"e":"2022-latin-america-remote-duel-ycs"}
+    {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
   "Mauricio Alejandro Luizaga Portillo": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -498,9 +501,6 @@
   "Salomon Antonio Altamirano": [
     {"e":"2022-team-ycs-quito"}
   ],
-  "erick jose sampedro pallo": [
-    {"e":"2022-ycs-bogota-colombia"}
-  ],
   "Toby Kai Cullings": [
     {"e":"2022-ycs-charlotte"},
     {"e":"2024-ycs-raleigh"},
@@ -521,9 +521,6 @@
   ],
   "John Andres Gil De La Madrid Dubina": [
     {"e":"202205-ycs-hartford-ct"}
-  ],
-  "Jesus Jose Del Vallin Bouza": [
-    {"e":"2023-05-ycs-philadelphia"}
   ],
   "Jose Tomas Villeda": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -710,12 +707,6 @@
   "Noah Cervantes": [
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
-  "ERICK JOSE SAMPEDRO PALLO": [
-    {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"}
-  ],
-  "JAIRO DAVID JOMA LOPEZ": [
-    {"e":"2026-ycs-guatemala-city-guatemala"}
-  ],
   "Adrian Xavier Escobedo": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
@@ -734,13 +725,25 @@
   "Ronald Renato Salgado Cabada": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Jesus Jose Del Vallin-Bouza": {
+    "as": "Jesus Jose Del Vallin Bouza"
+  },
+  "erick jose sampedro pallo": {
+    "as": "Erick Jose Sampedro Pallo"
+  },
+  "ERICK JOSE SAMPEDRO PALLO": {
+    "as": "Erick Jose Sampedro Pallo"
+  },
+  "JAIRO DAVID JOMA LOPEZ": {
+    "as": "Jairo David Joma Lopez"
+  },
+  "Alex S.": {
+    "as": "Alex Douglas Stoddard"
+  },
   "Christopher A.": {
     "as": "Christopher Bryan Avila"
   },
   "Jim L.": {
     "as": "Jim Cody Lott"
-  },
-  "Alex S.": {
-    "as": "Alex Douglas Stoddard"
   }
 }

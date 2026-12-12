@@ -502,8 +502,9 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "mayron andres chacon llanos": [
-    {"e":"2023-ycs-santiago-chile"}
+  "Mayron Andres Chacon Llanos": [
+    {"e":"2023-ycs-santiago-chile"},
+    {"e":"remote-duel-ycs-january-2024"}
   ],
   "Timothy M.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -607,23 +608,23 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
-  "Mayron Andres Chacon Llanos": [
-    {"e":"remote-duel-ycs-january-2024"}
-  ],
   "Nicolas Enrique Arambulo Ochoa": [
     {"e":"ycs-lima-peru-2023"}
   ],
   "Luis Antonio Rojas Cribilleros": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "mayron andres chacon llanos": {
+    "as": "Mayron Andres Chacon Llanos"
+  },
   "Carlos K.": {
     "as": "Carlos Eduardo Kazunori Kobayashi"
   },
-  "Alberto G.": {
-    "as": "Alberto David Gomez"
-  },
   "Alec M.": {
     "as": "Alec Bryce Madden"
+  },
+  "Alberto G.": {
+    "as": "Alberto David Gomez"
   },
   "Bradley H.": {
     "as": "Bradley Mario Heathman"

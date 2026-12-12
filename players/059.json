@@ -388,9 +388,12 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"}
   ],
-  "Saulo Rangel dos Santos Silva": [
+  "Saulo Rangel Dos Santos Silva": [
     {"e":"2023-team-ycs-sao-paulo"},
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-south-america-wcq"}
   ],
   "Sem C": [
     {"e":"2023-team-ycs-sao-paulo"}
@@ -413,9 +416,6 @@
   "Devaan Sebastian Zastrow": [
     {"e":"2024-10-ycs-niagara-falls"}
   ],
-  "Jr. Phillip Cantu": [
-    {"e":"2024-12-ycs-anaheim"}
-  ],
   "Jr., Phillip Cantu": [
     {"e":"2024-12-ycs-anaheim"}
   ],
@@ -434,9 +434,6 @@
   ],
   "Unemployment Final Boss": [
     {"e":"2025-03-team-ycs-las-vegas"}
-  ],
-  "Roberto Jonathan Silva cantu": [
-    {"e":"2025-04-ycs-houston"}
   ],
   "Roberto Jonathan Silva Cantu": [
     {"e":"2025-04-ycs-houston"}
@@ -465,11 +462,6 @@
   ],
   "Lucas Tadeu Dovighi Campoi Fonseca": [
     {"e":"2025-ycs-sao-paulo-brazil"}
-  ],
-  "Saulo Rangel Dos Santos Silva": [
-    {"e":"2025-ycs-sao-paulo-brazil"},
-    {"e":"2026-south-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-south-america-wcq"}
   ],
   "Cody Wayne Nichols": [
     {"e":"2026-02-300th-na","f":"Advanced"}
@@ -504,6 +496,18 @@
   "Luis Alberto Garcia Zamarripa": [
     {"e":"na-ygoc-2022"}
   ],
+  "Supreme Pro": {
+    "as": "SupremePro"
+  },
+  "Jr. Phillip Cantu": {
+    "as": "Jr., Phillip Cantu"
+  },
+  "Saulo Rangel dos Santos Silva": {
+    "as": "Saulo Rangel Dos Santos Silva"
+  },
+  "Roberto Jonathan Silva cantu": {
+    "as": "Roberto Jonathan Silva Cantu"
+  },
   "Caio F.": {
     "as": "Caio Vitor Ferruci"
   },

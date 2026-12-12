@@ -19,6 +19,7 @@
     {"e":"2014-ycs-philadelphia-pa"},
     {"e":"2015-ycs-charleston"},
     {"e":"2019-ycs-chicago"},
+    {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Zachariah Eugene Perkins": [
@@ -231,6 +232,7 @@
   ],
   "Dante Rodrigo Quiroz langarica": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2025-ycs-mexico-city-mexico"},
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-wcq"}
   ],
@@ -505,9 +507,6 @@
   "Luis Angel Justiniano": [
     {"e":"2025-05-ycs-providence"}
   ],
-  "Victor Alfonso Santana-Polanco": [
-    {"e":"2025-05-ycs-providence"}
-  ],
   "Charles John Sloat": [
     {"e":"2025-05-ycs-providence"}
   ],
@@ -547,9 +546,6 @@
   "Alberith Victor Quispe Ccami": [
     {"e":"2025-ycs-lima-peru"},
     {"e":"2026-team-ycs-la-paz-bolivia"}
-  ],
-  "Dante Rodrigo Quiroz Langarica": [
-    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Nikolas Anthony Pistella": [
     {"e":"2025-ycs-vancouver"},
@@ -595,10 +591,16 @@
   "Erick Alberto Santander Pinones": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Royal G.": {
-    "as": "Royal Maher Emile Ghazzawi"
+  "Victor Alfonso Santana-Polanco": {
+    "as": "Victor Alfonso Santana Polanco"
+  },
+  "Dante Rodrigo Quiroz Langarica": {
+    "as": "Dante Rodrigo Quiroz langarica"
   },
   "Ian T.": {
     "as": "Ian Robert Tezer"
+  },
+  "Royal G.": {
+    "as": "Royal Maher Emile Ghazzawi"
   }
 }

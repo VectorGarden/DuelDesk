@@ -162,8 +162,9 @@
     {"e":"2022-11-ycs-pasadena"},
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "fabio humberto ramirez rodriguez": [
-    {"e":"201504-bogota-d-c-colombia"}
+  "Fabio Humberto Ramirez Rodriguez": [
+    {"e":"201504-bogota-d-c-colombia"},
+    {"e":"201704-ycs-bogota-colombia"}
   ],
   "Oscar Javier Saenz": [
     {"e":"201504-bogota-d-c-colombia"}
@@ -290,9 +291,6 @@
   "Rizaldo-Lazaro Bellido Jr.": [
     {"e":"2017-ycs-toronto"}
   ],
-  "Fabio Humberto Ramirez Rodriguez": [
-    {"e":"201704-ycs-bogota-colombia"}
-  ],
   "Edward Gabriel Rugerio Monterrosa": [
     {"e":"201711-san-diego-ca"},
     {"e":"2024-08-ycs-sacramento"}
@@ -337,8 +335,13 @@
     {"e":"2019-ycs-guadalajara"},
     {"e":"2024-central-america-wcq"}
   ],
-  "Cameronlee Decano Lagmay": [
-    {"e":"2018-11-sao-paulo-brazil"}
+  "Cameron Lee Decano Lagmay": [
+    {"e":"2018-11-sao-paulo-brazil"},
+    {"e":"2019-ycs-pasadena"},
+    {"e":"2020-team-ycs-las-vegas"},
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-team-ycs-las-vegas"}
   ],
   "Juliano Alan Soler": [
     {"e":"2018-11-sao-paulo-brazil"},
@@ -352,9 +355,12 @@
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
-  "Roberto Lopez Delgado": [
+  "Roberto Lopez-Delgado": [
     {"e":"2018-11-sao-paulo-brazil"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"}
+    {"e":"2019-ycs-pasadena"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"na-ygoc-2022"}
   ],
   "Jarred Hiroshi Yamada": [
     {"e":"2018-north-america-wcq"},
@@ -404,14 +410,13 @@
   ],
   "Edward Leo Ebilane Crawfoot": [
     {"e":"2019-north-america-wcq"},
+    {"e":"2019-ycs-chicago"},
+    {"e":"2019-ycs-knoxville"},
     {"e":"2020-team-ycs-las-vegas"}
   ],
   "Jesus Armando Hernandez Vargas": [
     {"e":"2019-team-ycs-lima-peru"},
     {"e":"ycs-lima-peru-2023"}
-  ],
-  "EdwardLeo Ebilane Crawfoot": [
-    {"e":"2019-ycs-chicago"}
   ],
   "Andrew T. Oliver": [
     {"e":"2019-ycs-chicago"}
@@ -419,26 +424,11 @@
   "Paten Kohl Walker": [
     {"e":"2019-ycs-knoxville"}
   ],
-  "Edwardleo Ebilane Crawfoot": [
-    {"e":"2019-ycs-knoxville"}
-  ],
-  "Roberto Lopez-Delgado": [
-    {"e":"2019-ycs-pasadena"},
-    {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"na-ygoc-2022"}
-  ],
   "Johnny Gonzalez": [
     {"e":"2019-ycs-pasadena"}
   ],
   "Larry Jesus Campos": [
     {"e":"2019-ycs-pasadena"}
-  ],
-  "Cameron Lee Decano Lagmay": [
-    {"e":"2019-ycs-pasadena"},
-    {"e":"2020-team-ycs-las-vegas"},
-    {"e":"2022-11-ycs-pasadena"},
-    {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-team-ycs-las-vegas"}
   ],
   "Joshua Alan Rose": [
     {"e":"2020-team-ycs-las-vegas"}
@@ -690,11 +680,26 @@
   "Tim Gräfe": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
-  "Brendan O.": {
-    "as": "Brendan Russell Outlaw"
+  "fabio humberto ramirez rodriguez": {
+    "as": "Fabio Humberto Ramirez Rodriguez"
+  },
+  "Cameronlee Decano Lagmay": {
+    "as": "Cameron Lee Decano Lagmay"
+  },
+  "Roberto Lopez Delgado": {
+    "as": "Roberto Lopez-Delgado"
+  },
+  "EdwardLeo Ebilane Crawfoot": {
+    "as": "Edward Leo Ebilane Crawfoot"
+  },
+  "Edwardleo Ebilane Crawfoot": {
+    "as": "Edward Leo Ebilane Crawfoot"
   },
   "Quentin J.": {
     "as": "Quentin Lemar Jenkins"
+  },
+  "Brendan O.": {
+    "as": "Brendan Russell Outlaw"
   },
   "Oliver N.": {
     "as": "Oliver Nghiem Nguyen"

@@ -134,8 +134,10 @@
     {"e":"2015-ycs-chicago"},
     {"e":"2023-north-america-wcq"}
   ],
-  "Jungsung Yi": [
-    {"e":"2015-ycs-tacoma"}
+  "Jung Sung Yi": [
+    {"e":"2015-ycs-tacoma"},
+    {"e":"2017-ycs-seattle"},
+    {"e":"2024-12-ycs-anaheim"}
   ],
   "Jose Miguel Navas Cano": [
     {"e":"201503-guatemala"}
@@ -237,9 +239,6 @@
   ],
   "Kelli Nicole Phillips": [
     {"e":"2017-ycs-pittsburgh"}
-  ],
-  "Jung-Sung Yi": [
-    {"e":"2017-ycs-seattle"}
   ],
   "Aaron Philip Thompson": [
     {"e":"2017-ycs-toronto"}
@@ -520,9 +519,6 @@
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"}
   ],
-  "Jung Sung Yi": [
-    {"e":"2024-12-ycs-anaheim"}
-  ],
   "Ricardo Barbosa Cruz": [
     {"e":"2024-central-america-wcq"}
   ],
@@ -557,10 +553,8 @@
   "Doc Cheyene Jones": [
     {"e":"2025-02-ycs-orlando"}
   ],
-  "Stephen M Frantz": [
-    {"e":"2025-02-ycs-orlando"}
-  ],
   "Stephen M. Frantz": [
+    {"e":"2025-02-ycs-orlando"},
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-north-america-wcq"},
@@ -616,6 +610,15 @@
   "Delorian Santana White": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Jungsung Yi": {
+    "as": "Jung Sung Yi"
+  },
+  "Jung-Sung Yi": {
+    "as": "Jung Sung Yi"
+  },
+  "Stephen M Frantz": {
+    "as": "Stephen M. Frantz"
+  },
   "Caspian K.": {
     "as": "Caspian Moon Kelly"
   },

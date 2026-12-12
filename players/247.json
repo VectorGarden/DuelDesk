@@ -356,8 +356,10 @@
   "Andres Felipe Suarez Pinzon": [
     {"e":"2022-latin-america-remote-duel-ycs"}
   ],
-  "L’renz Derico": [
-    {"e":"2022-remote-duel-ycs-north-america"}
+  "Lrenz Derico": [
+    {"e":"2022-remote-duel-ycs-north-america"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"na-ygoc-2022"}
   ],
   "Rodrigo Silva Fernandes": [
     {"e":"2022-remote-duel-ycs-north-america"},
@@ -392,10 +394,6 @@
   "Fernando Sanchez Mejia Jr.": [
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2024-12-ycs-anaheim"}
-  ],
-  "Lrenz Derico": [
-    {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"na-ygoc-2022"}
   ],
   "Steven Anthony Andreozzi Jr.": [
     {"e":"2023-250th-ycs-in-los-angeles"},
@@ -528,11 +526,14 @@
   "Leandro Alexander Lopez Tito": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Micah B.": {
-    "as": "Micah John Brault"
+  "L’renz Derico": {
+    "as": "Lrenz Derico"
   },
   "Kenyon A.": {
     "as": "Kenyon Christopher Allan"
+  },
+  "Micah B.": {
+    "as": "Micah John Brault"
   },
   "Samuel J.": {
     "as": "Samuel Joseph Johanson Jr."

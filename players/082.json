@@ -114,6 +114,7 @@
   "Tai-Rone Weldon Stutson": [
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2015-north-american-wcq"},
+    {"e":"2015-ycs-chicago","cut":"Top 32","deck":"Qliphorts"},
     {"e":"2016-ycs-minneapolis"},
     {"e":"2016-ycs-origins"},
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
@@ -156,9 +157,6 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
-  ],
-  "Tairone Weldon Stutson": [
-    {"e":"2015-ycs-chicago","cut":"Top 32","deck":"Qliphorts"}
   ],
   "Edward Alexander Minger": [
     {"e":"2015-ycs-chicago"},
@@ -574,17 +572,20 @@
   "July Ibarra Lujan": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Tairone Weldon Stutson": {
+    "as": "Tai-Rone Weldon Stutson"
+  },
   "Luiz N.": {
     "as": "Luiz Cordeiro da Silva Neto"
   },
   "Yuhang L.": {
     "as": "Yuhang Li"
   },
-  "Gjelil K.": {
-    "as": "Gjelil Krasniqi"
-  },
   "Jesse C.": {
     "as": "Jesse Marvin Coblentz"
+  },
+  "Gjelil K.": {
+    "as": "Gjelil Krasniqi"
   },
   "Brode C.": {
     "as": "Brode Paul Cummings"

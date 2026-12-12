@@ -125,6 +125,8 @@
     {"e":"2019-north-america-wcq"},
     {"e":"2019-ycs-pasadena"},
     {"e":"2020-team-ycs-las-vegas"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
   "Brandon Michael Hughes": [
@@ -355,6 +357,7 @@
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-richmond"},
     {"e":"2024-ycs-indianapolis"},
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2025-05-ycs-providence"},
@@ -396,14 +399,8 @@
   "João Pedro Queroga Caldas": [
     {"e":"2022-ycs-rio-de-janeiro"}
   ],
-  "jinwei liu": [
-    {"e":"202205-ycs-hartford-ct"}
-  ],
-  "Jinwei Liu": [
-    {"e":"202205-ycs-hartford-ct"},
-    {"e":"na-ygoc-2022"}
-  ],
   "Jin Wei Liu": [
+    {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-north-america-wcq"},
     {"e":"2024-north-america-wcq"},
@@ -413,7 +410,8 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"na-ygoc-2022"}
   ],
   "Joseph Thomas Sherwood": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -427,6 +425,7 @@
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2023-ycs-richmond"},
     {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"}
@@ -486,11 +485,6 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-ycs-indianapolis"}
   ],
-  "Christopher Herly Lastarria": [
-    {"e":"2023-ycs-richmond"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"na-ygoc-2022"}
-  ],
   "James Nathan Williams Jr.": [
     {"e":"2023-ycs-richmond"},
     {"e":"2024-ycs-raleigh"},
@@ -499,10 +493,6 @@
   "David Kirby Marin": [
     {"e":"2023-ycs-richmond"},
     {"e":"2024-ycs-raleigh"}
-  ],
-  "Brian Thien Vuong Du": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-north-america-wcq"}
   ],
   "Fuchi Johnny Thao": [
     {"e":"2024-08-ycs-sacramento"}
@@ -517,8 +507,12 @@
   "Ivan Gustavo Lovera": [
     {"e":"2024-12-ycs-anaheim"}
   ],
-  "Fernando Octavio Pulido Jr": [
-    {"e":"2024-12-ycs-anaheim"}
+  "Fernando Octavio Pulido Jr.": [
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Sergio Adrian Chavez Velazquez": [
     {"e":"2024-central-america-wcq"}
@@ -550,15 +544,6 @@
   ],
   "Christopher Lee Castillo": [
     {"e":"2024-ycs-raleigh"}
-  ],
-  "Garrett Calvin Mcelfresh": [
-    {"e":"2025-05-ycs-providence"}
-  ],
-  "Fernando Octavio Pulido Jr.": [
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-north-america-wcq"}
   ],
   "Neloshan Prakash": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
@@ -628,23 +613,41 @@
   "Juan Jose Arevalo Cortez": [
     {"e":"uds-2016-elsalvador"}
   ],
+  "Brian Thien Vuong Du": {
+    "as": "Brian Thien-Vuong Du"
+  },
+  "Christopher Herly Lastarria": {
+    "as": "Christopher Herly LaStarria"
+  },
+  "Jinwei Liu": {
+    "as": "Jin Wei Liu"
+  },
+  "jinwei liu": {
+    "as": "Jin Wei Liu"
+  },
+  "Garrett Calvin Mcelfresh": {
+    "as": "Garrett Calvin McElfresh"
+  },
+  "Fernando Octavio Pulido Jr": {
+    "as": "Fernando Octavio Pulido Jr."
+  },
   "Giuliano U.": {
     "as": "Giuliano Massuhiro Uehara"
-  },
-  "Tamir B.": {
-    "as": "Tamir Lawrence Brown"
-  },
-  "Gavin J.": {
-    "as": "Gavin Yiting Jiang"
   },
   "Vivek V.": {
     "as": "Vivek Mohan Vattyam"
   },
-  "Yi Z.": {
-    "as": "Yi Hui Zheng"
+  "Gavin J.": {
+    "as": "Gavin Yiting Jiang"
+  },
+  "Tamir B.": {
+    "as": "Tamir Lawrence Brown"
   },
   "Trung L.": {
     "as": "Trung Minh Le"
+  },
+  "Yi Z.": {
+    "as": "Yi Hui Zheng"
   },
   "Quaye K.": {
     "as": "Quaye Song Kennerly"

@@ -55,7 +55,10 @@
   "Roberto De Jesus Rodriguez Casas": [
     {"e":"2014-wcq-ca"},
     {"e":"2014-ycs-mexico-d-f"},
-    {"e":"2025-ycs-mexico-city-mexico"}
+    {"e":"2016-ycs-mexico-city"},
+    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2025-ycs-mexico-city-mexico"},
+    {"e":"2026-central-america-genesys-championship","f":"Genesys"}
   ],
   "Alexander Von Soto": [
     {"e":"2014-wcq-ca"},
@@ -115,8 +118,9 @@
   "Marcelo Antonio Cantor": [
     {"e":"2015-ycs-chicago"}
   ],
-  "Maximiliano Leonel Isgleas-Rubil": [
-    {"e":"2016-north-american-wcq"}
+  "Maximiliano Leonel Isgleas Rubil": [
+    {"e":"2016-north-american-wcq"},
+    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
   ],
   "Christian Enrique Gonzalez": [
     {"e":"2016-north-american-wcq"},
@@ -135,11 +139,6 @@
   "Julio Cesar Morales Gasca": [
     {"e":"2016-ycs-mexico-city"}
   ],
-  "Roberto de Jesus Rodriguez Casas": [
-    {"e":"2016-ycs-mexico-city"},
-    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
-    {"e":"2026-central-america-genesys-championship","f":"Genesys"}
-  ],
   "Ryan Clifford Cullinan": [
     {"e":"2016-ycs-origins"}
   ],
@@ -157,9 +156,6 @@
     {"e":"2018-ycs-atlanta"}
   ],
   "Edward Miller": [
-    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
-  ],
-  "Maximiliano Leonel Isgleas Rubil": [
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
   ],
   "Diego Lopez Mendoza": [
@@ -543,7 +539,8 @@
   ],
   "Justin Marlo C. Cervantes": [
     {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-03-team-ycs-las-vegas"}
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"}
   ],
   "Logan Ross Endsley": [
     {"e":"2024-north-america-wcq"}
@@ -577,9 +574,6 @@
     {"e":"2025-05-ycs-providence"}
   ],
   "Jacob Alan Mccay": [
-    {"e":"2025-10-ycs-anaheim"}
-  ],
-  "Justin Marlo C Cervantes": [
     {"e":"2025-10-ycs-anaheim"}
   ],
   "Dillon John Mykytyn Dutcher": [
@@ -644,11 +638,20 @@
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
     {"e":"2026-south-america-wcq"}
   ],
-  "Antonio S.": {
-    "as": "Antonio Salgado"
+  "Roberto de Jesus Rodriguez Casas": {
+    "as": "Roberto De Jesus Rodriguez Casas"
+  },
+  "Maximiliano Leonel Isgleas-Rubil": {
+    "as": "Maximiliano Leonel Isgleas Rubil"
+  },
+  "Justin Marlo C Cervantes": {
+    "as": "Justin Marlo C. Cervantes"
   },
   "Tristan A.": {
     "as": "Tristan Bryce Aman"
+  },
+  "Antonio S.": {
+    "as": "Antonio Salgado"
   },
   "Isaac A.": {
     "as": "Isaac Araiza"

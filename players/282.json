@@ -562,8 +562,9 @@
   "Montell Dejour Francis": [
     {"e":"2024-ycs-raleigh"}
   ],
-  "Iuri silva": [
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
+  "Iuri Silva": [
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2025-ycs-sao-paulo-brazil"}
   ],
   "Mario Fl Sanchez": [
     {"e":"2025-02-ycs-orlando"}
@@ -608,9 +609,6 @@
   "Fernando Jimenez": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
-  "Iuri Silva": [
-    {"e":"2025-ycs-sao-paulo-brazil"}
-  ],
   "Kyle Richard Fitzgerald": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
@@ -653,10 +651,13 @@
   "Jaime Alonso Tilleria Alvarez": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "James Q.": {
-    "as": "James Qian"
+  "Iuri silva": {
+    "as": "Iuri Silva"
   },
   "Leo H.": {
     "as": "Leo Kuan Ching Hwang"
+  },
+  "James Q.": {
+    "as": "James Qian"
   }
 }

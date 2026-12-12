@@ -693,8 +693,9 @@
   "2 World Champs and John": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
-  "Buffalo vs. Everybody": [
-    {"e":"2023-team-ycs-las-vegas"}
+  "Buffalo Vs. Everybody": [
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Edgar Cabrera Vargas": [
     {"e":"2023-team-ycs-mexico-city"},
@@ -740,9 +741,6 @@
     {"e":"2024-ycs-rio-de-janeiro-brazil"}
   ],
   "Huanxin Hua": [
-    {"e":"2025-03-team-ycs-las-vegas"}
-  ],
-  "Buffalo Vs. Everybody": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Gabriel Adam Kramer": [
@@ -805,6 +803,9 @@
   "Renan Santos Reis": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "Buffalo vs. Everybody": {
+    "as": "Buffalo Vs. Everybody"
+  },
   "Paris Sofikitis": {
     "as": "Paris N. Sofikitis"
   },
@@ -814,10 +815,10 @@
   "Tulio A.": {
     "as": "Tulio Joaquim Altoe"
   },
-  "Geoffrey F.": {
-    "as": "Geoffrey Christian Fox"
-  },
   "Jeffrey J.": {
     "as": "Jeffrey Michael Alexander Jones"
+  },
+  "Geoffrey F.": {
+    "as": "Geoffrey Christian Fox"
   }
 }

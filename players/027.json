@@ -2,8 +2,9 @@
   "Jason P. Nichols": [
     {"e":"11-06-indianapolis"}
   ],
-  "Eden J.A. Salins": [
-    {"e":"2011-ycs-kansas-city"}
+  "Eden J. A. Salins": [
+    {"e":"2011-ycs-kansas-city"},
+    {"e":"2013-north-american-wcq"}
   ],
   "Jeremy M. Stockfleth": [
     {"e":"2011-ycs-kansas-city"}
@@ -31,9 +32,6 @@
     {"e":"201703-uds-winter-invitational-las-vegas"},
     {"e":"2023-team-ycs-mexico-city"},
     {"e":"wcq-2016-mexico"}
-  ],
-  "Eden J. A. Salins": [
-    {"e":"2013-north-american-wcq"}
   ],
   "Manuel Alejandro Vergara Balcazar": [
     {"e":"2013-south-american-wcq-championships"}
@@ -718,6 +716,9 @@
   "Andres Miguel Postigo Huanqui": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Eden J.A. Salins": {
+    "as": "Eden J. A. Salins"
+  },
   "Arthur E.": {
     "as": "Arthur Eidelwein"
   }

@@ -315,8 +315,17 @@
     {"e":"2026-05-ycs-columbus","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"}
   ],
-  "travis drelle lynch": [
-    {"e":"2023-ycs-indianapolis"}
+  "Travis Drelle Lynch": [
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-north-america-wcq"},
+    {"e":"2026-ycs-houston","f":"Advanced"},
+    {"e":"2026-ycs-orlando","f":"Advanced"},
+    {"e":"na-ygoc-2022"}
   ],
   "Darryl Mace Bliss": [
     {"e":"2023-ycs-richmond"},
@@ -352,17 +361,6 @@
   ],
   "Jack Ho": [
     {"e":"2024-12-ycs-anaheim"}
-  ],
-  "Travis Drelle Lynch": [
-    {"e":"2024-north-america-wcq"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"na-ygoc-2022"}
   ],
   "Adam Christopher Suarez": [
     {"e":"2024-north-america-wcq"}
@@ -498,9 +496,12 @@
   "William, Jin Xing Oh": [
     {"e":"yu-gi-oh-world-championship-2013"}
   ],
-  "William Jin Xing Oh": [
-    {"e":"yu-gi-oh-world-championship-2013"}
-  ],
+  "travis drelle lynch": {
+    "as": "Travis Drelle Lynch"
+  },
+  "William Jin Xing Oh": {
+    "as": "William, Jin Xing Oh"
+  },
   "Marllon B.": {
     "as": "Marllon Christian Batista"
   },

@@ -474,9 +474,11 @@
   "Stephani Oliveira Santos": [
     {"e":"2022-ycs-rio-de-janeiro"}
   ],
-  "Marcelo Diesel da Rosa": [
+  "Marcelo Diesel Da Rosa": [
     {"e":"2022-ycs-rio-de-janeiro"},
     {"e":"2023-team-ycs-sao-paulo","cut":"Top 16"},
+    {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"2026-south-america-wcq"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Xingnan Huang": [
@@ -533,7 +535,8 @@
     {"e":"2023-team-ycs-las-vegas"}
   ],
   "D-boyz": [
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Toadally Austin": [
     {"e":"2023-team-ycs-las-vegas"}
@@ -598,9 +601,6 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
-  "D-Boyz": [
-    {"e":"2025-03-team-ycs-las-vegas"}
-  ],
   "Phillip Jay Rodriguez": [
     {"e":"2025-04-ycs-houston"},
     {"e":"2026-ycs-houston","f":"Advanced"}
@@ -639,10 +639,6 @@
   "Renato Lidio": [
     {"e":"2025-ycs-sao-paulo-brazil"}
   ],
-  "Marcelo Diesel Da Rosa": [
-    {"e":"2025-ycs-sao-paulo-brazil"},
-    {"e":"2026-south-america-wcq"}
-  ],
   "Jonathan Roy Dixon": [
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
@@ -674,6 +670,18 @@
   "Victor Hugo Calderon": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "D-Boyz": {
+    "as": "D-boyz"
+  },
+  "Dboy Z": {
+    "as": "D-boyz"
+  },
+  "Dboyz": {
+    "as": "D-boyz"
+  },
+  "Marcelo Diesel da Rosa": {
+    "as": "Marcelo Diesel Da Rosa"
+  },
   "Radu F.": {
     "as": "Radu Constantin Firtat"
   },

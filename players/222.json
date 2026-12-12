@@ -178,6 +178,7 @@
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-wcq"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
+    {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022","cut":"Top 32"},
     {"e":"remote-duel-ycs-february-2025","cut":"Top 8"},
     {"e":"remote-duel-ycs-january-2024","cut":"Top 8"},
@@ -317,9 +318,11 @@
     {"e":"2017-ycs-pittsburgh"},
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
-  "Nathanael Segarra-Valle": [
+  "Nathanael Segarra Valle": [
     {"e":"2017-ycs-pittsburgh"},
-    {"e":"2018-ycs-atlanta"}
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2018-ycs-atlanta"},
+    {"e":"2019-ycs-chicago"}
   ],
   "Henry Bryan Pachar Aldas": [
     {"e":"201704-ycs-bogota-colombia"}
@@ -340,10 +343,6 @@
     {"e":"2022-ycs-charlotte"},
     {"e":"2025-02-ycs-orlando"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
-  ],
-  "Nathanael Segarra Valle": [
-    {"e":"2018-09-200th-ycs-columbus-oh"},
-    {"e":"2019-ycs-chicago"}
   ],
   "Joseph Bernardo Navarro Coto": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
@@ -640,9 +639,6 @@
   "Mark Louie Parale": [
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "Luis Alfredo Sierra villa": [
-    {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"}
-  ],
   "Jorge Berrios": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -650,11 +646,17 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
-  "Marcelo B.": {
-    "as": "Marcelo Bruno"
+  "Luis Alfredo Sierra villa": {
+    "as": "Luis Alfredo Sierra Villa"
+  },
+  "Nathanael Segarra-Valle": {
+    "as": "Nathanael Segarra Valle"
   },
   "Samuel A.": {
     "as": "Samuel Arone Crescini Ramos Amaro"
+  },
+  "Marcelo B.": {
+    "as": "Marcelo Bruno"
   },
   "Sean N.": {
     "as": "Sean Neon Nguyen"

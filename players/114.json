@@ -174,9 +174,11 @@
   "Kevin Vance O’Donnell Jr.": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
-  "Gavin William Kunce-Siquerios": [
+  "Gavin William Kunce Siquerios": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
-    {"e":"2022-january-remote-duel-ycs"}
+    {"e":"2022-january-remote-duel-ycs"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Garald Allen Flower": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
@@ -373,10 +375,6 @@
     {"e":"2023-ycs-cancun-mexico"},
     {"e":"2024-10-cancun-mexico"}
   ],
-  "Gavin William Kunce Siquerios": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
-  ],
   "Matthew Tyler Rogers Kuczka": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
@@ -468,6 +466,9 @@
   "Yuto Kondo": [
     {"e":"yu-gi-oh-tcg-world-championship-2024","cut":"Top 4","deck":"Fiendsmith Fire King Snake-Eye"}
   ],
+  "Gavin William Kunce-Siquerios": {
+    "as": "Gavin William Kunce Siquerios"
+  },
   "Kai K.": {
     "as": "Kai Samson Koester"
   },

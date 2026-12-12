@@ -343,9 +343,11 @@
   "Angel Adolfo Rosada": [
     {"e":"2022-january-remote-duel-ycs"}
   ],
-  "Wellington Henrique Costa de Andrade": [
+  "Wellington Henrique Costa De Andrade": [
     {"e":"2022-latin-america-remote-duel-ycs"},
-    {"e":"remote-duel-ycs-january-2024"}
+    {"e":"remote-duel-ycs-february-2025"},
+    {"e":"remote-duel-ycs-january-2024"},
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Luis Uriel Bustamante Lozano": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -583,26 +585,25 @@
   "Alonso Andres Acevedo": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
-  "Wellington Henrique Costa De Andrade": [
-    {"e":"remote-duel-ycs-february-2025"},
-    {"e":"remote-duel-ycs-january-2026"}
-  ],
   "Pakawat Pamornsut": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Brian Dionicio Quinones Vargas": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Wellington Henrique Costa de Andrade": {
+    "as": "Wellington Henrique Costa De Andrade"
+  },
   "Cody E.": {
     "as": "Cody Thomas Evans"
   },
-  "Anmol S.": {
-    "as": "Anmol Ram Sharma"
+  "Koby N.": {
+    "as": "Koby Quang Huy Ngo"
   },
   "Guillermo S.": {
     "as": "Guillermo Eder Sotelo"
   },
-  "Koby N.": {
-    "as": "Koby Quang Huy Ngo"
+  "Anmol S.": {
+    "as": "Anmol Ram Sharma"
   }
 }

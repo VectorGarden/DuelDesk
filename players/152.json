@@ -659,8 +659,9 @@
   "Team casi META": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
   ],
-  "Felipe Nicezio de Aguiar Franco": [
-    {"e":"2025-ycs-buenos-aires-argentina"}
+  "Felipe Nicezio De Aguiar Franco": [
+    {"e":"2025-ycs-buenos-aires-argentina"},
+    {"e":"remote-duel-ycs-february-2025"}
   ],
   "Jorge Kevin Martinez Trigueros": [
     {"e":"2025-ycs-mexico-city-mexico"}
@@ -686,13 +687,13 @@
   "Chandler James Kinney": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Felipe Nicezio De Aguiar Franco": [
-    {"e":"remote-duel-ycs-february-2025"}
-  ],
   "Bruno Guivares Neto": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
   "Luis Alexis Robles Salguerano": [
     {"e":"ycs-lima-peru-2023"}
-  ]
+  ],
+  "Felipe Nicezio de Aguiar Franco": {
+    "as": "Felipe Nicezio De Aguiar Franco"
+  }
 }

@@ -148,11 +148,13 @@
   "David Lucas Rose": [
     {"e":"2016-ycs-providence-rhode-island"}
   ],
-  "Quenio Fabrizzio Villafuerte-Alzamora": [
-    {"e":"2016-ycs-providence-rhode-island"}
+  "Quenio Fabrizzio Villafuerte Alzamora": [
+    {"e":"2016-ycs-providence-rhode-island"},
+    {"e":"2025-05-ycs-providence"}
   ],
   "Yago Nunes Dos Santos": [
-    {"e":"2016-ycs-rio-de-janeiro"}
+    {"e":"2016-ycs-rio-de-janeiro"},
+    {"e":"2017-south-american-wcq"}
   ],
   "Keith Thomas Bihon": [
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
@@ -169,9 +171,6 @@
   ],
   "Thomas Isaiah Benjamin Wolfe Thompson": [
     {"e":"2017-north-american-wcq"}
-  ],
-  "Yago Nunes dos Santos": [
-    {"e":"2017-south-american-wcq"}
   ],
   "Kong Meng N. Vang": [
     {"e":"2017-ycs-atlanta"}
@@ -198,7 +197,15 @@
     {"e":"2019-ycs-portland"},
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2022-11-ycs-pasadena"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-08-ycs-sacramento"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"2026-04-team-ycs-las-vegas"}
   ],
   "Alexis Belmontes": [
     {"e":"201711-san-diego-ca"},
@@ -471,16 +478,6 @@
     {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"2024-north-america-wcq"}
   ],
-  "Chris Chi Tsun Ng": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-08-ycs-sacramento"},
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"2026-04-team-ycs-las-vegas"}
-  ],
   "Alan Lee Ford": [
     {"e":"2023-north-america-wcq"}
   ],
@@ -576,9 +573,6 @@
   "Erik Dante Bennett": [
     {"e":"2025-04-ycs-houston"}
   ],
-  "Quenio Fabrizzio Villafuerte Alzamora": [
-    {"e":"2025-05-ycs-providence"}
-  ],
   "Patrick Steven Johnson": [
     {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
@@ -665,6 +659,15 @@
   "wins Hideki Kawai": [
     {"e":"wcs-2010","deck":"Frog Monarch"}
   ],
+  "Quenio Fabrizzio Villafuerte-Alzamora": {
+    "as": "Quenio Fabrizzio Villafuerte Alzamora"
+  },
+  "Yago Nunes dos Santos": {
+    "as": "Yago Nunes Dos Santos"
+  },
+  "Chris Chi Tsun Ng": {
+    "as": "Chris Chi-Tsun Ng"
+  },
   "Julio B.": {
     "as": "Julio Ernesto Barrientos"
   }

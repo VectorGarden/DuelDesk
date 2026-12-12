@@ -297,8 +297,11 @@
   "Hilichs Andre Patricio Borquez Hidalgo": [
     {"e":"2018-ycs-santiago-chile"}
   ],
-  "Kellyvivian Conti Tojot": [
-    {"e":"2018-ycs-secaucus"}
+  "Kelly Vivian Conti Tojot": [
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Angel Lopez Meza": [
     {"e":"2019-03-atlanta-ga"}
@@ -358,6 +361,7 @@
   ],
   "Jean Carlo Van Camps": [
     {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Enrique Veliz Nava": [
@@ -388,15 +392,13 @@
   ],
   "Carlin William McEnroe": [
     {"e":"2022-ycs-niagara-falls"},
+    {"e":"202205-ycs-hartford-ct"},
     {"e":"2025-05-ycs-providence"}
   ],
   "David Oliveira Pereira": [
     {"e":"2022-ycs-rio-de-janeiro"},
     {"e":"2023-team-ycs-sao-paulo"},
     {"e":"2024-ycs-rio-de-janeiro-brazil"}
-  ],
-  "Carlin William MCenroe": [
-    {"e":"202205-ycs-hartford-ct"}
   ],
   "Nicholas Stockhausen": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -529,11 +531,6 @@
   "Kaitlin Marie Killian": [
     {"e":"2025-04-ycs-houston"}
   ],
-  "Kelly Vivian Conti Tojot": [
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "Luis Roberto Armenta": [
     {"e":"2025-10-ycs-anaheim"}
   ],
@@ -591,22 +588,28 @@
   "Quinterrius Javon Gilbert": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Jean Carlo Vancamps": [
-    {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
-  ],
   "Dallas Whitefield": [
     {"e":"na-ygoc-2022"}
   ],
   "Fabricio Santana Campodonio": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "Kellyvivian Conti Tojot": {
+    "as": "Kelly Vivian Conti Tojot"
+  },
+  "Jean Carlo Vancamps": {
+    "as": "Jean Carlo Van Camps"
+  },
+  "Carlin William MCenroe": {
+    "as": "Carlin William McEnroe"
+  },
+  "Bradley P.": {
+    "as": "Bradley Robert Peters"
+  },
   "Pete N.": {
     "as": "Pete Joseph Navarro"
   },
   "Jacob N.": {
     "as": "Jacob Scott Nelson"
-  },
-  "Bradley P.": {
-    "as": "Bradley Robert Peters"
   }
 }

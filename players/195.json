@@ -108,9 +108,6 @@
     {"e":"2014-ycs-toronto"},
     {"e":"2016-ycs-toronto"}
   ],
-  "Alexander E McGillvary": [
-    {"e":"2015-150th-ycs-in-columbus"}
-  ],
   "Alexander E. McGillvary": [
     {"e":"2015-150th-ycs-in-columbus"}
   ],
@@ -322,8 +319,10 @@
     {"e":"2024-ycs-indianapolis"},
     {"e":"2024-ycs-raleigh"}
   ],
-  "Jaykob Joseph-Aurele Macmillan-Corriveau": [
-    {"e":"2019-ycs-niagara-falls"}
+  "Jaykob Joseph Aurele MacMillan Corriveau": [
+    {"e":"2019-ycs-niagara-falls"},
+    {"e":"2024-10-ycs-niagara-falls"},
+    {"e":"2026-08-quebec","f":"Genesys"}
   ],
   "Kristoffer Abad": [
     {"e":"2019-ycs-niagara-falls"}
@@ -426,10 +425,6 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
-  "Jaykob Joseph Aurele MacMillan Corriveau": [
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2026-08-quebec","f":"Genesys"}
-  ],
   "Xinwei Tang": [
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-03-team-ycs-las-vegas"},
@@ -505,7 +500,8 @@
     {"e":"2025-10-ycs-anaheim"}
   ],
   "Abdou Allah Hammida": [
-    {"e":"2025-11-ycs-pittsburgh-pa"}
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2026-north-america-genesys-championship","f":"Genesys"}
   ],
   "Tauseef Scott": [
     {"e":"2025-12-rdycs-na"},
@@ -537,22 +533,28 @@
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"}
   ],
-  "AbdouAllah Hammida": [
-    {"e":"2026-north-america-genesys-championship","f":"Genesys"}
-  ],
   "Joseph Kyle Vandett": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Daniel Eduardo Guerra de la Fuente": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "Alexander E McGillvary": {
+    "as": "Alexander E. McGillvary"
+  },
+  "Jaykob Joseph-Aurele Macmillan-Corriveau": {
+    "as": "Jaykob Joseph Aurele MacMillan Corriveau"
+  },
+  "AbdouAllah Hammida": {
+    "as": "Abdou Allah Hammida"
+  },
   "Felipe N.": {
     "as": "Felipe Nienkotter"
   },
-  "Mustapha G.": {
-    "as": "Mustapha Sean Ghanem"
-  },
   "Conner M.": {
     "as": "Conner Santino Medina"
+  },
+  "Mustapha G.": {
+    "as": "Mustapha Sean Ghanem"
   }
 }

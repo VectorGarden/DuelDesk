@@ -299,9 +299,12 @@
   "Mansour Ryrese Herbin": [
     {"e":"2019-ycs-chicago"}
   ],
-  "John Malic Rivera-Arroyo": [
+  "John Malic Rivera Arroyo": [
     {"e":"2019-ycs-ft-worth"},
-    {"e":"2019-ycs-knoxville"}
+    {"e":"2019-ycs-knoxville"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-04-ycs-houston"}
   ],
   "Pedro Luis Mendez Garcia": [
     {"e":"2019-ycs-guadalajara"},
@@ -447,7 +450,8 @@
     {"e":"2023-team-ycs-sao-paulo"}
   ],
   "Dogma": [
-    {"e":"2023-team-ycs-sao-paulo"}
+    {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"2024-team-ycs-santiago-chile"}
   ],
   "Edson Runners": [
     {"e":"2023-team-ycs-sao-paulo"}
@@ -520,9 +524,6 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
-  "– DOGMA": [
-    {"e":"2024-team-ycs-santiago-chile"}
-  ],
   "Ethan Patrick Cardinal": [
     {"e":"2024-ycs-indianapolis"}
   ],
@@ -531,11 +532,6 @@
   ],
   "Steven Paul Miller": [
     {"e":"2024-ycs-raleigh"}
-  ],
-  "John Malic Rivera Arroyo": [
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-04-ycs-houston"}
   ],
   "Najith Flores Velasquez": [
     {"e":"2025-02-ycs-orlando"},
@@ -621,6 +617,15 @@
   "Hector Armando Velasquez Salvatierra": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "John Malic Rivera-Arroyo": {
+    "as": "John Malic Rivera Arroyo"
+  },
+  "TEAM KAMEN RIDER": {
+    "as": "Team Kamen Rider"
+  },
+  "– DOGMA": {
+    "as": "Dogma"
+  },
   "Bruna M.": {
     "as": "Bruna Marcela"
   }

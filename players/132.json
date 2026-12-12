@@ -450,6 +450,7 @@
   ],
   "Ivan De los Santos Novelo": [
     {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-central-america-wcq"},
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2025-10-ycs-anaheim"}
   ],
@@ -510,9 +511,6 @@
   "Gregorio Rojas": [
     {"e":"2024-12-ycs-anaheim"},
     {"e":"2025-10-ycs-anaheim"}
-  ],
-  "Ivan De Los Santos Novelo": [
-    {"e":"2024-central-america-wcq"}
   ],
   "Brian Keith Wooley": [
     {"e":"2024-north-america-wcq"},
@@ -639,6 +637,9 @@
   "Matias Fernandez Silva": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Ivan De Los Santos Novelo": {
+    "as": "Ivan De los Santos Novelo"
+  },
   "Solomon M.": {
     "as": "Solomon Moses Moran"
   },

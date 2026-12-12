@@ -340,6 +340,7 @@
   ],
   "Ryan Elliott Turner Jr.": [
     {"e":"2022-11-ycs-pasadena"},
+    {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2024-ycs-indianapolis"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
@@ -408,9 +409,6 @@
   "Jake Armand Boncal": [
     {"e":"202205-ycs-hartford-ct"}
   ],
-  "Ryan Elliott Turner Jr": [
-    {"e":"202205-ycs-hartford-ct"}
-  ],
   "Joshua James Dodson Collins": [
     {"e":"2023-05-ycs-philadelphia"}
   ],
@@ -431,7 +429,9 @@
   ],
   "Daniel Martinez-Monroy": [
     {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2024-08-ycs-sacramento"}
+    {"e":"2024-08-ycs-sacramento"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"}
   ],
   "John Induk Seo": [
     {"e":"2023-250th-ycs-in-los-angeles"},
@@ -566,10 +566,6 @@
   "William l. Stanton": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
-  "Daniel Martinez Monroy": [
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-10-ycs-anaheim"}
-  ],
   "GG Go Next": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
@@ -620,6 +616,12 @@
   "Florian Deronne": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
+  "Ryan Elliott Turner Jr": {
+    "as": "Ryan Elliott Turner Jr."
+  },
+  "Daniel Martinez Monroy": {
+    "as": "Daniel Martinez-Monroy"
+  },
   "Jonathan Q.": {
     "as": "Jonathan Quinonez"
   }

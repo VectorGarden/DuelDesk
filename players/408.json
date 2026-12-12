@@ -196,6 +196,8 @@
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
     {"e":"2023-central-america-wcq"},
     {"e":"2023-team-ycs-mexico-city"},
+    {"e":"2026-02-300th-na"},
+    {"e":"2026-central-america-wcq"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Ali Hadi Al-Ziyadi": [
@@ -211,7 +213,14 @@
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2022-11-ycs-pasadena"},
     {"e":"202205-ycs-hartford-ct"},
-    {"e":"2023-team-ycs-las-vegas","cut":"Top 16"}
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-team-ycs-las-vegas","cut":"Top 16"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-08-ycs-sacramento"},
+    {"e":"2024-10-ycs-niagara-falls"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Steven Edward Hixson": [
     {"e":"2017-north-american-wcq"}
@@ -416,6 +425,7 @@
   ],
   "Gabriel Koiama Rocha de Oliveira Lira": [
     {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"remote-duel-ycs-february-2025"}
   ],
   "Latchman Maraj": [
@@ -500,15 +510,6 @@
   ],
   "Tou Vue": [
     {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Ali Hadi Al Ziyadi": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-08-ycs-sacramento"},
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Issac Javier Peralez": [
     {"e":"2023-north-america-wcq"},
@@ -629,15 +630,8 @@
   "Marco Antonio Valles": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
-  "Gabriel Koiama Rocha De Oliveira Lira": [
-    {"e":"2025-ycs-sao-paulo-brazil"}
-  ],
   "Lucas Cavalcante Laranjeiras": [
     {"e":"2025-ycs-sao-paulo-brazil"}
-  ],
-  "Kevin Josue Fernandez De Jauregui Flores": [
-    {"e":"2026-02-300th-na"},
-    {"e":"2026-central-america-wcq"}
   ],
   "Oran Matthew Juarez Jr.": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
@@ -661,6 +655,15 @@
   "Pablo Ignacio Pizarro Peralta": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Kevin Josue Fernandez De Jauregui Flores": {
+    "as": "Kevin Josue Fernandez de Jauregui Flores"
+  },
+  "Ali Hadi Al Ziyadi": {
+    "as": "Ali Hadi Al-Ziyadi"
+  },
+  "Gabriel Koiama Rocha De Oliveira Lira": {
+    "as": "Gabriel Koiama Rocha de Oliveira Lira"
+  },
   "Niravkumar T.": {
     "as": "Niravkumar Dharmesn Tandel"
   },

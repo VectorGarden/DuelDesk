@@ -530,13 +530,10 @@
   "Angel Aguilar": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Richard james Huby": [
+  "Richard James Huby": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Marcus Anthony Diaz": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Richard James Huby": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Sinister Gaming A": [
@@ -648,7 +645,7 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "FIZTK": [
+  "Fiztk": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
   ],
   "Marcelo Jose Ferreira": [
@@ -681,6 +678,12 @@
   "Lloyde Edward Ligon 2nd": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
+  "FIZTK": {
+    "as": "Fiztk"
+  },
+  "Richard james Huby": {
+    "as": "Richard James Huby"
+  },
   "Nicolas S.": {
     "as": "Nicolas Kenzo Sugino"
   },

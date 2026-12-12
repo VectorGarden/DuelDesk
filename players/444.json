@@ -131,8 +131,9 @@
   "Eduardo Renato Molina Martinez": [
     {"e":"2014-ycs-mexico-d-f"}
   ],
-  "DonGiovanni Strickland": [
-    {"e":"2014-ycs-philadelphia-pa"}
+  "Dongiovanni Strickland": [
+    {"e":"2014-ycs-philadelphia-pa"},
+    {"e":"2019-ycs-chicago"}
   ],
   "Russell David LaParre II": [
     {"e":"2014-ycs-philadelphia-pa"},
@@ -312,11 +313,13 @@
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
     {"e":"2022-team-ycs-quito"},
     {"e":"2022-ycs-bogota-colombia"},
+    {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2023-250th-ycs-in-bogota-colombia"},
     {"e":"2023-central-america-wcq","cut":"Top 64"},
     {"e":"2023-team-ycs-mexico-city"},
     {"e":"2023-ycs-cancun-mexico"},
     {"e":"2024-central-america-wcq"},
+    {"e":"2024-ycs-guadalajara-mexico"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Paul Alexis Parada Moreno": [
@@ -331,9 +334,11 @@
   "Thomas Lee III Hillig": [
     {"e":"2018-11-sao-paulo-brazil"}
   ],
-  "Daniel Alberto Pomar-Alfaro": [
+  "Daniel Alberto Pomar Alfaro": [
     {"e":"2018-north-america-wcq"},
-    {"e":"2019-ycs-ft-worth"}
+    {"e":"2019-ycs-ft-worth"},
+    {"e":"2025-04-ycs-houston"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Daniel Lamar McGovern": [
     {"e":"2018-north-america-wcq"}
@@ -357,9 +362,6 @@
   ],
   "Hector Alberto Rodriguez Geldres": [
     {"e":"2019-team-ycs-lima-peru"}
-  ],
-  "Dongiovanni Strickland": [
-    {"e":"2019-ycs-chicago"}
   ],
   "Jason T. Stefanik": [
     {"e":"2019-ycs-chicago"}
@@ -431,9 +433,6 @@
   ],
   "Jordan Dean Ray": [
     {"e":"2022-ycs-charlotte"}
-  ],
-  "Claudio Rodrigo PerezNajera Ortega": [
-    {"e":"2022-ycs-guadalajara-mexico"}
   ],
   "Joseph Lek Phat": [
     {"e":"2022-ycs-minneapolis"}
@@ -576,19 +575,12 @@
     {"e":"2024-south-america-wcq"},
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Claudio Rodrigo Pereznajera Ortega": [
-    {"e":"2024-ycs-guadalajara-mexico"}
-  ],
   "Jayce Robert Dunford": [
     {"e":"2024-ycs-raleigh"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Greyson John Pudney": [
     {"e":"2025-02-ycs-orlando"}
-  ],
-  "Daniel Alberto Pomar Alfaro": [
-    {"e":"2025-04-ycs-houston"},
-    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Sergio Gutierrez Jr.": [
     {"e":"2025-04-ycs-houston"},
@@ -622,13 +614,11 @@
     {"e":"2026-central-america-dragon-duel-championship","f":"Dragon Duel"}
   ],
   "Antonino Steven Di Primo": [
-    {"e":"2026-north-america-genesys-championship","f":"Genesys"}
+    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Joshua Louis Rykhus": [
     {"e":"2026-north-america-genesys-championship","f":"Genesys"}
-  ],
-  "Antonino Steven Diprimo": [
-    {"e":"2026-north-america-wcq"}
   ],
   "Eduardo Andres Coello": [
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
@@ -642,6 +632,21 @@
   "that doesn’t mean they’re out of the running yet. Chris Arantes a Duelist loses a Match": [
     {"e":"wcs-2010","deck":"Blackwings"}
   ],
+  "DonGiovanni Strickland": {
+    "as": "Dongiovanni Strickland"
+  },
+  "Claudio Rodrigo PerezNajera Ortega": {
+    "as": "Claudio Rodrigo Perez Najera Ortega"
+  },
+  "Claudio Rodrigo Pereznajera Ortega": {
+    "as": "Claudio Rodrigo Perez Najera Ortega"
+  },
+  "Daniel Alberto Pomar-Alfaro": {
+    "as": "Daniel Alberto Pomar Alfaro"
+  },
+  "Antonino Steven Diprimo": {
+    "as": "Antonino Steven Di Primo"
+  },
   "Emilio T.": {
     "as": "Emilio Rafael Torres"
   },

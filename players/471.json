@@ -197,6 +197,7 @@
     {"e":"2022-ycs-rio-de-janeiro"},
     {"e":"2023-team-ycs-sao-paulo","cut":"Top 16"},
     {"e":"2024-team-ycs-santiago-chile","cut":"Top 16"},
+    {"e":"2025-south-america-wcq","cut":"Top 32"},
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-south-america-wcq"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 16"}
@@ -230,10 +231,14 @@
   "Lloyd Michael Wallace": [
     {"e":"2017-north-american-wcq"}
   ],
-  "Armond Robert-Kwaku Smith": [
+  "Armond Robert Kwaku Smith": [
     {"e":"2017-north-american-wcq"},
     {"e":"202205-ycs-hartford-ct"},
     {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Genesys","deck":"Artmage"},
+    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
   "Luke R. Orlowski": [
@@ -445,12 +450,6 @@
   "Brian Noel Rodriguez Jr.": [
     {"e":"2023-north-america-wcq"}
   ],
-  "Armond Robert Kwaku Smith": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2026-02-300th-na","f":"Genesys","deck":"Artmage"},
-    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Next Gen Gaming": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
@@ -560,9 +559,6 @@
   "Edgar Alejandro Novelo Ruiz": [
     {"e":"2025-10-ycs-anaheim"}
   ],
-  "Leonardo Silva Dos Santos": [
-    {"e":"2025-south-america-wcq","cut":"Top 32"}
-  ],
   "Alberto Josue Bonilla Quintanilla": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
   ],
@@ -618,13 +614,19 @@
   "Christian Juvenal Vizcarra": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Leonardo Silva Dos Santos": {
+    "as": "Leonardo Silva dos Santos"
+  },
+  "Armond Robert-Kwaku Smith": {
+    "as": "Armond Robert Kwaku Smith"
+  },
   "Travis G.": {
     "as": "Travis Marion Goff"
   },
-  "Lorenzo M.": {
-    "as": "Lorenzo Muselli"
-  },
   "Carlos G.": {
     "as": "Carlos Alberto Guillen"
+  },
+  "Lorenzo M.": {
+    "as": "Lorenzo Muselli"
   }
 }

@@ -29,7 +29,8 @@
   ],
   "Luis Hildelgardo Enriquez-Escalante": [
     {"e":"2014-north-american-wcq"},
-    {"e":"2014-ycs-dallas"}
+    {"e":"2014-ycs-dallas"},
+    {"e":"2015-north-american-wcq"}
   ],
   "Cody Blair McCarthy": [
     {"e":"2014-north-american-wcq"}
@@ -110,9 +111,6 @@
     {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Jake Edward Steinberger": [
-    {"e":"2015-north-american-wcq"}
-  ],
-  "Luis Hildelgardo Enriquez Escalante": [
     {"e":"2015-north-american-wcq"}
   ],
   "Aaron Roy Sowell": [
@@ -396,6 +394,7 @@
   ],
   "Delion Cortez Lance": [
     {"e":"2019-03-atlanta-ga"},
+    {"e":"2019-ycs-chicago"},
     {"e":"2023-north-america-wcq"},
     {"e":"2024-ycs-raleigh"}
   ],
@@ -405,9 +404,6 @@
   ],
   "Juan Fernando Urbano Uran": [
     {"e":"2019-uds-invitational-medellin-colombia"}
-  ],
-  "DeLion Cortez Lance": [
-    {"e":"2019-ycs-chicago"}
   ],
   "Luis Alberto Garcia Sanchez": [
     {"e":"2019-ycs-chicago"},
@@ -430,7 +426,8 @@
   "Aaron de Jesus Montes Perez": [
     {"e":"2019-ycs-guadalajara"},
     {"e":"2022-ycs-guadalajara-mexico"},
-    {"e":"2023-central-america-wcq"}
+    {"e":"2023-central-america-wcq"},
+    {"e":"2026-02-300th-na"}
   ],
   "Cristian Alejandro Nunez Gomez": [
     {"e":"2019-ycs-guadalajara"}
@@ -693,9 +690,6 @@
   "Seth Preston Timberlake Thomas": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Aaron De Jesus Montes Perez": [
-    {"e":"2026-02-300th-na"}
-  ],
   "Juan Miguel Gaeta De La Cruz": [
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
@@ -729,13 +723,22 @@
   "Garrett Michael Flowers": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Luis Hildelgardo Enriquez Escalante": {
+    "as": "Luis Hildelgardo Enriquez-Escalante"
+  },
+  "DeLion Cortez Lance": {
+    "as": "Delion Cortez Lance"
+  },
+  "Aaron De Jesus Montes Perez": {
+    "as": "Aaron de Jesus Montes Perez"
+  },
   "Eriq Joshua Hopkins": {
     "as": "Eriq Joshua W. Hopkins"
   },
-  "Taiel F.": {
-    "as": "Taiel Fernandez"
-  },
   "Arthur B.": {
     "as": "Arthur Pereira da Silva Bermann"
+  },
+  "Taiel F.": {
+    "as": "Taiel Fernandez"
   }
 }

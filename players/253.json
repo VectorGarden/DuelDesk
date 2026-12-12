@@ -37,6 +37,7 @@
     {"e":"2019-ycs-pasadena"},
     {"e":"2022-11-ycs-pasadena"},
     {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
   "Rostislav Mikhail Elkun": [
@@ -391,8 +392,10 @@
   "Christian Martin Montiel Martinez": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Alfredo Villanueva-Soria": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
+  "Alfredo Villanueva Soria": [
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Danny Lewis Thomas": [
     {"e":"2023-250th-ycs-in-los-angeles"}
@@ -401,9 +404,6 @@
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Ryan Michael Merriman": [
-    {"e":"2023-north-america-wcq"}
-  ],
-  "David Thien Duc Du": [
     {"e":"2023-north-america-wcq"}
   ],
   "Zachary Bennett Caldwell": [
@@ -466,10 +466,6 @@
   ],
   "Hoi Ching Adrian Wu": [
     {"e":"2024-10-ycs-niagara-falls"}
-  ],
-  "Alfredo Villanueva Soria": [
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Matthew Alexander Johnson": [
     {"e":"2024-north-america-wcq"}
@@ -551,6 +547,15 @@
   "Byung-Hyug Choi": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"Korea"}
   ],
+  "David Thien Duc Du": {
+    "as": "David Thien-Duc Du"
+  },
+  "Alfredo Villanueva-Soria": {
+    "as": "Alfredo Villanueva Soria"
+  },
+  "Los borbotones": {
+    "as": "Los Borbotones"
+  },
   "Cheyenne R.": {
     "as": "Cheyenne Everett Roznosky"
   },

@@ -247,15 +247,20 @@
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
   ],
-  "Phillip Adam-Abel Boothby": [
-    {"e":"2022-11-ycs-pasadena"}
+  "Phillip Adam Abel Boothby": [
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-04-ycs-houston"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Bienvenido de Jesus Estevez": [
     {"e":"2022-11-ycs-pasadena"},
     {"e":"2023-ycs-richmond"},
     {"e":"2024-ycs-raleigh"},
     {"e":"2025-05-ycs-providence"},
-    {"e":"2025-north-america-wcq"}
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Marcus Anastacio": [
     {"e":"2022-january-remote-duel-ycs"}
@@ -381,11 +386,6 @@
   "Robert Michael Walfred Walters II": [
     {"e":"2025-02-ycs-orlando"}
   ],
-  "Phillip Adam Abel Boothby": [
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-04-ycs-houston"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Josh Louis Rykhus": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
@@ -400,10 +400,6 @@
   "Steven Veras Cabrera": [
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
-  ],
-  "Bienvenido De Jesus Estevez": [
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Luis Alberto Manzano Lopez": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
@@ -458,14 +454,20 @@
   "Wook-Young Hong": [
     {"e":"yu-gi-oh-world-championship-2016","f":"Dragon Duel","deck":"Korea","cut":"Top 4"}
   ],
+  "Phillip Adam-Abel Boothby": {
+    "as": "Phillip Adam Abel Boothby"
+  },
+  "Bienvenido De Jesus Estevez": {
+    "as": "Bienvenido de Jesus Estevez"
+  },
   "Theo T.": {
     "as": "Theo Victor Tavares"
   },
-  "Ethan S.": {
-    "as": "Ethan Robert Senecal"
-  },
   "Blake J.": {
     "as": "Blake Michael Jones"
+  },
+  "Ethan S.": {
+    "as": "Ethan Robert Senecal"
   },
   "Gerardo R.": {
     "as": "Gerardo Isaac Rubalcava"

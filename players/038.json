@@ -543,11 +543,16 @@
     {"e":"2023-north-america-wcq"},
     {"e":"2023-ycs-indianapolis"}
   ],
-  "Zein Al-Abbedine Youssef": [
+  "Zein Al Abbedine Youssef": [
     {"e":"2022-remote-duel-ycs-north-america"},
     {"e":"2022-ycs-minneapolis"},
     {"e":"2022-ycs-niagara-falls"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2025-04-ycs-houston"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Raul Esteban Barrera Gomez": [
     {"e":"2022-team-ycs-quito"},
@@ -570,8 +575,12 @@
   "Dinujan Krishnakumar": [
     {"e":"2022-ycs-niagara-falls"}
   ],
-  "Christopher Chen-Ning Duong": [
-    {"e":"2022-ycs-niagara-falls"}
+  "Christopher Chen Ning Duong": [
+    {"e":"2022-ycs-niagara-falls"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2024-10-ycs-niagara-falls"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Richard Lamar Franklin": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -612,20 +621,13 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2025-north-america-wcq"}
   ],
-  "Zein Al Abbedine Youssef": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2025-04-ycs-houston"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Dauntless": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
   "Irmãos Urso": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
-  "Good at Yugioh": [
+  "Good At Yugioh": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
   "Victor Manuel Vicke Velazquez": [
@@ -643,12 +645,6 @@
   "Samuel Eduardo Garcia Zambrano": [
     {"e":"2023-ycs-santa-cruz-de-la-sierra"},
     {"e":"2024-ycs-medellin-colombia"}
-  ],
-  "Christopher Chen Ning Duong": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2024-10-ycs-niagara-falls"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Joshua Michael McFarland": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
@@ -753,6 +749,15 @@
   "Cedrik Seitz Ambul": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Zein Al-Abbedine Youssef": {
+    "as": "Zein Al Abbedine Youssef"
+  },
+  "Christopher Chen-Ning Duong": {
+    "as": "Christopher Chen Ning Duong"
+  },
+  "Good at Yugioh": {
+    "as": "Good At Yugioh"
+  },
   "Riley C.": {
     "as": "Riley Ronan Culver"
   }

@@ -1,6 +1,7 @@
 {
   "Jonathan A. Moore": [
     {"e":"2011-ycs-kansas-city"},
+    {"e":"2014-ycs-dallas"},
     {"e":"2019-ycs-chicago"}
   ],
   "Efren Julian Hoyo Ortega": [
@@ -90,9 +91,6 @@
   "Correy Denerick Lowe": [
     {"e":"2014-ycs-dallas"},
     {"e":"2016-ycs-houston-texas"}
-  ],
-  "Jonathan A Moore": [
-    {"e":"2014-ycs-dallas"}
   ],
   "Cory Richard Ewing": [
     {"e":"2014-ycs-philadelphia-pa"}
@@ -681,6 +679,9 @@
   "Arturo Tadeo Palma Garcia": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Jonathan A Moore": {
+    "as": "Jonathan A. Moore"
+  },
   "Hansi Hundsberger": {
     "as": "Hansi N. Hundsberger"
   },

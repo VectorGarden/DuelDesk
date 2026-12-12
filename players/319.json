@@ -56,8 +56,10 @@
     {"e":"2019-ycs-knoxville"},
     {"e":"2022-ycs-minneapolis"}
   ],
-  "Owen T Conway": [
-    {"e":"2014-north-american-wcq","f":"Dragon Duel"}
+  "Owen T. Conway": [
+    {"e":"2014-north-american-wcq","f":"Dragon Duel"},
+    {"e":"2015-north-american-wcq"},
+    {"e":"2016-ycs-origins"}
   ],
   "Jonathan Michael Boltz": [
     {"e":"2014-north-american-wcq"}
@@ -130,7 +132,13 @@
     {"e":"2016-ycs-providence-rhode-island"},
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
     {"e":"2018-north-america-wcq"},
-    {"e":"2018-ycs-secaucus"}
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Andrew James Campbell": [
     {"e":"2014-ycs-toronto"},
@@ -140,10 +148,6 @@
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2015-north-american-wcq"},
     {"e":"2018-ycs-memphis"}
-  ],
-  "Owen T. Conway": [
-    {"e":"2015-north-american-wcq"},
-    {"e":"2016-ycs-origins"}
   ],
   "Steve Lawrence Hughes Jr.": [
     {"e":"2015-north-american-wcq"},
@@ -249,8 +253,11 @@
     {"e":"2026-central-america-genesys-championship","f":"Genesys"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Jorge Alberto Berreras siqueiros": [
-    {"e":"2018-09-200th-ycs-mexico-city-mexico"}
+  "Jorge Alberto Berreras Siqueiros": [
+    {"e":"2018-09-200th-ycs-mexico-city-mexico"},
+    {"e":"2022-ycs-guadalajara-mexico","cut":"Top 32"},
+    {"e":"2023-central-america-wcq"},
+    {"e":"2023-team-ycs-mexico-city"}
   ],
   "Thomas Minh Quang Tran": [
     {"e":"2018-11-sao-paulo-brazil"}
@@ -395,11 +402,6 @@
     {"e":"2022-team-ycs-quito"},
     {"e":"2023-250th-ycs-in-bogota-colombia"}
   ],
-  "Jorge Alberto Berreras Siqueiros": [
-    {"e":"2022-ycs-guadalajara-mexico","cut":"Top 32"},
-    {"e":"2023-central-america-wcq"},
-    {"e":"2023-team-ycs-mexico-city"}
-  ],
   "Jose Pedro Santibanez Alviso": [
     {"e":"2022-ycs-guadalajara-mexico"}
   ],
@@ -471,14 +473,6 @@
   ],
   "Osvaldo Gomez Vazquez": [
     {"e":"2023-ycs-cancun-mexico"}
-  ],
-  "Jerome Benjamin Blackwell Lewis": [
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2023-ycs-richmond"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Roger Lee Gant": [
     {"e":"2023-ycs-indianapolis"}
@@ -602,6 +596,15 @@
   "Jhoseman Cesar Maraza Ytomacedo": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Owen T Conway": {
+    "as": "Owen T. Conway"
+  },
+  "Jerome Benjamin Blackwell Lewis": {
+    "as": "Jerome Benjamin Blackwell-Lewis"
+  },
+  "Jorge Alberto Berreras siqueiros": {
+    "as": "Jorge Alberto Berreras Siqueiros"
+  },
   "Noah T.": {
     "as": "Noah Lee Terry"
   },

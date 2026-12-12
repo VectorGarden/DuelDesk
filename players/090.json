@@ -127,7 +127,11 @@
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2022-january-remote-duel-ycs"},
     {"e":"2022-ycs-niagara-falls"},
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Yobani Alexsander Martinez": [
     {"e":"2014-ycs-dallas"},
@@ -535,12 +539,6 @@
   "Amado Rodriguez III": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Ricky Lak Hang Lee": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-11-ycs-pittsburgh-pa"}
-  ],
   "Christopher Shaw Swan": [
     {"e":"2023-north-america-wcq"}
   ],
@@ -668,6 +666,9 @@
   "Gabriel Netz": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
+  "Ricky Lak Hang Lee": {
+    "as": "Ricky Lak-Hang Lee"
+  },
   "Raleigh J.": {
     "as": "Raleigh John Jungemann"
   },

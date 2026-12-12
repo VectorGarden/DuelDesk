@@ -121,13 +121,37 @@
   "Mario Alfredo Perez de la Torre": [
     {"e":"2015-central-american-wcq"}
   ],
-  "Zachary William Bishop-Stone": [
+  "Zachary William Bishop Stone": [
     {"e":"2015-north-american-wcq"},
     {"e":"2016-north-american-wcq","cut":"Top 32"},
     {"e":"2016-ycs-minneapolis"},
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
     {"e":"201611-anaheim-ca","cut":"Top 16"},
-    {"e":"2017-north-american-wcq"}
+    {"e":"2017-north-american-wcq"},
+    {"e":"2017-ycs-seattle"},
+    {"e":"201703-uds-winter-invitational-las-vegas"},
+    {"e":"2018-09-200th-ycs-columbus-oh","cut":"Top 16","deck":"Sky Striker"},
+    {"e":"2018-11-sao-paulo-brazil","cut":"Top 32"},
+    {"e":"2018-north-america-wcq"},
+    {"e":"2018-uds-invitational-kansas-city-mo"},
+    {"e":"2019-north-america-wcq"},
+    {"e":"2019-uds-invitational-las-vegas-nv"},
+    {"e":"2019-ycs-ft-worth"},
+    {"e":"2019-ycs-knoxville"},
+    {"e":"2019-ycs-pasadena"},
+    {"e":"2019-ycs-portland","cut":"Top 32"},
+    {"e":"2020-team-ycs-las-vegas"},
+    {"e":"2022-11-ycs-pasadena"},
+    {"e":"2022-ycs-minneapolis"},
+    {"e":"202205-ycs-hartford-ct"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2023-ycs-indianapolis"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-10-ycs-anaheim"},
+    {"e":"na-ygoc-2022"}
   ],
   "Jeremiah Augustus Traeger": [
     {"e":"2015-north-american-wcq"}
@@ -269,32 +293,6 @@
   ],
   "Fabrizio Folino": [
     {"e":"2017-ycs-pittsburgh"}
-  ],
-  "Zachary William Bishop Stone": [
-    {"e":"2017-ycs-seattle"},
-    {"e":"201703-uds-winter-invitational-las-vegas"},
-    {"e":"2018-09-200th-ycs-columbus-oh","cut":"Top 16","deck":"Sky Striker"},
-    {"e":"2018-11-sao-paulo-brazil","cut":"Top 32"},
-    {"e":"2018-north-america-wcq"},
-    {"e":"2018-uds-invitational-kansas-city-mo"},
-    {"e":"2019-north-america-wcq"},
-    {"e":"2019-uds-invitational-las-vegas-nv"},
-    {"e":"2019-ycs-ft-worth"},
-    {"e":"2019-ycs-knoxville"},
-    {"e":"2019-ycs-pasadena"},
-    {"e":"2019-ycs-portland","cut":"Top 32"},
-    {"e":"2020-team-ycs-las-vegas"},
-    {"e":"2022-11-ycs-pasadena"},
-    {"e":"2022-ycs-minneapolis"},
-    {"e":"202205-ycs-hartford-ct"},
-    {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-team-ycs-las-vegas"},
-    {"e":"2023-ycs-indianapolis"},
-    {"e":"2023-ycs-richmond"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-10-ycs-anaheim"},
-    {"e":"na-ygoc-2022"}
   ],
   "Frans Richard Sutantodinata": [
     {"e":"2017-ycs-seattle"},
@@ -469,8 +467,9 @@
   "Juan Rodriguez Loza": [
     {"e":"2022-ycs-guadalajara-mexico"}
   ],
-  "Edward De-Ji Su": [
-    {"e":"2022-ycs-niagara-falls"}
+  "Edward De Ji Su": [
+    {"e":"2022-ycs-niagara-falls"},
+    {"e":"2025-02-ycs-orlando"}
   ],
   "Tyler Cole Stuckey": [
     {"e":"202205-ycs-hartford-ct"}
@@ -620,9 +619,6 @@
   "Luke Edward Wills": [
     {"e":"2024-ycs-raleigh"}
   ],
-  "Edward De Ji Su": [
-    {"e":"2025-02-ycs-orlando"}
-  ],
   "Brandon Villanueva Hernandez": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
@@ -676,6 +672,7 @@
   ],
   "Rafael Alencar Adelino de Lima": [
     {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024"}
   ],
   "Thomas Allen Park": [
@@ -715,15 +712,21 @@
   "Esteban de Jesus Alvarez Caballero": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Rafael Alencar Adelino De Lima": [
-    {"e":"remote-duel-ycs-february-2025"}
-  ],
   "Jhonathan Jorge Julca Berrios": [
     {"e":"ycs-lima-peru-2023"}
   ],
   "Samuel Beboux": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
+  "Zachary William Bishop-Stone": {
+    "as": "Zachary William Bishop Stone"
+  },
+  "Edward De-Ji Su": {
+    "as": "Edward De Ji Su"
+  },
+  "Rafael Alencar Adelino De Lima": {
+    "as": "Rafael Alencar Adelino de Lima"
+  },
   "Grabiel M.": {
     "as": "Grabiel Jose Molina"
   },
@@ -733,10 +736,10 @@
   "Mitchell D.": {
     "as": "Mitchell Eugene Drake"
   },
-  "Benjamin D.": {
-    "as": "Benjamin John Dunn"
-  },
   "Zohair K.": {
     "as": "Zohair Ismail Khan"
+  },
+  "Benjamin D.": {
+    "as": "Benjamin John Dunn"
   }
 }

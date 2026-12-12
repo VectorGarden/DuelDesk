@@ -323,8 +323,9 @@
     {"e":"2022-ycs-charlotte"},
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Emmanuel Hermosa-Reyes": [
-    {"e":"2022-ycs-charlotte"}
+  "Emmanuel Hermosa Reyes": [
+    {"e":"2022-ycs-charlotte"},
+    {"e":"2024-ycs-raleigh"}
   ],
   "Matthew Shane Wright": [
     {"e":"2022-ycs-charlotte"},
@@ -384,8 +385,10 @@
   "Juan Castaneda Gerena": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
   ],
-  "Roque Misael Lopez-Gutierrez": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
+  "Roque Misael Lopez Gutierrez": [
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-10-ycs-anaheim"}
   ],
   "Ernie Aranda": [
     {"e":"2023-250th-ycs-in-los-angeles"}
@@ -440,10 +443,6 @@
   "Eric Gonzalez Guzman": [
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "Roque Misael Lopez Gutierrez": [
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-10-ycs-anaheim"}
-  ],
   "Enrique de Jesus Barrera Martinez": [
     {"e":"2024-central-america-wcq"}
   ],
@@ -472,9 +471,6 @@
   ],
   "Caleb Jordan Banks": [
     {"e":"2024-ycs-indianapolis"}
-  ],
-  "Emmanuel Hermosa Reyes": [
-    {"e":"2024-ycs-raleigh"}
   ],
   "Domenico Davide Valentino Santo": [
     {"e":"2024-ycs-raleigh"},
@@ -563,6 +559,12 @@
   "Edwin De Jesus Arceo Loria": [
     {"e":"wcq-2016-mexico"}
   ],
+  "Emmanuel Hermosa-Reyes": {
+    "as": "Emmanuel Hermosa Reyes"
+  },
+  "Roque Misael Lopez-Gutierrez": {
+    "as": "Roque Misael Lopez Gutierrez"
+  },
   "Joshua Joseph Distura": {
     "as": "Joshua Joseph Z. Distura"
   },

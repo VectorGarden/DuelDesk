@@ -126,6 +126,7 @@
   ],
   "Bryan Kevin Sanders Jr.": [
     {"e":"2014-ycs-philadelphia-pa"},
+    {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-north-america-wcq"},
     {"e":"2023-ycs-richmond"},
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -323,7 +324,8 @@
     {"e":"2025-10-ycs-anaheim"}
   ],
   "Dillon Brady O’Brien": [
-    {"e":"2018-ycs-secaucus"}
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Kevin Daniel Martinez": [
     {"e":"2018-ycs-secaucus"}
@@ -534,9 +536,6 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Bryan Kevin Sanders Jr": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
   "Zachary Ryan Wells": [
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -714,9 +713,6 @@
   "James Edward Newkirk II": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
-  "Dillon Brady OBrien": [
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
-  ],
   "Wesley Albert Harvey Jr.": [
     {"e":"2026-05-ycs-columbus","f":"Genesys"}
   ],
@@ -751,6 +747,12 @@
   "Diego Alonso Pinto": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Bryan Kevin Sanders Jr": {
+    "as": "Bryan Kevin Sanders Jr."
+  },
+  "Dillon Brady OBrien": {
+    "as": "Dillon Brady O’Brien"
+  },
   "Ricardo Q.": {
     "as": "Ricardo Quintanilla"
   },

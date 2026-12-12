@@ -267,7 +267,10 @@
   "Jesus Alberto Paez-Ornelas": [
     {"e":"201703-uds-winter-invitational-las-vegas"},
     {"e":"2023-250th-ycs-in-los-angeles"},
-    {"e":"2023-team-ycs-las-vegas"}
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-02-team-ycs-las-vegas-nv"},
+    {"e":"2026-04-team-ycs-las-vegas"}
   ],
   "Erick Eliceo Ramirez": [
     {"e":"201711-san-diego-ca"},
@@ -473,11 +476,6 @@
   "Gilbert Brandon Parga": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Jesus Alberto Paez Ornelas": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"2026-04-team-ycs-las-vegas"}
-  ],
   "Alexandro Isaiah Cabral Loredo": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
@@ -637,16 +635,19 @@
   "Jonathan Morales Valverde": [
     {"e":"remote-duel-ycs-february-2025"}
   ],
+  "Jesus Alberto Paez Ornelas": {
+    "as": "Jesus Alberto Paez-Ornelas"
+  },
   "MAteus O.": {
     "as": "MAteus Takes Okasaki"
   },
-  "Thomas W.": {
-    "as": "Thomas John Williams"
+  "Ruben S.": {
+    "as": "Ruben June Salazar"
   },
   "Zachary M.": {
     "as": "Zachary Michael Moede"
   },
-  "Ruben S.": {
-    "as": "Ruben June Salazar"
+  "Thomas W.": {
+    "as": "Thomas John Williams"
   }
 }

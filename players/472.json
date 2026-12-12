@@ -534,8 +534,11 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Robert Cody. Stevens": [
-    {"e":"2023-05-ycs-philadelphia"}
+  "Robert Cody Stevens": [
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Wilfer Adrisan Tovar Godoy": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
@@ -632,11 +635,6 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
-  "Robert Cody Stevens": [
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"}
-  ],
   "Jonathan Kenneth Eng": [
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-north-america-wcq"},
@@ -705,6 +703,9 @@
   "Marc Alan Durigon": [
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
+  "Robert Cody. Stevens": {
+    "as": "Robert Cody Stevens"
+  },
   "Azad D.": {
     "as": "Azad Deihim"
   },

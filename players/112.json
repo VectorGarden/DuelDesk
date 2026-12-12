@@ -175,8 +175,9 @@
   "Christopher Nelson Vincent": [
     {"e":"2016-ycs-providence-rhode-island"}
   ],
-  "Kyle Joseph Albin-Szumowski": [
-    {"e":"2016-ycs-providence-rhode-island"}
+  "Kyle Joseph Albin Szumowski": [
+    {"e":"2016-ycs-providence-rhode-island"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "George Barcham": [
     {"e":"2016-ycs-toronto"},
@@ -617,9 +618,6 @@
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "Kyle Joseph Albin Szumowski": [
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "Tyler Welch Peterson": [
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
@@ -665,5 +663,8 @@
   ],
   "Carlos Omar Ramirez Carrillo": [
     {"e":"wcq-2016-mexico"}
-  ]
+  ],
+  "Kyle Joseph Albin-Szumowski": {
+    "as": "Kyle Joseph Albin Szumowski"
+  }
 }

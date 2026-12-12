@@ -94,7 +94,8 @@
   ],
   "Felipe Andres Celsi Rauscher": [
     {"e":"2013-south-american-wcq-championships"},
-    {"e":"201603-santiago-chile"}
+    {"e":"201603-santiago-chile"},
+    {"e":"2023-ycs-santiago-chile"}
   ],
   "Silvio Andres Gamboa Alarcon": [
     {"e":"2013-south-american-wcq-championships"},
@@ -136,16 +137,13 @@
   "Deon Tyear Smith": [
     {"e":"2014-ycs-philadelphia-pa"}
   ],
-  "Xavier T Swift": [
+  "Xavier T. Swift": [
     {"e":"2015-150th-ycs-in-columbus"}
   ],
   "Caleb Foster Pierce": [
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
-  ],
-  "Xavier T. Swift": [
-    {"e":"2015-150th-ycs-in-columbus"}
   ],
   "Aldo Eduardo Zenteno Leon": [
     {"e":"2015-central-american-wcq"},
@@ -347,7 +345,8 @@
     {"e":"2019-ycs-chicago"}
   ],
   "Evan Richardson, Gonzalez": [
-    {"e":"2019-ycs-ft-worth"}
+    {"e":"2019-ycs-ft-worth"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Cristian Filiberto Garibo de la Fuente": [
     {"e":"2019-ycs-guadalajara"},
@@ -487,9 +486,6 @@
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2025-ycs-vancouver"}
   ],
-  "felipe andres celsi rauscher": [
-    {"e":"2023-ycs-santiago-chile"}
-  ],
   "Jacob Aaron Miller": [
     {"e":"2023-ycs-vancouver"},
     {"e":"2025-north-america-wcq"},
@@ -556,9 +552,6 @@
     {"e":"2025-04-ycs-houston"},
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
-  "dhorm-dhanwant rajaram": [
-    {"e":"2025-05-ycs-providence"}
-  ],
   "Dhorm Dhanwant Rajaram": [
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
@@ -583,9 +576,6 @@
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
-  "Evan Richardson Gonzalez": [
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "Jimmy Frank Curry Jr.": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
@@ -607,6 +597,18 @@
   "Lucas Constanzo": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "felipe andres celsi rauscher": {
+    "as": "Felipe Andres Celsi Rauscher"
+  },
+  "Xavier T Swift": {
+    "as": "Xavier T. Swift"
+  },
+  "Evan Richardson Gonzalez": {
+    "as": "Evan Richardson, Gonzalez"
+  },
+  "dhorm-dhanwant rajaram": {
+    "as": "Dhorm Dhanwant Rajaram"
+  },
   "Edward K.": {
     "as": "Edward J. Kim"
   }

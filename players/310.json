@@ -397,16 +397,8 @@
   "Sam Albertus": [
     {"e":"202205-ycs-hartford-ct"}
   ],
-  "Kevin ANTHONY Mendoza": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Fernando Lucas": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
-  "Juan Francisco Navarro Valencia": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
   "Kevin Anthony Mendoza": [
+    {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-north-america-remote-duel-ycs"},
     {"e":"2023-north-america-wcq"},
     {"e":"2024-02-team-ycs-las-vegas-nv"},
@@ -417,6 +409,12 @@
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-ycs-houston","f":"Advanced"}
+  ],
+  "Fernando Lucas": [
+    {"e":"2023-250th-ycs-in-los-angeles"}
+  ],
+  "Juan Francisco Navarro Valencia": [
+    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Fernando Rodrigo Sanchez": [
     {"e":"2023-north-america-wcq"}
@@ -558,6 +556,9 @@
   "Sidney Taylor": [
     {"e":"na-ygoc-2022"}
   ],
+  "Kevin ANTHONY Mendoza": {
+    "as": "Kevin Anthony Mendoza"
+  },
   "John Pham": {
     "as": "John Q Pham"
   },

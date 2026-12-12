@@ -413,9 +413,6 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2023-ycs-richmond"}
   ],
-  "Nelson Caraballo Jr": [
-    {"e":"2022-ycs-minneapolis"}
-  ],
   "Paulo Roberto da Rocha": [
     {"e":"2022-ycs-rio-de-janeiro"},
     {"e":"2023-team-ycs-sao-paulo"},
@@ -424,8 +421,9 @@
   "Cesar Ivan Corredor Moreno": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
   ],
-  "diego alejandro martinez acosta": [
-    {"e":"2023-250th-ycs-in-bogota-colombia"}
+  "Diego Alejandro Martinez Acosta": [
+    {"e":"2023-250th-ycs-in-bogota-colombia"},
+    {"e":"2025-south-america-wcq"}
   ],
   "Jose David Bernal Tellez": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
@@ -576,9 +574,6 @@
   "Connor James McKisson": [
     {"e":"2025-north-america-wcq"}
   ],
-  "Diego Alejandro Martinez Acosta": [
-    {"e":"2025-south-america-wcq"}
-  ],
   "Christian Alfredo Alfaro": [
     {"e":"2025-team-ycs-san-salvador-el-salvador"}
   ],
@@ -637,13 +632,19 @@
   "Luis Angel Huillcaya Luyo": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Weijian F.": {
-    "as": "Weijian Fang"
+  "Nelson Caraballo Jr": {
+    "as": "Nelson Caraballo Jr."
+  },
+  "diego alejandro martinez acosta": {
+    "as": "Diego Alejandro Martinez Acosta"
+  },
+  "Samuel Y.": {
+    "as": "Samuel Siwon You"
   },
   "Derek M.": {
     "as": "Derek Charles Mead"
   },
-  "Samuel Y.": {
-    "as": "Samuel Siwon You"
+  "Weijian F.": {
+    "as": "Weijian Fang"
   }
 }

@@ -404,8 +404,11 @@
   "Anthony Levirn Carter Jr.": [
     {"e":"2024-ycs-raleigh"}
   ],
-  "Jungho Lim": [
-    {"e":"2024-ycs-raleigh"}
+  "Jung Ho Lim": [
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Israel Gutierrez": [
     {"e":"2024-ycs-raleigh"}
@@ -439,11 +442,6 @@
   ],
   "Robert David Evans II": [
     {"e":"2025-05-ycs-providence"}
-  ],
-  "Jung Ho Lim": [
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Ramon Jimenez-Torres Jr": [
     {"e":"2025-10-ycs-anaheim"}
@@ -496,5 +494,8 @@
   ],
   "Ian Felipe Alves da Silva": [
     {"e":"remote-duel-ycs-february-2025"}
-  ]
+  ],
+  "Jungho Lim": {
+    "as": "Jung Ho Lim"
+  }
 }

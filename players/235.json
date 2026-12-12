@@ -200,7 +200,8 @@
     {"e":"2017-north-american-wcq"}
   ],
   "Daniel De’Von Witchet": [
-    {"e":"2016-ycs-houston-texas"}
+    {"e":"2016-ycs-houston-texas"},
+    {"e":"2025-04-ycs-houston"}
   ],
   "Victor Argenis Tagle": [
     {"e":"2016-ycs-minneapolis"},
@@ -496,9 +497,6 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Daniel DeVon Witchet": [
-    {"e":"2025-04-ycs-houston"}
-  ],
   "Sinisha Daljevic": [
     {"e":"2025-04-ycs-houston"}
   ],
@@ -575,19 +573,22 @@
   "Ryan Matthew Grady": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Daniel DeVon Witchet": {
+    "as": "Daniel De’Von Witchet"
+  },
   "Dany Cortez Gomez": {
     "as": "Dany C. Cortez Gomez"
   },
   "Alef S.": {
     "as": "Alef Jonathan Souza"
   },
-  "Damien P.": {
-    "as": "Damien Estevan Pena"
+  "Dakota A.": {
+    "as": "Dakota Clint Angeloff"
   },
   "Owen P.": {
     "as": "Owen Nathaniel Pritchard"
   },
-  "Dakota A.": {
-    "as": "Dakota Clint Angeloff"
+  "Damien P.": {
+    "as": "Damien Estevan Pena"
   }
 }

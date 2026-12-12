@@ -248,7 +248,8 @@
     {"e":"2023-ycs-cancun-mexico"},
     {"e":"2024-central-america-wcq"},
     {"e":"2024-ycs-guadalajara-mexico"},
-    {"e":"2026-02-300th-na"}
+    {"e":"2026-02-300th-na"},
+    {"e":"2026-central-america-wcq"}
   ],
   "Maria Kess Flores": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"}
@@ -535,15 +536,15 @@
   "Chase Evan Benson": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
-  "VICTOR ARMANDO OLIVARES SIBAJA": [
-    {"e":"2026-central-america-wcq"}
-  ],
   "Pedro Henrique Vidal": [
     {"e":"2026-south-america-wcq"}
   ],
   "Jessie James Price": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "VICTOR ARMANDO OLIVARES SIBAJA": {
+    "as": "Victor Armando Olivares Sibaja"
+  },
   "Daniel Wirtu": {
     "as": "Daniel M Wirtu"
   },

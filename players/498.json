@@ -233,8 +233,11 @@
   "Jerel Hiram Butler": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
   ],
-  "Antonio Micale Thomas Jr": [
-    {"e":"2018-09-200th-ycs-columbus-oh"}
+  "Antonio Micale Thomas Jr.": [
+    {"e":"2018-09-200th-ycs-columbus-oh"},
+    {"e":"2018-ycs-atlanta"},
+    {"e":"2018-ycs-memphis"},
+    {"e":"2019-ycs-ft-worth"}
   ],
   "Thomas Alan Roth III": [
     {"e":"2018-09-200th-ycs-columbus-oh"}
@@ -284,11 +287,6 @@
   ],
   "Momin Yar Khan": [
     {"e":"2018-north-america-wcq"}
-  ],
-  "Antonio Micale Thomas Jr.": [
-    {"e":"2018-ycs-atlanta"},
-    {"e":"2018-ycs-memphis"},
-    {"e":"2019-ycs-ft-worth"}
   ],
   "Dustin Lee Caston": [
     {"e":"2018-ycs-memphis"},
@@ -473,9 +471,6 @@
   "Ethan Joshua Mercado Canonigo": [
     {"e":"2024-08-ycs-sacramento"}
   ],
-  "Brandon James noriega": [
-    {"e":"2024-08-ycs-sacramento"}
-  ],
   "Brandon James Noriega": [
     {"e":"2024-08-ycs-sacramento"},
     {"e":"2024-12-ycs-anaheim"},
@@ -574,6 +569,12 @@
   "Bastian Eduardo Alvarado Ardizzoni": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"}
   ],
+  "Antonio Micale Thomas Jr": {
+    "as": "Antonio Micale Thomas Jr."
+  },
+  "Brandon James noriega": {
+    "as": "Brandon James Noriega"
+  },
   "Milos Bukarica": {
     "as": "Milos B. Bukarica"
   }

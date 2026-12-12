@@ -203,6 +203,7 @@
   ],
   "Douglas De Deus Ferreira": [
     {"e":"2016-ycs-rio-de-janeiro"},
+    {"e":"2022-ycs-rio-de-janeiro"},
     {"e":"2023-team-ycs-sao-paulo"},
     {"e":"2024-ycs-rio-de-janeiro-brazil"},
     {"e":"2025-ycs-sao-paulo-brazil"},
@@ -371,6 +372,10 @@
   ],
   "Lucas Dala Paula De Oliveira Vaz": [
     {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2022-ycs-rio-de-janeiro","cut":"Top 32","deck":"Sunavalon Rikka"},
+    {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"2024-south-america-wcq","cut":"Top 64"},
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
     {"e":"2026-south-america-wcq"}
   ],
@@ -405,13 +410,6 @@
   ],
   "Deivison Tiago Guimaraes Goncalves": [
     {"e":"2022-ycs-rio-de-janeiro"}
-  ],
-  "Douglas de Deus Ferreira": [
-    {"e":"2022-ycs-rio-de-janeiro"}
-  ],
-  "Lucas Da La Paula de Oliveira Vaz": [
-    {"e":"2022-ycs-rio-de-janeiro","cut":"Top 32","deck":"Sunavalon Rikka"},
-    {"e":"2024-south-america-wcq","cut":"Top 64"}
   ],
   "Cyrus A Barba": [
     {"e":"202205-ycs-hartford-ct"}
@@ -466,10 +464,6 @@
   ],
   "Carlos Matias Ortega Montenegro": [
     {"e":"2023-team-ycs-mexico-city"}
-  ],
-  "Lucas Dala Paula de Oliveira Vaz": [
-    {"e":"2023-team-ycs-sao-paulo"},
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
   ],
   "Vitor L.": [
     {"e":"2023-team-ycs-sao-paulo"}
@@ -602,6 +596,15 @@
   "Miguel Cometivos Cabracancha": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Douglas de Deus Ferreira": {
+    "as": "Douglas De Deus Ferreira"
+  },
+  "Lucas Da La Paula de Oliveira Vaz": {
+    "as": "Lucas Dala Paula De Oliveira Vaz"
+  },
+  "Lucas Dala Paula de Oliveira Vaz": {
+    "as": "Lucas Dala Paula De Oliveira Vaz"
+  },
   "Steven Trifunoski": {
     "as": "Steven J. Trifunoski"
   },

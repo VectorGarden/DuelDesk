@@ -50,10 +50,15 @@
   "Daniel Coto": [
     {"e":"2014-ycs-mexico-d-f"}
   ],
-  "Jonathan Earl-Mark Broddy": [
+  "Jonathan Earl Mark Broddy": [
     {"e":"2014-ycs-toronto"},
     {"e":"2016-ycs-toronto"},
-    {"e":"2017-ycs-toronto"}
+    {"e":"2017-ycs-toronto"},
+    {"e":"2025-ycs-vancouver"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-north-america-wcq"}
   ],
   "Kevin Persaud": [
     {"e":"2014-ycs-toronto"}
@@ -363,8 +368,13 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-north-america-wcq"}
   ],
-  "Larson Michael Challberg-Babauta": [
+  "Larson Michael Challberg Babauta": [
     {"e":"2022-ycs-minneapolis"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2025-north-america-wcq"},
+    {"e":"2026-04-team-ycs-las-vegas","deck":"Solfachord Yummy"},
+    {"e":"2026-north-america-wcq"},
     {"e":"na-ygoc-2022"}
   ],
   "Marko Kovacevic": [
@@ -499,13 +509,6 @@
     {"e":"2026-central-america-genesys-championship","f":"Genesys"},
     {"e":"2026-central-america-wcq"}
   ],
-  "Larson Michael Challberg Babauta": [
-    {"e":"2024-north-america-wcq"},
-    {"e":"2025-03-team-ycs-las-vegas"},
-    {"e":"2025-north-america-wcq"},
-    {"e":"2026-04-team-ycs-las-vegas","deck":"Solfachord Yummy"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Diego Nahuel Gomez": [
     {"e":"2024-south-america-wcq"},
     {"e":"2024-team-ycs-santiago-chile"},
@@ -590,13 +593,6 @@
   "Raul Rashid Garcia Sabag": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
-  "Jonathan Earl Mark Broddy": [
-    {"e":"2025-ycs-vancouver"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"2026-north-america-wcq"}
-  ],
   "Michael Edward Stephens": [
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Despia Branded"},
     {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
@@ -619,20 +615,26 @@
   "Humberto Jacinto Manyari Melendez": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Altaira C.": {
-    "as": "Altaira Marie Calen"
+  "Jonathan Earl-Mark Broddy": {
+    "as": "Jonathan Earl Mark Broddy"
   },
-  "Moises C.": {
-    "as": "Moises Coronado"
+  "Larson Michael Challberg-Babauta": {
+    "as": "Larson Michael Challberg Babauta"
   },
   "Charlie S.": {
     "as": "Charlie Alexis Sanchez"
   },
-  "Sean I.": {
-    "as": "Sean Gabriel Bunsoy Ignacio"
+  "Moises C.": {
+    "as": "Moises Coronado"
+  },
+  "Altaira C.": {
+    "as": "Altaira Marie Calen"
   },
   "Kayne T.": {
     "as": "Kayne Ching Hian Tan"
+  },
+  "Sean I.": {
+    "as": "Sean Gabriel Bunsoy Ignacio"
   },
   "Dillon W.": {
     "as": "Dillon Cody Warner"

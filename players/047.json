@@ -114,7 +114,8 @@
   "Bronte Alexandre Dover-Terrettaz": [
     {"e":"2015-150th-ycs-in-columbus"},
     {"e":"2023-05-ycs-philadelphia"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2023-ycs-vancouver"}
   ],
   "Anthony Edward Greely": [
     {"e":"2015-150th-ycs-in-columbus"}
@@ -491,9 +492,6 @@
   "Ryan William Brandt": [
     {"e":"2023-ycs-vancouver"}
   ],
-  "Bronte Alexandre Dover Terrettaz": [
-    {"e":"2023-ycs-vancouver"}
-  ],
   "Rasheen P.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
@@ -610,6 +608,9 @@
   "Andres David Duschatzky": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
+  "Bronte Alexandre Dover Terrettaz": {
+    "as": "Bronte Alexandre Dover-Terrettaz"
+  },
   "Alan K.": {
     "as": "Alan Leung Wah Kwok"
   },

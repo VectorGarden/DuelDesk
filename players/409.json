@@ -475,8 +475,9 @@
   "Exodiamigos": [
     {"e":"2024-team-ycs-santiago-chile"}
   ],
-  "Two and a half man": [
-    {"e":"2024-team-ycs-santiago-chile"}
+  "Two and a Half Man": [
+    {"e":"2024-team-ycs-santiago-chile"},
+    {"e":"2025-03-team-ycs-las-vegas"}
   ],
   "Jose Alfredo Vega Basulto": [
     {"e":"2024-ycs-guadalajara-mexico"}
@@ -511,9 +512,6 @@
     {"e":"2026-north-america-wcq"},
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
-  "Two and a Half Man": [
-    {"e":"2025-03-team-ycs-las-vegas"}
-  ],
   "Ismael Terrazas Jr.": [
     {"e":"2025-04-ycs-houston"},
     {"e":"2026-ycs-houston","f":"Advanced"}
@@ -547,9 +545,6 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
-  "Heliomar Pagan-Reyes": [
-    {"e":"2025-11-ycs-pittsburgh-pa"}
   ],
   "Heliomar Pagan Reyes": [
     {"e":"2025-11-ycs-pittsburgh-pa"}
@@ -618,14 +613,23 @@
   "Larry Wade Dallmeyer": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
+  "TWO AND A HALF MAN": {
+    "as": "Two and a Half Man"
+  },
+  "Two and a half man": {
+    "as": "Two and a Half Man"
+  },
+  "Heliomar Pagan-Reyes": {
+    "as": "Heliomar Pagan Reyes"
+  },
+  "Fabian C.": {
+    "as": "Fabian David Castaneda"
+  },
   "Jesus G.": {
     "as": "Jesus October Gonzalez"
   },
   "Drew F.": {
     "as": "Drew Maxwell Fisher"
-  },
-  "Fabian C.": {
-    "as": "Fabian David Castaneda"
   },
   "Tian R.": {
     "as": "Tian Xiao Rong"

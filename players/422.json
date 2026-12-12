@@ -44,8 +44,9 @@
   "Steffan Kadeem Dwarkasingh": [
     {"e":"2015-150th-ycs-in-columbus"}
   ],
-  "Marco Gian-Antonio Greco": [
-    {"e":"2015-north-american-wcq","f":"Dragon Duel"}
+  "Marco Gian Antonio Greco": [
+    {"e":"2015-north-american-wcq","f":"Dragon Duel"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Jooseph Lee Marks": [
     {"e":"2015-north-american-wcq"}
@@ -152,7 +153,9 @@
     {"e":"2018-central-america-wcq"}
   ],
   "Gian Franco Hernando Barrios": [
-    {"e":"2018-south-america-wcq"}
+    {"e":"2018-south-america-wcq"},
+    {"e":"2019-team-ycs-lima-peru"},
+    {"e":"ycs-lima-peru-2023"}
   ],
   "Carlos Roberto Mantilla Calderon": [
     {"e":"2018-south-america-wcq"},
@@ -211,10 +214,6 @@
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-north-america-remote-duel-ycs"},
     {"e":"na-ygoc-2022"}
-  ],
-  "Gianfranco Hernando Barrios": [
-    {"e":"2019-team-ycs-lima-peru"},
-    {"e":"ycs-lima-peru-2023"}
   ],
   "Nicholas Gil Shepherd": [
     {"e":"2019-ycs-chicago"}
@@ -480,9 +479,6 @@
   "Nader Campiao Esmael": [
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
-  "Marco Gian Antonio Greco": [
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
-  ],
   "Jackson Lawrence Mattila": [
     {"e":"2026-north-america-wcq"}
   ],
@@ -517,6 +513,12 @@
   "Vinicius Dos Santos Fernades": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "Marco Gian-Antonio Greco": {
+    "as": "Marco Gian Antonio Greco"
+  },
+  "Gianfranco Hernando Barrios": {
+    "as": "Gian Franco Hernando Barrios"
+  },
   "Nicholas Huynh": {
     "as": "Nicholas P. Huynh"
   },

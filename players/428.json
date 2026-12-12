@@ -68,8 +68,29 @@
     {"e":"2019-03-atlanta-ga"},
     {"e":"2019-ycs-chicago"}
   ],
-  "Samuel H Chung": [
-    {"e":"2014-ycs-philadelphia-pa"}
+  "Samuel H. Chung": [
+    {"e":"2014-ycs-philadelphia-pa"},
+    {"e":"2015-north-american-wcq"},
+    {"e":"2016-north-american-wcq"},
+    {"e":"2016-ycs-providence-rhode-island","cut":"Top 32"},
+    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
+    {"e":"2017-north-american-wcq"},
+    {"e":"2017-ycs-pittsburgh","cut":"Top 32"},
+    {"e":"2018-09-200th-ycs-columbus-oh","cut":"Top 32"},
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2019-03-atlanta-ga"},
+    {"e":"2019-north-america-wcq"},
+    {"e":"2022-02-north-america-remote-duel-ycs"},
+    {"e":"2022-january-remote-duel-ycs","cut":"Top 32"},
+    {"e":"2022-remote-duel-ycs-north-america"},
+    {"e":"2022-ycs-charlotte"},
+    {"e":"202205-ycs-hartford-ct"},
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-remote-duel-ycs"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-team-ycs-las-vegas"},
+    {"e":"2024-11-north-america-remote-duel-ycs"},
+    {"e":"na-ygoc-2022"}
   ],
   "Jhon Silva": [
     {"e":"2014-ycs-philadelphia-pa"},
@@ -130,29 +151,6 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"na-ygoc-2022"}
-  ],
-  "Samuel H. Chung": [
-    {"e":"2015-north-american-wcq"},
-    {"e":"2016-north-american-wcq"},
-    {"e":"2016-ycs-providence-rhode-island","cut":"Top 32"},
-    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
-    {"e":"2017-north-american-wcq"},
-    {"e":"2017-ycs-pittsburgh","cut":"Top 32"},
-    {"e":"2018-09-200th-ycs-columbus-oh","cut":"Top 32"},
-    {"e":"2018-ycs-secaucus"},
-    {"e":"2019-03-atlanta-ga"},
-    {"e":"2019-north-america-wcq"},
-    {"e":"2022-02-north-america-remote-duel-ycs"},
-    {"e":"2022-january-remote-duel-ycs","cut":"Top 32"},
-    {"e":"2022-remote-duel-ycs-north-america"},
-    {"e":"2022-ycs-charlotte"},
-    {"e":"202205-ycs-hartford-ct"},
-    {"e":"2023-05-ycs-philadelphia"},
-    {"e":"2023-north-america-remote-duel-ycs"},
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-team-ycs-las-vegas"},
-    {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"na-ygoc-2022"}
   ],
   "Shawn Hill Daley": [
@@ -286,8 +284,10 @@
   "Vinicius De Oliveira Curcio": [
     {"e":"2018-11-sao-paulo-brazil"},
     {"e":"2019-south-america-wcq","cut":"Top 64"},
+    {"e":"2023-team-ycs-sao-paulo"},
     {"e":"2024-south-america-wcq"},
     {"e":"2025-south-america-wcq"},
+    {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2025-ycs-lima-peru"},
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-02-300th-na","f":"Advanced"},
@@ -484,10 +484,6 @@
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
     {"e":"2026-south-america-wcq"}
   ],
-  "Vinicius de Oliveira Curcio": [
-    {"e":"2023-team-ycs-sao-paulo"},
-    {"e":"2025-ycs-buenos-aires-argentina"}
-  ],
   "Martin Roberto Garcia Jr": [
     {"e":"2023-ycs-cancun-mexico"}
   ],
@@ -502,7 +498,8 @@
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2024-north-america-wcq"},
     {"e":"2024-ycs-raleigh"},
-    {"e":"2025-02-ycs-orlando"}
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Antonio Stephen Domingo Alvarez": [
     {"e":"2023-ycs-vancouver"}
@@ -659,9 +656,6 @@
   "Steven Wilson Valentin": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Alex ML. Chen": [
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "Colby James Taylor": [
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
@@ -674,13 +668,28 @@
   "Garbiel Alejandro Nava Mateos": [
     {"e":"2026-central-america-wcq"}
   ],
+  "Samuel H Chung": {
+    "as": "Samuel H. Chung"
+  },
+  "Vinicius de Oliveira Curcio": {
+    "as": "Vinicius De Oliveira Curcio"
+  },
+  "Alex ML. Chen": {
+    "as": "Alex Ml Chen"
+  },
+  "Bluenited Kingdom": {
+    "as": "bluenited kingdom"
+  },
+  "Nah, I’d Win": {
+    "as": "Nah I’D Win"
+  },
+  "Ira L.": {
+    "as": "Ira Eliot Lifland"
+  },
   "David Q.": {
     "as": "David Manuel Quintero"
   },
   "Sammy J.": {
     "as": "Sammy James Johnson Jr."
-  },
-  "Ira L.": {
-    "as": "Ira Eliot Lifland"
   }
 }

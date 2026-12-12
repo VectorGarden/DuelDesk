@@ -20,7 +20,8 @@
   ],
   "Jeremi Joseph Rotondi-Lelievre": [
     {"e":"2014-north-american-wcq"},
-    {"e":"2014-ycs-toronto"}
+    {"e":"2014-ycs-toronto"},
+    {"e":"2023-ycs-vancouver"}
   ],
   "Fernando Garcia Valencia": [
     {"e":"2014-wcq-ca"},
@@ -72,7 +73,8 @@
     {"e":"202205-ycs-hartford-ct"}
   ],
   "Justis Isaiah Morrell – Bucy": [
-    {"e":"2014-ycs-philadelphia-pa"}
+    {"e":"2014-ycs-philadelphia-pa"},
+    {"e":"2024-ycs-raleigh"}
   ],
   "Cheavin Kim": [
     {"e":"2014-ycs-philadelphia-pa"}
@@ -134,6 +136,7 @@
   ],
   "Kareem Nabeel El Hindawi": [
     {"e":"2016-ycs-toronto"},
+    {"e":"2019-ycs-niagara-falls","cut":"Top 16"},
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
   "Alexander Brain Manos": [
@@ -239,7 +242,8 @@
   ],
   "Alvaro Alejandro Poblete Troncoso": [
     {"e":"2018-ycs-santiago-chile"},
-    {"e":"2019-south-america-wcq"}
+    {"e":"2019-south-america-wcq"},
+    {"e":"2023-ycs-santiago-chile"}
   ],
   "Tai Armond Ulrich": [
     {"e":"2018-ycs-secaucus"},
@@ -308,9 +312,6 @@
   ],
   "Daniel Isaac Ahumada Amarizca": [
     {"e":"2019-ycs-guadalajara"}
-  ],
-  "Kareem Nabeel El-Hindawi": [
-    {"e":"2019-ycs-niagara-falls","cut":"Top 16"}
   ],
   "Victor Manuel Chavez": [
     {"e":"2019-ycs-niagara-falls"}
@@ -437,12 +438,6 @@
   "3 Booster": [
     {"e":"2023-team-ycs-sao-paulo"}
   ],
-  "alvaro alejandro poblete troncoso": [
-    {"e":"2023-ycs-santiago-chile"}
-  ],
-  "Jeremi Joseph Rotondi Lelievre": [
-    {"e":"2023-ycs-vancouver"}
-  ],
   "Andres Eduardo Tello Baez": [
     {"e":"2024-10-cancun-mexico"},
     {"e":"2024-ycs-guadalajara-mexico"},
@@ -487,9 +482,6 @@
   ],
   "Seth Owen Moore": [
     {"e":"2024-ycs-indianapolis"}
-  ],
-  "Justis Isaiah Morrell Bucy": [
-    {"e":"2024-ycs-raleigh"}
   ],
   "Joel da Silva Lorenco": [
     {"e":"2024-ycs-rio-de-janeiro-brazil"}
@@ -585,6 +577,18 @@
   "DongWon Ha": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
+  "Jeremi Joseph Rotondi Lelievre": {
+    "as": "Jeremi Joseph Rotondi-Lelievre"
+  },
+  "Justis Isaiah Morrell Bucy": {
+    "as": "Justis Isaiah Morrell – Bucy"
+  },
+  "Kareem Nabeel El-Hindawi": {
+    "as": "Kareem Nabeel El Hindawi"
+  },
+  "alvaro alejandro poblete troncoso": {
+    "as": "Alvaro Alejandro Poblete Troncoso"
+  },
   "Tanner T.": {
     "as": "Tanner Riley Louie Thompson"
   },

@@ -153,6 +153,7 @@
     {"e":"2024-undisputed-uds-championship"},
     {"e":"2024-ycs-guadalajara-mexico"},
     {"e":"2025-ycs-merida-mexico"},
+    {"e":"2025-ycs-mexico-city-mexico"},
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-wcq"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
@@ -221,8 +222,9 @@
   "Luis Diego Ulloa Munoz": [
     {"e":"2018-ycs-san-jose-costa-rica"}
   ],
-  "Gilbert Aponte-Colon": [
-    {"e":"2018-ycs-secaucus"}
+  "Gilbert Aponte Colon": [
+    {"e":"2018-ycs-secaucus"},
+    {"e":"2025-02-ycs-orlando"}
   ],
   "John Akman": [
     {"e":"2018-ycs-secaucus"},
@@ -438,6 +440,7 @@
   ],
   "Gerardo de Jesus Gutierrez Silva": [
     {"e":"2024-ycs-guadalajara-mexico"},
+    {"e":"2025-ycs-mexico-city-mexico"},
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-wcq"}
   ],
@@ -466,9 +469,6 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Gilbert Aponte Colon": [
-    {"e":"2025-02-ycs-orlando"}
-  ],
   "Brick City Bandits": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
@@ -487,12 +487,6 @@
   ],
   "Julian Humberto Herrera Rivero": [
     {"e":"2025-ycs-merida-mexico"}
-  ],
-  "Geovanny Herve Romero aviles": [
-    {"e":"2025-ycs-mexico-city-mexico"}
-  ],
-  "Gerardo De Jesus Gutierrez Silva": [
-    {"e":"2025-ycs-mexico-city-mexico"}
   ],
   "Isaiah Shaquez Damon Torain": [
     {"e":"2025-ycs-vancouver"}
@@ -522,6 +516,15 @@
   "Stefano Fabrizio Sosa Ramirez": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Geovanny Herve Romero aviles": {
+    "as": "Geovanny Herve Romero Aviles"
+  },
+  "Gilbert Aponte-Colon": {
+    "as": "Gilbert Aponte Colon"
+  },
+  "Gerardo De Jesus Gutierrez Silva": {
+    "as": "Gerardo de Jesus Gutierrez Silva"
+  },
   "Alfonso O.": {
     "as": "Alfonso Alonso Ocampo"
   },

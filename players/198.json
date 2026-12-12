@@ -13,6 +13,7 @@
     {"e":"2015-south-american-wcq"},
     {"e":"2017-uds-invitational-lima-peru"},
     {"e":"2023-ycs-santiago-chile"},
+    {"e":"2025-ycs-lima-peru"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Edgar Salazar": [
@@ -495,9 +496,6 @@
   "Lucas Nicolas Bachur": [
     {"e":"2025-ycs-buenos-aires-argentina"}
   ],
-  "Jeiner Edin Sanchez cardenas": [
-    {"e":"2025-ycs-lima-peru"}
-  ],
   "Erick Giovanni Olvera Calzada": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
@@ -545,6 +543,9 @@
     {"e":"yu-gi-oh-tcg-world-championship-2024","cut":"Top 8","deck":"Tenpai Dragon"},
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
+  "Jeiner Edin Sanchez cardenas": {
+    "as": "Jeiner Edin Sanchez Cardenas"
+  },
   "Enrique I.": {
     "as": "Enrique Ibanez"
   },

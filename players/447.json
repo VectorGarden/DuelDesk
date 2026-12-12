@@ -436,10 +436,16 @@
     {"e":"2026-ycs-houston","f":"Genesys"},
     {"e":"na-ygoc-2022","cut":"Top 32","deck":"Adventurer Dragon Link"}
   ],
-  "Aljuran Michael Harris-Eafford": [
+  "Aljuran Michael Harris Eafford": [
     {"e":"2019-north-america-wcq"},
     {"e":"202205-ycs-hartford-ct"},
-    {"e":"2023-05-ycs-philadelphia"}
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Benjamin Le Huynh": [
     {"e":"2019-north-america-wcq"}
@@ -618,14 +624,6 @@
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2024-02-team-ycs-las-vegas-nv"}
   ],
-  "Aljuran Michael Harris Eafford": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
-  ],
   "Rafael Eduardo Nigaglioni": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
@@ -797,5 +795,8 @@
   ],
   "Gino Andree Lossio Chilmaza": [
     {"e":"ycs-lima-peru-2023"}
-  ]
+  ],
+  "Aljuran Michael Harris-Eafford": {
+    "as": "Aljuran Michael Harris Eafford"
+  }
 }

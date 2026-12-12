@@ -566,6 +566,7 @@
   "Bryan Josue Leon Fallas": [
     {"e":"2024-central-america-wcq"},
     {"e":"2024-team-ycs-san-jose-costa-rica"},
+    {"e":"2024-ycs-medellin-colombia"},
     {"e":"2025-central-america-wcq"},
     {"e":"2025-ycs-mexico-city-mexico"},
     {"e":"2026-02-300th-na"},
@@ -592,9 +593,6 @@
   ],
   "Jefferson Wangmeng Yang": [
     {"e":"2024-ycs-indianapolis"}
-  ],
-  "Bryan josue Leon Fallas": [
-    {"e":"2024-ycs-medellin-colombia"}
   ],
   "Thomas Michael Trifari": [
     {"e":"2024-ycs-raleigh"}
@@ -685,6 +683,9 @@
   "Sebastian Andres Valenzuela Catalan": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"}
   ],
+  "Bryan josue Leon Fallas": {
+    "as": "Bryan Josue Leon Fallas"
+  },
   "Valan Z.": {
     "as": "Valan Joseph Zuccolillo"
   },

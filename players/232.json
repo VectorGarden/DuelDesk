@@ -246,9 +246,11 @@
   "Gustavo Isaac Lopez Tortolero": [
     {"e":"2016-ycs-mexico-city"}
   ],
-  "Lucas Santos de Aquino": [
+  "Lucas Santos De Aquino": [
     {"e":"2016-ycs-rio-de-janeiro"},
-    {"e":"2022-latin-america-remote-duel-ycs"}
+    {"e":"2022-latin-america-remote-duel-ycs"},
+    {"e":"2023-250th-ycs-in-bogota-colombia","cut":"Top 8"},
+    {"e":"2023-south-america-wcq"}
   ],
   "Alvaro Augusto De Paula Borba": [
     {"e":"2016-ycs-rio-de-janeiro"}
@@ -483,10 +485,6 @@
   "Tristen Xavier Gonzalez": [
     {"e":"2023-05-ycs-philadelphia"}
   ],
-  "Lucas Santos De Aquino": [
-    {"e":"2023-250th-ycs-in-bogota-colombia","cut":"Top 8"},
-    {"e":"2023-south-america-wcq"}
-  ],
   "Dylan Shinpoo Lee": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
@@ -684,6 +682,9 @@
   "Gerardo Adrian Flores Alvarado": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Lucas Santos de Aquino": {
+    "as": "Lucas Santos De Aquino"
+  },
   "Bruno K.": {
     "as": "Bruno Silvano Kruger"
   },

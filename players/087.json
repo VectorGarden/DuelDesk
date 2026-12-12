@@ -254,8 +254,9 @@
     {"e":"201704-ycs-bogota-colombia"},
     {"e":"2023-250th-ycs-in-bogota-colombia"}
   ],
-  "Bartolome Emmanuel Bello-Hernandez": [
-    {"e":"201711-san-diego-ca"}
+  "Bartolome Emmanuel Bello Hernandez": [
+    {"e":"201711-san-diego-ca"},
+    {"e":"2023-250th-ycs-in-los-angeles"}
   ],
   "Blake Michael Jones": [
     {"e":"2018-09-200th-ycs-columbus-oh"},
@@ -422,9 +423,6 @@
   "Nicholas Edward DiNapoli-Hornick": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Bartolome Emmanuel Bello Hernandez": [
-    {"e":"2023-250th-ycs-in-los-angeles"}
-  ],
   "Jesus Armando Ramirez": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
@@ -556,6 +554,9 @@
   "Jie Rui Zhang": [
     {"e":"yu-gi-oh-tcg-world-championship-2026"}
   ],
+  "Bartolome Emmanuel Bello-Hernandez": {
+    "as": "Bartolome Emmanuel Bello Hernandez"
+  },
   "Jarred R.": {
     "as": "Jarred Charles Randolph"
   },

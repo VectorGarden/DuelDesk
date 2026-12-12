@@ -248,8 +248,10 @@
   "Steven Arthur Sumayo": [
     {"e":"2016-ycs-toronto"}
   ],
-  "James Avery Latta-Raines": [
-    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
+  "James Avery Latta Raines": [
+    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
+    {"e":"2024-ycs-indianapolis"},
+    {"e":"2025-02-ycs-orlando"}
   ],
   "Anthony Corderel Ewing": [
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
@@ -575,10 +577,6 @@
   "Chuong Chii Qiu wen": [
     {"e":"2024-team-ycs-santiago-chile"}
   ],
-  "James Avery Latta Raines": [
-    {"e":"2024-ycs-indianapolis"},
-    {"e":"2025-02-ycs-orlando"}
-  ],
   "Eden John Hilton": [
     {"e":"2024-ycs-raleigh"}
   ],
@@ -670,16 +668,22 @@
   "Humberto Jose Gomez Rodriguez": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "James Avery Latta-Raines": {
+    "as": "James Avery Latta Raines"
+  },
+  "order of the white lotus": {
+    "as": "Order of the White Lotus"
+  },
   "Jonathan S.": {
     "as": "Jonathan Thomas Smith"
+  },
+  "Hursh J.": {
+    "as": "Hursh Raj Jha"
   },
   "Cameron B.": {
     "as": "Cameron Michael Bernard"
   },
   "Joseph O.": {
     "as": "Joseph Anthony Oblena"
-  },
-  "Hursh J.": {
-    "as": "Hursh Raj Jha"
   }
 }

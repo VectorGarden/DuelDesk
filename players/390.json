@@ -473,9 +473,10 @@
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-wcq"}
   ],
-  "Fabio Rodrigo Trega da Conceicao": [
+  "Fabio Rodrigo Trega Da Conceicao": [
     {"e":"2023-team-ycs-sao-paulo"},
-    {"e":"2024-ycs-rio-de-janeiro-brazil"}
+    {"e":"2024-ycs-rio-de-janeiro-brazil"},
+    {"e":"2025-ycs-sao-paulo-brazil"}
   ],
   "Ojama King": [
     {"e":"2023-team-ycs-sao-paulo"}
@@ -584,9 +585,6 @@
   "Edgar Issai Perez Rojas": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
-  "Fabio Rodrigo Trega Da Conceicao": [
-    {"e":"2025-ycs-sao-paulo-brazil"}
-  ],
   "Mitchell Cameron Williams": [
     {"e":"2025-ycs-vancouver"}
   ],
@@ -623,6 +621,9 @@
   "Stephany Michell Alvarez Castro": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Fabio Rodrigo Trega da Conceicao": {
+    "as": "Fabio Rodrigo Trega Da Conceicao"
+  },
   "Sara Q.": {
     "as": "Sara Shentao Qi"
   },

@@ -434,8 +434,9 @@
   "Daniel Alamilla Garcia": [
     {"e":"2022-ycs-guadalajara-mexico"}
   ],
-  "Hugo Nacib Ribeiro de Paula": [
-    {"e":"2022-ycs-rio-de-janeiro"}
+  "Hugo Nacib Ribeiro De Paula": [
+    {"e":"2022-ycs-rio-de-janeiro"},
+    {"e":"2026-south-america-wcq"}
   ],
   "Joshua Michael Dubuc": [
     {"e":"202205-ycs-hartford-ct"},
@@ -585,9 +586,6 @@
   "Javier Bustamante": [
     {"e":"2026-central-america-genesys-championship","f":"Genesys"}
   ],
-  "Hugo Nacib Ribeiro De Paula": [
-    {"e":"2026-south-america-wcq"}
-  ],
   "Emiliano Santos Castillo": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
@@ -597,6 +595,9 @@
   "Nicolas Cristopher Armuna Torres": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "Hugo Nacib Ribeiro de Paula": {
+    "as": "Hugo Nacib Ribeiro De Paula"
+  },
   "Guilherme L.": {
     "as": "Guilherme Ferreira Medeiros Lossio"
   },

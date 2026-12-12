@@ -474,7 +474,8 @@
     {"e":"2026-04-team-ycs-las-vegas"}
   ],
   "Shadow Games": [
-    {"e":"2023-team-ycs-sao-paulo"}
+    {"e":"2023-team-ycs-sao-paulo"},
+    {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
   "William Valencia Rodriguez": [
     {"e":"2023-ycs-cancun-mexico"}
@@ -532,9 +533,6 @@
   ],
   "John ZiQi Li": [
     {"e":"2024-08-ycs-sacramento"}
-  ],
-  "Michael Alfonso Ortiz vilchis": [
-    {"e":"2024-10-cancun-mexico"}
   ],
   "Shane Ryan Endicott Bastien": [
     {"e":"2024-10-ycs-niagara-falls"},
@@ -607,9 +605,6 @@
   "Darius Percy Burns": [
     {"e":"2026-north-america-wcq"}
   ],
-  "Shadow games": [
-    {"e":"2026-team-ycs-la-paz-bolivia"}
-  ],
   "Ricardo Mauricio Luna": [
     {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
@@ -625,6 +620,12 @@
   "Omar Andre Cordova Cordova": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Shadow games": {
+    "as": "Shadow Games"
+  },
+  "Michael Alfonso Ortiz vilchis": {
+    "as": "Michael Alfonso Ortiz Vilchis"
+  },
   "Joseph A.": {
     "as": "Joseph Inocensio Nunez Alemania"
   },

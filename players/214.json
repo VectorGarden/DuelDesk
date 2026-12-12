@@ -63,6 +63,7 @@
     {"e":"2015-north-american-wcq"},
     {"e":"2015-ycs-chicago"},
     {"e":"2016-north-american-wcq"},
+    {"e":"2017-north-american-wcq"},
     {"e":"2017-ycs-pittsburgh"},
     {"e":"2018-09-200th-ycs-columbus-oh"},
     {"e":"2019-north-america-wcq"},
@@ -205,9 +206,6 @@
   "Samuel Augustus Strand": [
     {"e":"2017-north-american-wcq"},
     {"e":"201711-san-diego-ca"}
-  ],
-  "Michael-Konrad Daigo Cho": [
-    {"e":"2017-north-american-wcq"}
   ],
   "Javier Becerra": [
     {"e":"2017-ycs-dallas"}
@@ -622,10 +620,13 @@
   "Mauricio Edward Castañeda Celis": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Manuel S.": {
-    "as": "Manuel Alejandro Sagastizado"
+  "Michael-Konrad Daigo Cho": {
+    "as": "Michael Konrad Daigo Cho"
   },
   "Jaylen S.": {
     "as": "Jaylen Maurice Santos"
+  },
+  "Manuel S.": {
+    "as": "Manuel Alejandro Sagastizado"
   }
 }

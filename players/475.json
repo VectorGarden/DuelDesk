@@ -381,8 +381,10 @@
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2022-team-ycs-quito"}
   ],
-  "Ja’Quize Ro’Shard Cross": [
-    {"e":"2022-02-north-america-remote-duel-ycs"}
+  "JaQuize RoShard Cross": [
+    {"e":"2022-02-north-america-remote-duel-ycs"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-02-ycs-orlando"}
   ],
   "Robert Anthony Solorio": [
     {"e":"2022-11-ycs-pasadena"},
@@ -538,6 +540,7 @@
   ],
   "Bryan Steven Cheng Kong": [
     {"e":"2024-ycs-guayaquil-ecuador"},
+    {"e":"2025-south-america-wcq"},
     {"e":"2025-ycs-buenos-aires-argentina"}
   ],
   "Esteban Alfonso Gracia": [
@@ -552,10 +555,6 @@
   ],
   "Pablo Abraham Ca Maldonado": [
     {"e":"2024-ycs-raleigh"}
-  ],
-  "JaQuize RoShard Cross": [
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-02-ycs-orlando"}
   ],
   "Christopher Andrew Castro": [
     {"e":"2025-02-ycs-orlando"},
@@ -572,9 +571,6 @@
   "Andrew Eamonn Sullivan": [
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-04-team-ycs-las-vegas"}
-  ],
-  "Bryan Steven Cheng kong": [
-    {"e":"2025-south-america-wcq"}
   ],
   "Jonathan Rafael Juarez": [
     {"e":"2025-ycs-buenos-aires-argentina"}
@@ -631,6 +627,15 @@
   "Mauricio Alejandro Barrientos Saavedra": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Better have it": {
+    "as": "Better Have It"
+  },
+  "Ja’Quize Ro’Shard Cross": {
+    "as": "JaQuize RoShard Cross"
+  },
+  "Bryan Steven Cheng kong": {
+    "as": "Bryan Steven Cheng Kong"
+  },
   "Omar T.": {
     "as": "Omar Torres"
   }

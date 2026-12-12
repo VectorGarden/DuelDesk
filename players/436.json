@@ -111,9 +111,13 @@
   "Dominic D’auteuil": [
     {"e":"2014-ycs-dallas"}
   ],
-  "Jose Manuel De la Cruz Jr.": [
+  "Jose Manuel Delacruz Jr.": [
     {"e":"2014-ycs-philadelphia-pa"},
-    {"e":"2022-ycs-niagara-falls"}
+    {"e":"2022-ycs-niagara-falls"},
+    {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-05-ycs-providence"},
+    {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Darrell Adam Shustock": [
     {"e":"2014-ycs-philadelphia-pa"},
@@ -478,17 +482,14 @@
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-north-america-wcq"}
   ],
-  "Joshua Vincent De Rosa": [
-    {"e":"202205-ycs-hartford-ct"}
+  "Joshua Vincent Derosa": [
+    {"e":"202205-ycs-hartford-ct"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-05-ycs-providence"}
   ],
   "Jair Eduardo Soto": [
     {"e":"2023-05-ycs-philadelphia"}
-  ],
-  "Jose Manuel Delacruz Jr.": [
-    {"e":"2023-05-ycs-philadelphia"},
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-05-ycs-providence"},
-    {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
   "Mason Alexander Clark": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -545,11 +546,6 @@
   ],
   "Marvin Alonso Rodriguez Benavides": [
     {"e":"2024-12-ycs-anaheim"}
-  ],
-  "Joshua Vincent Derosa": [
-    {"e":"2024-12-ycs-anaheim"},
-    {"e":"2025-02-ycs-orlando"},
-    {"e":"2025-05-ycs-providence"}
   ],
   "Washington Alberto Quijano": [
     {"e":"2024-ycs-guayaquil-ecuador"},
@@ -649,11 +645,17 @@
   "Renzo Vitorio Controneo Cabrera": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Vinicius S.": {
-    "as": "Vinicius Rodrigues da Silva"
+  "Jose Manuel De la Cruz Jr.": {
+    "as": "Jose Manuel Delacruz Jr."
+  },
+  "Joshua Vincent De Rosa": {
+    "as": "Joshua Vincent Derosa"
   },
   "Hygor M.": {
     "as": "Hygor Daflon Vilas Boas Morisco"
+  },
+  "Vinicius S.": {
+    "as": "Vinicius Rodrigues da Silva"
   },
   "John A.": {
     "as": "John Daniel Alexander"

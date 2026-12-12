@@ -53,15 +53,13 @@
   "Luis Eduardo Marmoleso Aguilar": [
     {"e":"2014-ycs-mexico-d-f"}
   ],
-  "Alan Joshet Gomez-Galvan": [
-    {"e":"2014-ycs-philadelphia-pa"}
+  "Alan Joshet Gomez Galvan": [
+    {"e":"2014-ycs-philadelphia-pa"},
+    {"e":"2015-north-american-wcq"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Rudy Tan": [
     {"e":"2014-ycs-toronto"}
-  ],
-  "Alan Joshet Gomez Galvan": [
-    {"e":"2015-north-american-wcq"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Manuel Aron Nunez": [
     {"e":"2015-ycs-chicago"}
@@ -105,7 +103,8 @@
   ],
   "Eduardo Emanuel Freire do Vale Oliveira": [
     {"e":"2016-ycs-rio-de-janeiro"},
-    {"e":"2025-ycs-sao-paulo-brazil"}
+    {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Vitor Borges Cataldo": [
     {"e":"2016-ycs-rio-de-janeiro"}
@@ -334,9 +333,6 @@
     {"e":"2023-team-ycs-las-vegas"},
     {"e":"2024-team-ycs-san-jose-costa-rica"}
   ],
-  "Pop1Podcast": [
-    {"e":"2023-team-ycs-las-vegas"}
-  ],
   "Two Tops and a Dream": [
     {"e":"2023-team-ycs-las-vegas"}
   ],
@@ -436,20 +432,26 @@
   "Richard Alexander King": [
     {"e":"na-ygoc-2022"}
   ],
-  "Eduardo Emanuel Freire Do Vale Oliveira": [
-    {"e":"remote-duel-ycs-january-2026"}
-  ],
   "a": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "John S.": {
-    "as": "John Bryan Salgado"
+  "Alan Joshet Gomez-Galvan": {
+    "as": "Alan Joshet Gomez Galvan"
+  },
+  "Eduardo Emanuel Freire Do Vale Oliveira": {
+    "as": "Eduardo Emanuel Freire do Vale Oliveira"
+  },
+  "Pop1Podcast": {
+    "as": "Pop 1 Podcast"
+  },
+  "Todd P.": {
+    "as": "Todd Ryan Plummer"
   },
   "Brandon E.": {
     "as": "Brandon Lyle Engelhardt"
   },
-  "Todd P.": {
-    "as": "Todd Ryan Plummer"
+  "John S.": {
+    "as": "John Bryan Salgado"
   },
   "Evan K.": {
     "as": "Evan Jay Kofford"

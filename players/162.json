@@ -344,10 +344,16 @@
   "Frederick Louis Johnson Jr.": [
     {"e":"2018-ycs-memphis"}
   ],
-  "Luis Xavier Zalazar-Dominguez": [
+  "Luis Xavier Zalazar Dominguez": [
     {"e":"2018-ycs-secaucus"},
     {"e":"2019-north-america-wcq"},
     {"e":"2023-05-ycs-philadelphia"},
+    {"e":"2023-north-america-wcq"},
+    {"e":"2023-ycs-richmond"},
+    {"e":"2024-north-america-wcq"},
+    {"e":"2024-ycs-raleigh"},
+    {"e":"2025-11-ycs-pittsburgh-pa"},
+    {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"na-ygoc-2022"}
   ],
   "Terry Diego Brown": [
@@ -470,14 +476,6 @@
   "Andres Hernandez": [
     {"e":"2023-250th-ycs-in-los-angeles"}
   ],
-  "Luis Xavier Zalazar Dominguez": [
-    {"e":"2023-north-america-wcq"},
-    {"e":"2023-ycs-richmond"},
-    {"e":"2024-north-america-wcq"},
-    {"e":"2024-ycs-raleigh"},
-    {"e":"2025-11-ycs-pittsburgh-pa"},
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "Adam Carson Staples": [
     {"e":"2023-north-america-wcq"}
   ],
@@ -529,7 +527,9 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-08-quebec","f":"Advanced","cut":"Top 8","deck":"Mitsurugi"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys","cut":"Top 4","deck":"Tellarknight"},
-    {"e":"2026-north-america-wcq"}
+    {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Carlos Oswaldo Echeverria Vargas": [
     {"e":"2024-ycs-guadalajara-mexico"},
@@ -592,10 +592,6 @@
   "Rezeq Khader": [
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
-  "Xavier Leblanc": [
-    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
-    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
-  ],
   "Wilson David Vega Perez": [
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-cartagena-colombia"}
@@ -630,6 +626,12 @@
   "Shogo Tanaka": [
     {"e":"wcs-2010","deck":"Frog Monarch"}
   ],
+  "Luis Xavier Zalazar-Dominguez": {
+    "as": "Luis Xavier Zalazar Dominguez"
+  },
+  "Xavier Leblanc": {
+    "as": "Xavier LeBlanc"
+  },
   "Ittipat A.": {
     "as": "Ittipat Arunnaveesiri"
   },

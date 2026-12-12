@@ -414,8 +414,9 @@
     {"e":"2024-north-america-wcq"},
     {"e":"2025-north-america-wcq"}
   ],
-  "Roberto Dallorto Gallegos": [
-    {"e":"2024-south-america-wcq","cut":"Top 64"}
+  "Roberto Dall’orto Gallegos": [
+    {"e":"2024-south-america-wcq","cut":"Top 64"},
+    {"e":"ycs-lima-peru-2023"}
   ],
   "Juan Pablo Alarcon Romano": [
     {"e":"2024-ycs-guadalajara-mexico"},
@@ -563,12 +564,12 @@
   "Christopher Anthony Smith": [
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
-  "Roberto Dall’orto Gallegos": [
-    {"e":"ycs-lima-peru-2023"}
-  ],
   "Shaun Jeffrey Aliwalas": [
     {"e":"yu-gi-oh-world-championship-2016","f":"Dragon Duel","deck":"Ireland"}
   ],
+  "Roberto Dallorto Gallegos": {
+    "as": "Roberto Dall’orto Gallegos"
+  },
   "Kristopher Patrick Stewart": {
     "as": "Kristopher J Patrick Stewart"
   },

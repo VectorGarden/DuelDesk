@@ -324,7 +324,8 @@
     {"e":"2018-north-america-wcq"},
     {"e":"2019-03-atlanta-ga"},
     {"e":"2019-north-america-wcq"},
-    {"e":"2023-250th-ycs-in-los-angeles"}
+    {"e":"2023-250th-ycs-in-los-angeles"},
+    {"e":"2024-north-america-wcq"}
   ],
   "Billy Thomas Locklear": [
     {"e":"2018-north-america-wcq"},
@@ -402,9 +403,6 @@
     {"e":"2024-10-ycs-niagara-falls"}
   ],
   "Charlie Y. Chou": [
-    {"e":"2019-ycs-portland"}
-  ],
-  "Robert Charles MCcallum": [
     {"e":"2019-ycs-portland"}
   ],
   "Robert Charles McCallum": [
@@ -557,9 +555,6 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
-  "Blake Nicklas Garcia Bautista": [
-    {"e":"2024-north-america-wcq"}
-  ],
   "Michael David Haygood": [
     {"e":"2024-north-america-wcq"}
   ],
@@ -673,20 +668,26 @@
   "Alejandro Manuel Estrada Maya": [
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"}
   ],
+  "Blake Nicklas Garcia Bautista": {
+    "as": "Blake Nicklas Garcia-Bautista"
+  },
+  "Robert Charles MCcallum": {
+    "as": "Robert Charles McCallum"
+  },
+  "Georgiy K.": {
+    "as": "Georgiy Andreyevich Kachurin"
+  },
   "Tekle Y.": {
     "as": "Tekle Okbamicael Yousef"
   },
   "Andrew R.": {
     "as": "Andrew Edward Rangel"
   },
-  "Georgiy K.": {
-    "as": "Georgiy Andreyevich Kachurin"
+  "Jesus C.": {
+    "as": "Jesus Chavez Campas"
   },
   "Kyle R.": {
     "as": "Kyle Alan Rohrer"
-  },
-  "Jesus C.": {
-    "as": "Jesus Chavez Campas"
   },
   "Francis N.": {
     "as": "Francis Huy Nguyen"

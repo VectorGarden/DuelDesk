@@ -93,7 +93,8 @@
     {"e":"2016-ycs-providence-rhode-island"},
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
     {"e":"2017-north-american-wcq"},
-    {"e":"2017-ycs-pittsburgh"}
+    {"e":"2017-ycs-pittsburgh"},
+    {"e":"2018-north-america-wcq"}
   ],
   "Darrell Keith Brown Jr.": [
     {"e":"2015-150th-ycs-in-columbus"},
@@ -248,9 +249,6 @@
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
     {"e":"2022-ycs-guadalajara-mexico"},
     {"e":"2023-team-ycs-mexico-city"}
-  ],
-  "Jonathan Wai-Yang Mak": [
-    {"e":"2018-north-america-wcq"}
   ],
   "Kyle Deon Edwards": [
     {"e":"2018-north-america-wcq"}
@@ -524,6 +522,9 @@
   "Hugo Daniel Gutarra Sanabria": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Jonathan Wai-Yang Mak": {
+    "as": "Jonathan Wai Yang Mak"
+  },
   "Alisson S.": {
     "as": "Alisson Lucio Januario da Silva"
   },

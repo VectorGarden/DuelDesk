@@ -62,7 +62,8 @@
   ],
   "Travonte L. Carey": [
     {"e":"2014-ycs-philadelphia-pa"},
-    {"e":"2019-ycs-chicago"}
+    {"e":"2019-ycs-chicago"},
+    {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Jonathan Justin Chan": [
     {"e":"2014-ycs-toronto"}
@@ -108,6 +109,7 @@
   ],
   "Joseph Edward LaStoria II": [
     {"e":"2016-north-american-wcq"},
+    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"},
     {"e":"2017-ycs-dallas"},
     {"e":"2020-team-ycs-las-vegas"},
     {"e":"2025-02-ycs-orlando"}
@@ -136,9 +138,6 @@
   ],
   "Renny Kane Deakle": [
     {"e":"2016-ycs-houston-texas"}
-  ],
-  "Joseph Edward Lastoria II": [
-    {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
   ],
   "Chun-Kong Angus Yeung": [
     {"e":"2016-yu-gi-oh-championship-series-atlanta-georgia"}
@@ -361,9 +360,6 @@
   "Christine Kaitlin McNeil": [
     {"e":"2022-ycs-niagara-falls"}
   ],
-  "carlos alberto marrero": [
-    {"e":"202205-ycs-hartford-ct"}
-  ],
   "Carlos Alberto Marrero": [
     {"e":"202205-ycs-hartford-ct"}
   ],
@@ -535,9 +531,6 @@
   "Jennifer Lee Beck": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
-  "Travonte L Carey": [
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
   "Erick Yair Aguilera Barrientos": [
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-wcq"}
@@ -570,6 +563,15 @@
   "Jesse Anthony Moore": [
     {"e":"na-ygoc-2022"}
   ],
+  "Travonte L Carey": {
+    "as": "Travonte L. Carey"
+  },
+  "Joseph Edward Lastoria II": {
+    "as": "Joseph Edward LaStoria II"
+  },
+  "carlos alberto marrero": {
+    "as": "Carlos Alberto Marrero"
+  },
   "Sergey Pshenichkin": {
     "as": "Sergey V. Pshenichkin"
   },

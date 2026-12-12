@@ -239,7 +239,9 @@
   ],
   "Pedro Arrizon Jr.": [
     {"e":"2018-central-america-wcq"},
-    {"e":"2024-12-ycs-anaheim"}
+    {"e":"2019-ycs-guadalajara"},
+    {"e":"2024-12-ycs-anaheim"},
+    {"e":"wcq-2016-mexico"}
   ],
   "Douglas Maxwell Tepper": [
     {"e":"2018-north-america-wcq"},
@@ -284,10 +286,6 @@
   ],
   "Rene Garces Jr.": [
     {"e":"2019-ycs-chicago"}
-  ],
-  "Pedro Arrizon Jr": [
-    {"e":"2019-ycs-guadalajara"},
-    {"e":"wcq-2016-mexico"}
   ],
   "Giovanni Montenegro": [
     {"e":"2019-ycs-pasadena"}
@@ -515,20 +513,23 @@
   "Imran Qureshi": [
     {"e":"na-ygoc-2022"}
   ],
+  "Pedro Arrizon Jr": {
+    "as": "Pedro Arrizon Jr."
+  },
   "Blair Edward Flores": {
     "as": "Blair Edward G. Flores"
-  },
-  "Calvin C.": {
-    "as": "Calvin Tam Chow"
-  },
-  "Scott A.": {
-    "as": "Scott Christian Adiconis"
   },
   "Andrei A.": {
     "as": "Andrei Perez Ativo"
   },
   "Long V.": {
     "as": "Long Ngoc Vu"
+  },
+  "Scott A.": {
+    "as": "Scott Christian Adiconis"
+  },
+  "Calvin C.": {
+    "as": "Calvin Tam Chow"
   },
   "Elliot H.": {
     "as": "Elliot Arthur Horowitz"

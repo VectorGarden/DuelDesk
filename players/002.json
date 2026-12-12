@@ -560,8 +560,9 @@
   "Javier Alberto Moreno": [
     {"e":"2025-ycs-mexico-city-mexico"}
   ],
-  "Walkleir de Souza Ferreira": [
-    {"e":"2025-ycs-sao-paulo-brazil"}
+  "Walkleir De Souza Ferreira": [
+    {"e":"2025-ycs-sao-paulo-brazil"},
+    {"e":"remote-duel-ycs-february-2025"}
   ],
   "Joao Pedro Tagliaboa": [
     {"e":"2025-ycs-sao-paulo-brazil"},
@@ -571,9 +572,6 @@
     {"e":"2025-ycs-sao-paulo-brazil"}
   ],
   "Calvin James Burkhart": [
-    {"e":"2026-02-300th-na","f":"Advanced"}
-  ],
-  "joseph A valencia": [
     {"e":"2026-02-300th-na","f":"Advanced"}
   ],
   "Joseph A. Valencia": [
@@ -603,34 +601,37 @@
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"}
   ],
-  "Walkleir De Souza Ferreira": [
-    {"e":"remote-duel-ycs-february-2025"}
-  ],
   "Alexander Juan Andia Romero": [
     {"e":"ycs-lima-peru-2023"}
   ],
   "Ying Kit Man": [
     {"e":"ycs-lima-peru-2023"}
   ],
+  "Walkleir de Souza Ferreira": {
+    "as": "Walkleir De Souza Ferreira"
+  },
+  "joseph A valencia": {
+    "as": "Joseph A. Valencia"
+  },
   "Darryl Kotton": {
     "as": "Darryl K. Kotton"
   },
   "Lenon M.": {
     "as": "Lenon De Miranda"
   },
+  "Dallen H.": {
+    "as": "Dallen Dewayne Harrell"
+  },
   "Jomar O.": {
     "as": "Jomar Octaviani"
-  },
-  "Howard D.": {
-    "as": "Howard Clayton Davis"
   },
   "Michael D.": {
     "as": "Michael James Dorn"
   },
+  "Howard D.": {
+    "as": "Howard Clayton Davis"
+  },
   "Sunny C.": {
     "as": "Sunny Hau Chau"
-  },
-  "Dallen H.": {
-    "as": "Dallen Dewayne Harrell"
   }
 }
