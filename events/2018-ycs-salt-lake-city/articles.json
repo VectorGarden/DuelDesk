@@ -1484,7 +1484,7 @@
   "https://yugiohblog.konami.com/2018/ycs/round-6-feature-match-zachary-carkin-vs-elmehdi-mejdoub/": [
     {
       "t": "p",
-      "r": ["Idaho Duelist ",{"who":"Zachary Ezekiel Carkin","t":"Zachary Carkin"}," is using Paleozoics today, packed with ",{"b":"Performapal Five-Rainbow Magician"}," to shut down his expected Pendulum Magician opponents. This round, however, he’ll be Dueling against True Dracos, piloted by Elmehdi Mejdoub. Mejdoub is one of several Italian Duelists who made the trip here from Italy! We just featured his friend ",{"who":"Alessio Giordani","t":"Alessio Giordani"}," in a Round 2 Feature Match, and now it’s his turn for a Feature Match. It’s time to Duel!"]
+      "r": ["Idaho Duelist ",{"who":"Zachary Ezekiel Carkin","t":"Zachary Carkin"}," is using Paleozoics today, packed with ",{"b":"Performapal Five-Rainbow Magician"}," to shut down his expected Pendulum Magician opponents. This round, however, he’ll be Dueling against True Dracos, piloted by Elmehdi ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"},". ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," is one of several Italian Duelists who made the trip here from Italy! We just featured his friend Alessio Giordani in a Round 2 Feature Match, and now it’s his turn for a Feature Match. It’s time to Duel!"]
     },
     {
       "t": "p",
@@ -1492,43 +1492,43 @@
     },
     {
       "t": "p",
-      "r": ["Mejdoub won the die roll and chose to play first. He started off with ",{"b":"Pot of Desires"},", then ",{"b":"Pot of Duality"},". He revealed ",{"b":"Terraforming"},", ",{"b":"Solemn Judgment"},", and ",{"b":"Ignis Heat, the True Dracowarrior"},". He took ",{"b":"Terraforming"}," and activated it, getting ",{"b":"Dragonic Diagram"},". He Set ",{"b":"True Draco Apocalypse"},", and destroyed it with Diagram to put ",{"b":"Majesty Maiden, the True Dracocaster"}," in his hand. He activated Heritage, Set three to his back row, then used Heritage to Tribute Summon Majesty Maiden, using Apocalypse for the Tribute. He flipped up ",{"b":"Card of Demise"},", then used Heritage to draw another card. He Tributed Heritage and Majesty Maiden for ",{"b":"Master Peace, the True Dracoslaying King"},"! He Set a third and fourth card in his back row to finish his turn."]
+      "r": [{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," won the die roll and chose to play first. He started off with ",{"b":"Pot of Desires"},", then ",{"b":"Pot of Duality"},". He revealed ",{"b":"Terraforming"},", ",{"b":"Solemn Judgment"},", and ",{"b":"Ignis Heat, the True Dracowarrior"},". He took ",{"b":"Terraforming"}," and activated it, getting ",{"b":"Dragonic Diagram"},". He Set ",{"b":"True Draco Apocalypse"},", and destroyed it with Diagram to put ",{"b":"Majesty Maiden, the True Dracocaster"}," in his hand. He activated Heritage, Set three to his back row, then used Heritage to Tribute Summon Majesty Maiden, using Apocalypse for the Tribute. He flipped up ",{"b":"Card of Demise"},", then used Heritage to draw another card. He Tributed Heritage and Majesty Maiden for ",{"b":"Master Peace, the True Dracoslaying King"},"! He Set a third and fourth card in his back row to finish his turn."]
     },
     {
       "t": "p",
-      "r": ["Carkin had ",{"b":"Swap Frog"},", ",{"b":"Solemn Judgment"},", ",{"b":"Mistake"},", ",{"b":"Imperial Order"},", ",{"b":"Paleozoic Canadia"},", and ",{"b":"Ronintoadin"},". Mejdoub flipped up ",{"b":"Anti-Spell Fragrance"}," in the Draw Phase. Carkin Normal Summoned ",{"b":"Swap Frog"},", sending another ",{"b":"Swap Frog"}," to the Graveyard. Master Peace banished Apocalypse to destroy Swap. Carkin Set all of his Trap Cards."]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," had ",{"b":"Swap Frog"},", ",{"b":"Solemn Judgment"},", ",{"b":"Mistake"},", ",{"b":"Imperial Order"},", ",{"b":"Paleozoic Canadia"},", and ",{"b":"Ronintoadin"},". ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," flipped up ",{"b":"Anti-Spell Fragrance"}," in the Draw Phase. ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," Normal Summoned ",{"b":"Swap Frog"},", sending another ",{"b":"Swap Frog"}," to the Graveyard. Master Peace banished Apocalypse to destroy Swap. ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," Set all of his Trap Cards."]
     },
     {
       "t": "p",
-      "r": ["Mejdoub played ",{"b":"Pot of Duality"},", and Carkin responded with ",{"b":"Imperial Order"},". Mejdoub played ",{"b":"Amano-Iwato"},". It attacked directly. Carkin responded with Canadia to turn Master Peace face-down, and Mejdoub used Master Peace in response, destroying ",{"b":"Imperial Order"},". In Main Phase 2, he used ",{"b":"Dragonic Diagram"},", but Carkin flipped ",{"b":"Mistake"},", then Special Summoned Canadia from the Graveyard. ",{"b":"Amano-Iwato"}," returned to Mejdoub’s hand."]
+      "r": [{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," played ",{"b":"Pot of Duality"},", and ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," responded with ",{"b":"Imperial Order"},". ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," played ",{"b":"Amano-Iwato"},". It attacked directly. ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," responded with Canadia to turn Master Peace face-down, and ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," used Master Peace in response, destroying ",{"b":"Imperial Order"},". In Main Phase 2, he used ",{"b":"Dragonic Diagram"},", but ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," flipped ",{"b":"Mistake"},", then Special Summoned Canadia from the Graveyard. ",{"b":"Amano-Iwato"}," returned to ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"},"’s hand."]
     },
     {
       "t": "p",
-      "r": ["Carkin drew ",{"b":"Pot of Desires"},". He Normal Summoned ",{"b":"Ronintoadin"},", stacking it with Canadia for ",{"b":"Sky Cavalry Centaurea"},". It attacked Master Peace, losing the battle, but bouncing Master Peace back to the hand. (Master Peace was no longer immune to monster effects since it had been turned face-down.) In Main Phase 2, he Set ",{"b":"Pot of Desires"},"."]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," drew ",{"b":"Pot of Desires"},". He Normal Summoned ",{"b":"Ronintoadin"},", stacking it with Canadia for ",{"b":"Sky Cavalry Centaurea"},". It attacked Master Peace, losing the battle, but bouncing Master Peace back to the hand. (Master Peace was no longer immune to monster effects since it had been turned face-down.) In Main Phase 2, he Set ",{"b":"Pot of Desires"},"."]
     },
     {
       "t": "p",
-      "r": ["Mejdoub Normal Summoned ",{"b":"Amano-Iwato"},", then flipped up ",{"b":"Disciples of the True Dracophoenix"},". He used its effect, Tributing ",{"b":"Anti-Spell Fragrance"}," and ",{"b":"Amano-Iwato"}," to play Master Peace again, but Carkin flipped ",{"b":"Solemn Judgment"},"!"]
+      "r": [{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," Normal Summoned ",{"b":"Amano-Iwato"},", then flipped up ",{"b":"Disciples of the True Dracophoenix"},". He used its effect, Tributing ",{"b":"Anti-Spell Fragrance"}," and ",{"b":"Amano-Iwato"}," to play Master Peace again, but ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," flipped ",{"b":"Solemn Judgment"},"!"]
     },
     {
       "t": "p",
-      "r": ["Carkin drew ",{"b":"Paleozoic Olenoides"},". He flipped up ",{"b":"Pot of Desires"},", and Mejdoub flipped ",{"b":"Imperial Order"},"! He attacked with Centaurea, and Set Olenoides."]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," drew ",{"b":"Paleozoic Olenoides"},". He flipped up ",{"b":"Pot of Desires"},", and ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," flipped ",{"b":"Imperial Order"},"! He attacked with Centaurea, and Set Olenoides."]
     },
     {
       "t": "p",
-      "r": ["Mejdoub lost 700 Life Points in the Standby Phase thanks to ",{"b":"Imperial Order"},". He Set one to his back row."]
+      "r": [{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," lost 700 Life Points in the Standby Phase thanks to ",{"b":"Imperial Order"},". He Set one to his back row."]
     },
     {
       "t": "p",
-      "r": ["Carkin drew ",{"b":"Monster Reborn"},", and Mejdoub lost another 700 Life Points. Carkin attacked with Centaurea."]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," drew ",{"b":"Monster Reborn"},", and ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," lost another 700 Life Points. ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," attacked with Centaurea."]
     },
     {
       "t": "p",
-      "r": ["Mejdoub lost yet another 700 Life Points. He Tributed ",{"b":"Imperial Order"}," for Majesty Maiden, then used Disciples to return ",{"b":"True Draco Apocalypse"},", Majesty Maiden, and Master Peace from his Graveyard to the Deck, and drew a card. He Set a card in his back row."]
+      "r": [{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," lost yet another 700 Life Points. He Tributed ",{"b":"Imperial Order"}," for Majesty Maiden, then used Disciples to return ",{"b":"True Draco Apocalypse"},", Majesty Maiden, and Master Peace from his Graveyard to the Deck, and drew a card. He Set a card in his back row."]
     },
     {
       "t": "p",
-      "r": ["Carkin drew ",{"b":"Dupe Frog"},". He played ",{"b":"Monster Reborn"}," to revive ",{"b":"Swap Frog"},", using its effect to put another ",{"b":"Swap Frog"}," in the Graveyard. He banished that to bring back ",{"b":"Ronintoadin"},", then Normal Summoned ",{"b":"Dupe Frog"},". He used all of his monsters to play ",{"b":"Saryuja Skull Dread"},", drawing two copies of ",{"b":"Anti-Spell Fragrance"},", ",{"b":"Heavy Storm Duster"},", and ",{"b":"Paleozoic Canadia"},". He kept ",{"b":"Heavy Storm Duster"}," in his hand. He banished Swap to bring ",{"b":"Ronintoadin"}," back again, then flipped ",{"b":"Paleozoic Olenoides"}," to destroy a card and Special Summon Canadia. He Xyz Summoned ",{"b":"Toadally Awesome"},", sending his monsters to take the first Duel!"]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," drew ",{"b":"Dupe Frog"},". He played ",{"b":"Monster Reborn"}," to revive ",{"b":"Swap Frog"},", using its effect to put another ",{"b":"Swap Frog"}," in the Graveyard. He banished that to bring back ",{"b":"Ronintoadin"},", then Normal Summoned ",{"b":"Dupe Frog"},". He used all of his monsters to play ",{"b":"Saryuja Skull Dread"},", drawing two copies of ",{"b":"Anti-Spell Fragrance"},", ",{"b":"Heavy Storm Duster"},", and ",{"b":"Paleozoic Canadia"},". He kept ",{"b":"Heavy Storm Duster"}," in his hand. He banished Swap to bring ",{"b":"Ronintoadin"}," back again, then flipped ",{"b":"Paleozoic Olenoides"}," to destroy a card and Special Summon Canadia. He Xyz Summoned ",{"b":"Toadally Awesome"},", sending his monsters to take the first Duel!"]
     },
     {
       "t": "p",
@@ -1536,27 +1536,27 @@
     },
     {
       "t": "p",
-      "r": ["Mejdoub started first. He played ",{"b":"Inspector Boarder"},", then used ",{"b":"Terraforming"}," to get ",{"b":"Dragonic Diagram"},". ",{"b":"Pot of Duality"}," came next, revealing Majesty Maiden, ",{"b":"Pot of Desires"},", and ",{"b":"Card of Demise"},". He took Demise. He Set two back row cards and a Field Spell, then played ",{"b":"Card of Demise"}," to draw three, followed by ",{"b":"Pot of Desires"}," to draw two. He flipped up Diagram, then Set a back row card. He used Diagram to destroy Disciples from his hand, adding Heritage to his hand. He played it, then used it to Tribute ",{"b":"Inspector Boarder"}," and ",{"b":"True Draco Apocalypse"}," for ",{"b":"Master Peace, the True Dracoslaying King"},". He used Heritage to draw two cards. He Set to his back row, filling it completely. In the End Phase, he had to discard ",{"b":"Zaphion, the Timelord"}," due to ",{"b":"Card of Demise"},"."]
+      "r": [{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," started first. He played ",{"b":"Inspector Boarder"},", then used ",{"b":"Terraforming"}," to get ",{"b":"Dragonic Diagram"},". ",{"b":"Pot of Duality"}," came next, revealing Majesty Maiden, ",{"b":"Pot of Desires"},", and ",{"b":"Card of Demise"},". He took Demise. He Set two back row cards and a Field Spell, then played ",{"b":"Card of Demise"}," to draw three, followed by ",{"b":"Pot of Desires"}," to draw two. He flipped up Diagram, then Set a back row card. He used Diagram to destroy Disciples from his hand, adding Heritage to his hand. He played it, then used it to Tribute ",{"b":"Inspector Boarder"}," and ",{"b":"True Draco Apocalypse"}," for ",{"b":"Master Peace, the True Dracoslaying King"},". He used Heritage to draw two cards. He Set to his back row, filling it completely. In the End Phase, he had to discard ",{"b":"Zaphion, the Timelord"}," due to ",{"b":"Card of Demise"},"."]
     },
     {
       "t": "p",
-      "r": ["Carkin had ",{"b":"Monster Reborn"},", ",{"b":"Pot of Desires"},", ",{"b":"Paleozoic Canadia"},", ",{"b":"Paleozoic Dinomischus"},", ",{"b":"Performapal Five-Rainbow Magician"},", and ",{"b":"Called by the Grave"},". He activated ",{"b":"Pot of Desires"},", but lost it to Mejdoub’s ",{"b":"Solemn Judgment"},". He Set Canadia and Dinomischus. In the End Phase, Master Peace destroyed Canadia."]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," had ",{"b":"Monster Reborn"},", ",{"b":"Pot of Desires"},", ",{"b":"Paleozoic Canadia"},", ",{"b":"Paleozoic Dinomischus"},", ",{"b":"Performapal Five-Rainbow Magician"},", and ",{"b":"Called by the Grave"},". He activated ",{"b":"Pot of Desires"},", but lost it to ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"},"’s ",{"b":"Solemn Judgment"},". He Set Canadia and Dinomischus. In the End Phase, Master Peace destroyed Canadia."]
     },
     {
       "t": "p",
-      "r": ["Mejdoub used ",{"b":"Pot of Duality"},", revealing Disciples, Heritage, and ",{"b":"Inspector Boarder"},". He took Heritage. He actiated Diagram, but Carkin flipped Dinomischus. He discarded Five-Rainbow Magician to banish Diagram, and he Special Summoned Canadia. Mejdoub Set his remaining cards in his back row, filling it again, and destroyed Canadia in battle."]
+      "r": [{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," used ",{"b":"Pot of Duality"},", revealing Disciples, Heritage, and ",{"b":"Inspector Boarder"},". He took Heritage. He actiated Diagram, but ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," flipped Dinomischus. He discarded Five-Rainbow Magician to banish Diagram, and he Special Summoned Canadia. ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," Set his remaining cards in his back row, filling it again, and destroyed Canadia in battle."]
     },
     {
       "t": "p",
-      "r": ["Carkin drew ",{"b":"Ronintoadin"},". He Set it."]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," drew ",{"b":"Ronintoadin"},". He Set it."]
     },
     {
       "t": "p",
-      "r": ["Mejdoub played ",{"b":"Dragonic Diagram"},". It destroyed a Set Heritage to get ",{"b":"Ignis Heat, the True Dracowarrior"}," into his hand. He used his on-field Heritage to draw a card, then Tributed Heritage for Ignis Heat. Master Peace destroyed the Set ",{"b":"Ronintoadin"}," with its effect. Mejdoub sent his True Dracos to attack directly."]
+      "r": [{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," played ",{"b":"Dragonic Diagram"},". It destroyed a Set Heritage to get ",{"b":"Ignis Heat, the True Dracowarrior"}," into his hand. He used his on-field Heritage to draw a card, then Tributed Heritage for Ignis Heat. Master Peace destroyed the Set ",{"b":"Ronintoadin"}," with its effect. ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," sent his True Dracos to attack directly."]
     },
     {
       "t": "p",
-      "r": ["Carkin drew ",{"b":"Paleozoic Dinomischus"},", and knew it was all over!"]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," drew ",{"b":"Paleozoic Dinomischus"},", and knew it was all over!"]
     },
     {
       "t": "p",
@@ -1564,31 +1564,31 @@
     },
     {
       "t": "p",
-      "r": ["Carkin chose to play first in the final Duel. He had ",{"b":"Paleozoic Canadia"},", ",{"b":"Called by the Grave"},", ",{"b":"Foolish Burial"},", ",{"b":"Ronintoadin"},", and ",{"b":"Dupe Frog"},". He started with ",{"b":"Foolish Burial"},", sending ",{"b":"Performapal Five-Rainbow Magician"}," to the Graveyard. He Set Canadia, and brought Five-Rainbow Magician to the field in his Pendulum Zone. He Set ",{"b":"Dupe Frog"}," and ",{"b":"Called by the Grave"}," to finish his turn."]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," chose to play first in the final Duel. He had ",{"b":"Paleozoic Canadia"},", ",{"b":"Called by the Grave"},", ",{"b":"Foolish Burial"},", ",{"b":"Ronintoadin"},", and ",{"b":"Dupe Frog"},". He started with ",{"b":"Foolish Burial"},", sending ",{"b":"Performapal Five-Rainbow Magician"}," to the Graveyard. He Set Canadia, and brought Five-Rainbow Magician to the field in his Pendulum Zone. He Set ",{"b":"Dupe Frog"}," and ",{"b":"Called by the Grave"}," to finish his turn."]
     },
     {
       "t": "p",
-      "r": ["Mejdoub played ",{"b":"Pot of Duality"},", revealing ",{"b":"Skill Drain"},", Master Peace, and ",{"b":"Zaphion, the Timelord"},". He took Zaphion. He Set three back row cards and Normal Summoned Zaphion. It attacked, and Carkin flipped ",{"b":"Paleozoic Canadia"}," to turn it face-down. Mejdoub played ",{"b":"Dragonic Diagram"},", destroying his Set ",{"b":"True Draco Apocalypse"}," to get ",{"b":"True Draco Heritage"}," to his hand, and Apocalypse destroyed ",{"b":"Dupe Frog"},". Carkin added ",{"b":"Swap Frog"}," to his hand. Mejdoub played Heritage and drew a card. He played another Diagram, which destroyed Heritage to add Master Peace to his hand. Heritage’s effect destroyed Carkin’s ",{"b":"Called by the Grave"},". Mejdoub Set one more card in his back row."]
+      "r": [{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," played ",{"b":"Pot of Duality"},", revealing ",{"b":"Skill Drain"},", Master Peace, and ",{"b":"Zaphion, the Timelord"},". He took Zaphion. He Set three back row cards and Normal Summoned Zaphion. It attacked, and ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," flipped ",{"b":"Paleozoic Canadia"}," to turn it face-down. ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," played ",{"b":"Dragonic Diagram"},", destroying his Set ",{"b":"True Draco Apocalypse"}," to get ",{"b":"True Draco Heritage"}," to his hand, and Apocalypse destroyed ",{"b":"Dupe Frog"},". ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," added ",{"b":"Swap Frog"}," to his hand. ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," played Heritage and drew a card. He played another Diagram, which destroyed Heritage to add Master Peace to his hand. Heritage’s effect destroyed ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"},"’s ",{"b":"Called by the Grave"},". ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," Set one more card in his back row."]
     },
     {
       "t": "p",
-      "r": ["Carkin drew ",{"b":"Dupe Frog"}," and Set it. Mejdoub flipped up ",{"b":"True Draco Apocalypse"},", using it to Tribute Summon Master Peace. He Tributed Zaphion and ",{"b":"Skill Drain"},"."]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," drew ",{"b":"Dupe Frog"}," and Set it. ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," flipped up ",{"b":"True Draco Apocalypse"},", using it to Tribute Summon Master Peace. He Tributed Zaphion and ",{"b":"Skill Drain"},"."]
     },
     {
       "t": "p",
-      "r": ["Mejdoub played ",{"b":"Pot of Duality"},", taking ",{"b":"Solemn Judgment"}," over Majesty Maiden or ",{"b":"Card of Demise"},". He Set ",{"b":"Disciples of the True Dracophoenix"},", and had Diagram destroy it to search out Heritage. Disciples destroyed Five-Rainbow Magician. Master Peace destroyed ",{"b":"Dupe Frog"}," with its effect, and Carkin added ",{"b":"Swap Frog"}," to his hand. Master Peace attacked directly. He Set three back row cards to finish his turn."]
+      "r": [{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," played ",{"b":"Pot of Duality"},", taking ",{"b":"Solemn Judgment"}," over Majesty Maiden or ",{"b":"Card of Demise"},". He Set ",{"b":"Disciples of the True Dracophoenix"},", and had Diagram destroy it to search out Heritage. Disciples destroyed Five-Rainbow Magician. Master Peace destroyed ",{"b":"Dupe Frog"}," with its effect, and ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," added ",{"b":"Swap Frog"}," to his hand. Master Peace attacked directly. He Set three back row cards to finish his turn."]
     },
     {
       "t": "p",
-      "r": ["Carkin drew ",{"b":"Torrential Tribute"},", and Mejdoub flipped ",{"b":"Macro Cosmos"},"! Carkin discarded a ",{"b":"Swap Frog"}," to Special Summon the other Swap in Defense Position. He Set ",{"b":"Ronintoadin"}," and ",{"b":"Torrential Tribute"},". In the End Phase, Master Peace destroyed ",{"b":"Torrential Tribute"},"."]
+      "r": [{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," drew ",{"b":"Torrential Tribute"},", and ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," flipped ",{"b":"Macro Cosmos"},"! ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," discarded a ",{"b":"Swap Frog"}," to Special Summon the other Swap in Defense Position. He Set ",{"b":"Ronintoadin"}," and ",{"b":"Torrential Tribute"},". In the End Phase, Master Peace destroyed ",{"b":"Torrential Tribute"},"."]
     },
     {
       "t": "p",
-      "r": ["Master Peace’s effect wiped out ",{"b":"Ronintoadin"},". Diagram destroyed ",{"b":"Macro Cosmos"}," to get Majesty Maiden, and he Tribute Summoned it. Carkin had nothing but his ",{"b":"Swap Frog"}," – it was all over moments later!"]
+      "r": ["Master Peace’s effect wiped out ",{"b":"Ronintoadin"},". Diagram destroyed ",{"b":"Macro Cosmos"}," to get Majesty Maiden, and he Tribute Summoned it. ",{"who":"Zachary Ezekiel Carkin","t":"Carkin"}," had nothing but his ",{"b":"Swap Frog"}," – it was all over moments later!"]
     },
     {
       "t": "p",
-      "r": ["Elmehdi Mejdoub takes the Match with True Draco!"]
+      "r": ["Elmehdi ",{"who":"El Mehdi Mejdoub","t":"Mejdoub"}," takes the Match with True Draco!"]
     }
   ],
   "https://yugiohblog.konami.com/2018/ycs/qq-what-decks-do-you-expect-to-see-in-the-ycs/": [
