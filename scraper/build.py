@@ -392,7 +392,15 @@ def round_key(post) -> tuple[str, Any]:
 #     still as the words they are, so "Yuhao" alone is not "Yu Hao Ye". Every
 #     champion in the archive was recomputed with the old and new matching and
 #     this is the one that changes.
-BUILD_VERSION = 71
+#  72 A team is named up to the last colon. A Team YCS writes its team on
+#     every Duelist -- "Warning: May Contain Rings: Futch III, Charley Ray" --
+#     and the team was taken to end at the first colon, so a team whose own
+#     name holds one lost the rest of it to its Duelists: "Warning" fielded a
+#     "Charley Ray May Contain Rings: Futch III", and "Team Ninja Cats :)" a
+#     "Ryan Linus ): Yu". Every pairings and standings table in the archive was
+#     re-read: seven teams in four events change, every one to its full name,
+#     and no row is gained or lost.
+BUILD_VERSION = 72
 
 
 @dataclass
