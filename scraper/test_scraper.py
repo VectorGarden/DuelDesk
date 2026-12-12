@@ -3199,7 +3199,9 @@ class TestRunFetchesWhatItSelected(unittest.TestCase):
         """(transport, fetched-urls). One sub-sitemap of one event's posts."""
         urls = []
         for kind, n in counts.items():
-            urls += [f"https://yugiohblog.konami.com/2026/ycs/fake-event/"
+            # Dated, as every event folder Konami uses is: an undated one
+            # is a topic, like "vip-qualifier", and holds no event.
+            urls += [f"https://yugiohblog.konami.com/2026/ycs/2026-fake-event/"
                      f"{self.KINDS[kind].format(i=i)}/" for i in range(n)]
         sitemap = ('<?xml version="1.0"?><urlset xmlns='
                    '"http://www.sitemaps.org/schemas/sitemap/0.9">'
@@ -11146,3 +11148,77 @@ class TestAdvanceIsAdvanced(unittest.TestCase):
                  for i in range(1, 8)]
         got = {r["event"] for r in assign_events(parse_post_sitemap(urlset(*rows)))}
         self.assertEqual(len(got), 1, got)
+
+
+class TestAFolderIsNotAnEvent(unittest.TestCase):
+    """Konami added a folder in December 2026, /2026/ycs/vip-qualifier/, for two
+    VIP qualifier location lists. Read as an event's slug, it had the dates 8 to
+    11 December and the category "ycs", and the 2026 North and Latin America
+    Remote Duel YCS, played inside those dates and filed in no folder of its
+    own, was given to it: eighty-one posts under an event called vip-qualifier.
+    """
+
+    def entries(self, *rows):
+        return parse_post_sitemap(urlset(*rows))
+
+    def test_an_undated_folder_names_no_event(self):
+        (e,) = self.entries(("2026/ycs/vip-qualifier/ycs-lima-2027-vip-qualifier-location-list",
+                             "2026-12-08"))
+        self.assertIsNone(e.event_slug)
+
+    def test_every_kind_of_dated_folder_still_does(self):
+        # The shapes event folders have actually come in.
+        for folder in ("2025-04-ycs-houston", "10-04-75thsjc", "wcs-2010",
+                       "201504-bogota-d-c-colombia", "atlantic-city-2013"):
+            (e,) = self.entries((f"2026/ycs/{folder}/round-1-pairings", "2026-12-08"))
+            self.assertEqual(e.event_slug, folder)
+
+    def test_the_folder_is_kept_as_what_the_post_is_about(self):
+        (e,) = self.entries(("2026/ycs/vip-qualifier/ycs-lima-2027-vip-qualifier-location-list",
+                             "2026-12-08"))
+        self.assertEqual(e.topic, "vip-qualifier")
+        (e,) = self.entries(("2026/ycs/2025-04-ycs-houston/round-1-pairings", "2025-04-12"))
+        self.assertIsNone(e.topic)
+
+    def test_a_post_in_a_topic_folder_is_no_events_coverage(self):
+        # Released from the folder, the location lists fell to the date rule,
+        # and the one posted three days after the Remote Duel YCS ended dated
+        # it three days late.
+        rows = [(f"2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-{i}-pairings",
+                 "2026-12-07") for i in range(1, 8)]
+        rows += [("2026/ycs/vip-qualifier/ycs-santo-domingo-vip-qualifier-location-list",
+                  "2026-12-09")]
+        got = {r["slug"]: r["event"] for r in assign_events(self.entries(*rows))}
+        self.assertIsNone(got["ycs-santo-domingo-vip-qualifier-location-list"])
+
+    def test_the_event_inside_its_dates_is_found_by_its_own_name(self):
+        rows = [("2026/ycs/vip-qualifier/ycs-lima-2027-vip-qualifier-location-list", "2026-12-08"),
+                ("2026/ycs/vip-qualifier/ycs-santo-domingo-vip-qualifier-location-list", "2026-12-11")]
+        rows += [(f"2026/ycs/2026-north-and-latin-america-rdycs-genesys-round-{i}-pairings",
+                  "2026-12-09") for i in range(1, 8)]
+        got = {r["slug"]: r["event"] for r in assign_events(self.entries(*rows))}
+        self.assertEqual(got["2026-north-and-latin-america-rdycs-genesys-round-1-pairings"],
+                         "2026-north-and-latin-america-rdycs-genesys")
+        self.assertNotIn("vip-qualifier", set(got.values()))
+
+
+class TestANameWrittenWithAnAmpersand(unittest.TestCase):
+    """The 2026 North and Latin America Remote Duel YCS heads most of its posts
+    "2026 North and Latin America RDYCS" and a few "2026 North & Latin America
+    RDYCS". Read as different words, the few backed "2026 North" and not the
+    name, and the event came out named for half its region.
+    """
+
+    TITLES = (["2026 North and Latin America RDYCS Genesys Round %d Pairings" % i for i in range(1, 8)]
+              + ["2026 North & Latin America RDYCS Genesys Main Event Top 32 Deck Lists",
+                 "2026 North & Latin America RDYCS Advanced Main Event Top 32 Deck Lists",
+                 "2026 North & Latin America RDYCS Event Table of Contents"])
+
+    def test_both_spellings_vote_for_one_name(self):
+        from naming import event_name
+        self.assertEqual(event_name(self.TITLES, "Fallback"), "2026 North and Latin America RDYCS")
+
+    def test_only_an_ampersand_between_words(self):
+        from naming import event_name
+        self.assertEqual(event_name(["D&D Kittens Round %d Pairings" % i for i in range(1, 6)],
+                                    "Fallback"), "D&D Kittens")

@@ -54,8 +54,11 @@ def sitemap_entries(cache: str, refresh: bool = True):
     index = f.get(SITEMAP, refresh=refresh)
     subs = [l for l in parse_sitemap_index(index) if "posts-post" in l]
     entries = []
+    _RAW.clear()
     for url in subs:
-        entries += parse_post_sitemap(f.get(url, refresh=refresh and url == newest_sitemap(index)))
+        xml = f.get(url, refresh=refresh and url == newest_sitemap(index))
+        _RAW.append(xml)
+        entries += parse_post_sitemap(xml)
     return (entries, len(subs), lambda url: lead(f.get(url)),
             lambda url: seated(Source(url, parse_post(f.get(url), url))))
 
@@ -68,6 +71,14 @@ def stored() -> dict[str, str]:
         for post in json.loads(Path(path).read_text()):
             out[post["url"]] = slug
     return out
+
+
+# The sitemaps as fetched. Compared with another commit, its rules read them
+# again from scratch: reading a URL is itself a rule -- which part of the path
+# names an event -- and the entries this run parsed already answer that the way
+# the working tree does. Without this, a change to the reading measured as no
+# change at all, because both sides had been read with it.
+_RAW: list[str] = []
 
 
 def _placed(index, run, entries, read, names):
@@ -110,6 +121,8 @@ def assign_with(ref: str | None, entries, read=None, names=None):
                 import run as old_run
             except Exception:
                 old_run = None
+            if _RAW:
+                entries = [e for xml in _RAW for e in old_index.parse_post_sitemap(xml)]
             return _placed(old_index, old_run, entries, read, names)
         finally:
             sys.path.remove(tmp)

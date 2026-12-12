@@ -39,6 +39,17 @@ TOPIC_SEGMENTS = {"ycs", "championships", "dragon-duel", "event-information",
                   "genesys", "news-updates", "product-guide", "sjc", "uds",
                   "wcq"}
 
+# And a folder with no date in its name is not an event either. Every event
+# folder Konami has used carries a year or a date -- 2025-04-ycs-houston,
+# 10-04-75thsjc, wcs-2010 -- because an event happens once. A topic recurs:
+# "vip-qualifier" appeared in December 2026 holding two VIP qualifier location
+# lists, read as an event with the dates 8 to 11 December, and took the 2026
+# North and Latin America Remote Duel YCS, played inside them, as its own --
+# eighty-one posts, filed under a folder of announcements. It was the one
+# folder of ninety-eight on the blog without a date. The list above names the
+# topics anyone has met; this is for the next one, which nobody has.
+_DATED = re.compile(r"\d")
+
 # A gap this long inside one event's dates means a second occasion, not a slow
 # weekend. See tight_window: measured across all 98 event slugs, 30 days is the
 # point where stray re-edits separate cleanly and real coverage stays whole.
@@ -99,6 +110,10 @@ class Entry:
     slug: str
     lastmod: str | None          # the date, for grouping posts into events
     modified: str | None = None  # the same stamp as published, time and offset intact
+    # A folder the post was filed in that names a topic rather than an event --
+    # "vip-qualifier". Kept because the folder still says what the post is
+    # about: not any event that happens to be running when it went up.
+    topic: str | None = None
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -122,8 +137,10 @@ def parse_post_sitemap(xml: str) -> list[Entry]:
         if len(parts) < 3:
             continue
         year, category, slug = parts[0], parts[1], parts[-1]
-        event = parts[2] if len(parts) >= 4 and parts[2] not in TOPIC_SEGMENTS else None
-        out.append(Entry(loc, year, category, event, slug, lastmod, published))
+        folder = parts[2] if len(parts) >= 4 and parts[2] not in TOPIC_SEGMENTS else None
+        event = folder if folder and _DATED.search(folder) else None
+        out.append(Entry(loc, year, category, event, slug, lastmod, published,
+                         topic=folder if folder and not event else None))
     return out
 
 
@@ -421,6 +438,13 @@ class Profile:
         say the event's name -- which is read from the coverage's own slugs
         rather than a list, so it works for an event nobody has named yet.
         """
+        # Filed in a folder of its own, which says what the post is about --
+        # and it is not this event. The two VIP qualifier location lists in
+        # /2026/ycs/vip-qualifier/ went up while the 2026 North and Latin
+        # America Remote Duel YCS was on, under its category, and one of them
+        # three days after it ended dated it three days late.
+        if entry.topic:
+            return False
         if entry.category in self.categories:
             return True
         shared = self.terms & slug_terms(entry.slug)
@@ -1310,7 +1334,7 @@ def _by_date(records: list[dict], profiles: dict[str, Profile], within,
         if SIDE_EVENT.search(rec["slug"].replace("-", " ")):
             continue
         entry = Entry(rec["url"], rec["year"], rec["category"], rec["event_slug"],
-                      rec["slug"], rec["lastmod"])
+                      rec["slug"], rec["lastmod"], topic=rec.get("topic"))
         hits = [slug for slug, p in profiles.items()
                 if within(rec["lastmod"], *p.window) and p.names(entry)
                 and not announces_a_later_event(rec["category"], rec["lastmod"], p.window)

@@ -141,6 +141,19 @@ def says_only_what_it_is(name: str) -> bool:
 
 
 def event_name(titles: list[str], fallback: str) -> str:
+    # One name written two ways is one name. The 2026 North and Latin America
+    # Remote Duel YCS heads most of its posts "2026 North and Latin America
+    # RDYCS" and three of them "2026 North & Latin America RDYCS", and read as
+    # different words those three backed "2026 North" and not the name: it won
+    # 67 titles to 64, and the event was named for half its region.
+    titles = [_AMPERSAND.sub(" and ", t) for t in titles]
+    return _event_name(titles, fallback)
+
+
+_AMPERSAND = re.compile(r"\s+&\s+")
+
+
+def _event_name(titles: list[str], fallback: str) -> str:
     """The event's name, or `fallback` if its posts do not agree on one.
 
     Two things this counts carefully, both learned by getting them wrong.
