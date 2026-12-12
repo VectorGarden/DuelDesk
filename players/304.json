@@ -117,6 +117,7 @@
     {"e":"2024-ycs-indianapolis"},
     {"e":"2024-ycs-raleigh"},
     {"e":"2025-02-ycs-orlando"},
+    {"e":"2025-03-team-ycs-las-vegas","cut":"Top 16"},
     {"e":"2025-04-ycs-houston"},
     {"e":"2025-05-ycs-providence","won":true,"cut":"Top 4","deck":"Mitsurugi Ryzeal"},
     {"e":"2025-10-ycs-anaheim"},
@@ -508,10 +509,10 @@
   "Hurnake D.": {
     "as": "Hurnake Singh Dhillon"
   },
-  "Giovanny G.": {
-    "as": "Giovanny Alexander Gonzalez"
-  },
   "Eric H.": {
     "as": "Eric Zacarias Freeman Hansen"
+  },
+  "Giovanny G.": {
+    "as": "Giovanny Alexander Gonzalez"
   }
 }

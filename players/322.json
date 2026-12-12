@@ -487,9 +487,6 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Ruben Andres May Contain Rings: Penaranda": [
-    {"e":"2025-03-team-ycs-las-vegas","cut":"Top 16"}
-  ],
   "X-2 Dropouts": [
     {"e":"2025-03-team-ycs-las-vegas"}
   ],
@@ -539,11 +536,11 @@
   "Yoonjae Jio Kim": {
     "as": "Yoon Jae Jio Kim"
   },
-  "Kethya K.": {
-    "as": "Kethya Kas"
-  },
   "Kyle C.": {
     "as": "Kyle Reece Crofoot"
+  },
+  "Kethya K.": {
+    "as": "Kethya Kas"
   },
   "Maciej M.": {
     "as": "Maciej Jan Michalec"

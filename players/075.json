@@ -462,9 +462,6 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
-  "Blake Andrew VACAYSHON: Root": [
-    {"e":"2025-03-team-ycs-las-vegas"}
-  ],
   "Tristan Foxall Caudle": [
     {"e":"2025-04-ycs-houston"}
   ],
@@ -512,11 +509,11 @@
   "Rachamim-Yair Messica Brito": {
     "as": "Rachamim Yair Messica Brito"
   },
-  "Immanuel B.": {
-    "as": "Immanuel Quanjai Banks"
-  },
   "Micah G.": {
     "as": "Micah James Garcia"
+  },
+  "Immanuel B.": {
+    "as": "Immanuel Quanjai Banks"
   },
   "Zackary R.": {
     "as": "Zackary Brian Reist"

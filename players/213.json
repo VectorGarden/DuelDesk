@@ -337,9 +337,6 @@
     {"e":"2019-ycs-quito-ecuador"},
     {"e":"2022-team-ycs-quito"}
   ],
-  "Ryan Linus ): Yu": [
-    {"e":"2020-team-ycs-las-vegas"}
-  ],
   "Miguel Frias": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
     {"e":"2025-central-america-wcq","cut":"Top 16"},
@@ -597,10 +594,10 @@
   "Dante Rodrigo Quiroz Langarica": {
     "as": "Dante Rodrigo Quiroz langarica"
   },
-  "Ian T.": {
-    "as": "Ian Robert Tezer"
-  },
   "Royal G.": {
     "as": "Royal Maher Emile Ghazzawi"
+  },
+  "Ian T.": {
+    "as": "Ian Robert Tezer"
   }
 }

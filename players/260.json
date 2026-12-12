@@ -409,9 +409,6 @@
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"}
   ],
-  "Black Ops: Evan F.": [
-    {"e":"2024-02-team-ycs-las-vegas-nv"}
-  ],
   "Eric May Zhao": [
     {"e":"2024-08-ycs-sacramento"}
   ],
@@ -528,10 +525,10 @@
   "Alfonso O.": {
     "as": "Alfonso Alonso Ocampo"
   },
-  "Nikolas R.": {
-    "as": "Nikolas Antonio Rincon"
-  },
   "Salvador L.": {
     "as": "Salvador Alexander Lopez"
+  },
+  "Nikolas R.": {
+    "as": "Nikolas Antonio Rincon"
   }
 }

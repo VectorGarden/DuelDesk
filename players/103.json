@@ -347,9 +347,6 @@
     {"e":"2023-ycs-cancun-mexico"},
     {"e":"2024-12-ycs-anaheim"}
   ],
-  "Raymond Young Habib Edition: Dai": [
-    {"e":"2020-team-ycs-las-vegas"}
-  ],
   "Roque M. Lopez-Gutierrez": [
     {"e":"2022-11-ycs-pasadena"},
     {"e":"2023-05-ycs-philadelphia"}
@@ -607,10 +604,10 @@
   "Aurelio R.": {
     "as": "Aurelio Issler de Azevedo Ribeiro"
   },
-  "Ulises A.": {
-    "as": "Ulises Remigio Aispuro"
-  },
   "Kamarun M.": {
     "as": "Kamarun Albert Maraccini"
+  },
+  "Ulises A.": {
+    "as": "Ulises Remigio Aispuro"
   }
 }

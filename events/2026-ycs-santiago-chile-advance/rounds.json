@@ -1,6 +1,6 @@
 {
   "event": "YCS Santiago",
-  "built": 70,
+  "built": 72,
   "location": "Santiago, Chile",
   "sample": false,
   "coverageBy": "Konami",
@@ -4066,7 +4066,7 @@
       "entrant": "Duelist",
       "swissRounds": 10,
       "duelists": 118,
-      "champion": null,
+      "champion": "Yu Hao Ye",
       "rounds": [
         {
           "id": "2",

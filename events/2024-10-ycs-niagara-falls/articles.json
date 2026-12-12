@@ -1344,7 +1344,7 @@
     },
     {
       "t": "p",
-      "r": ["LoCascio won the dice roll and opted to start the duel. Lam drew ",{"b":"Ash Blossom & Joyous Spring"},", ",{"b":"Mermail Abysspike"},", ",{"b":"Hexa Spirit of the Ice Barrier"},", ",{"b":"Neptabyss, the Atlantean Prince"},", and ",{"b":"Deep Sea Minstrel."}]
+      "r": ["LoCascio won the dice roll and opted to start the duel. ",{"who":"Jason Lam","t":"Lam"}," drew ",{"b":"Ash Blossom & Joyous Spring"},", ",{"b":"Mermail Abysspike"},", ",{"b":"Hexa Spirit of the Ice Barrier"},", ",{"b":"Neptabyss, the Atlantean Prince"},", and ",{"b":"Deep Sea Minstrel."}]
     },
     {
       "t": "p",
@@ -1352,15 +1352,15 @@
     },
     {
       "t": "p",
-      "r": ["Lam drew ",{"b":"Droll & Lock Bird"},". He activated the effect of ",{"b":"Deep Sea Minstrel"}," in his hand by discarding Abysspike. He looked at LoCascio’s hand of ",{"b":"Runick Freezing Curses"},", ",{"b":"Runick Flashing Fire"},", and ",{"b":"Runick Slumber"},"! He banished ",{"b":"Runick Flashing Fire"}," with Minstrel’s effect. Lam Normal Summoned ",{"b":"Neptabyss, the Atlantean Prince,"}," and activated its effect by sending ",{"b":"Mermail Shadow Squad"}," from his Deck to the GY. LoCascio activated ",{"b":"Runick Freezing Curses"}," to negate Neptabyss’ effect and banished 2 copies of ",{"b":"Mermail Abyssteus"}," and an Abysspike from Lam’s deck."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," drew ",{"b":"Droll & Lock Bird"},". He activated the effect of ",{"b":"Deep Sea Minstrel"}," in his hand by discarding Abysspike. He looked at LoCascio’s hand of ",{"b":"Runick Freezing Curses"},", ",{"b":"Runick Flashing Fire"},", and ",{"b":"Runick Slumber"},"! He banished ",{"b":"Runick Flashing Fire"}," with Minstrel’s effect. ",{"who":"Jason Lam","t":"Lam"}," Normal Summoned ",{"b":"Neptabyss, the Atlantean Prince,"}," and activated its effect by sending ",{"b":"Mermail Shadow Squad"}," from his Deck to the GY. LoCascio activated ",{"b":"Runick Freezing Curses"}," to negate Neptabyss’ effect and banished 2 copies of ",{"b":"Mermail Abyssteus"}," and an Abysspike from ",{"who":"Jason Lam","t":"Lam"},"’s deck."]
     },
     {
       "t": "p",
-      "r": ["Lam laughed, seeing the newly banished cards. Then, he activated Shadow Squad’s effect, and LoCascio chained ",{"b":"Rivalry of Warlords"},"! Lam looked through his deck and Special Summoned ",{"b":"Atlantean Dragoons"}," with Shadow Squad’s effect. He paused for a moment before entering his Battle Phase. He attempted to attack directly with Neptabyss but was stopped by ",{"b":"Runick Slumber"},". LoCascio Special Summoned ",{"b":"Munin the Runick Wings"}," with Slumber’s effect. Then, LoCascio activated the effect of ",{"b":"Runick Fountain"}," to draw 2 new cards."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," laughed, seeing the newly banished cards. Then, he activated Shadow Squad’s effect, and LoCascio chained ",{"b":"Rivalry of Warlords"},"! ",{"who":"Jason Lam","t":"Lam"}," looked through his deck and Special Summoned ",{"b":"Atlantean Dragoons"}," with Shadow Squad’s effect. He paused for a moment before entering his Battle Phase. He attempted to attack directly with Neptabyss but was stopped by ",{"b":"Runick Slumber"},". LoCascio Special Summoned ",{"b":"Munin the Runick Wings"}," with Slumber’s effect. Then, LoCascio activated the effect of ",{"b":"Runick Fountain"}," to draw 2 new cards."]
     },
     {
       "t": "p",
-      "r": ["In the Main Phase 2, Lam Link Summoned ",{"b":"Mermail Abyssalacia"},". He moved to his End Phase. LoCascio activated the effect of Munin to gain 1000 Life Points and added back his Flashing Fire from Minstrel’s effect."]
+      "r": ["In the Main Phase 2, ",{"who":"Jason Lam","t":"Lam"}," Link Summoned ",{"b":"Mermail Abyssalacia"},". He moved to his End Phase. LoCascio activated the effect of Munin to gain 1000 Life Points and added back his Flashing Fire from Minstrel’s effect."]
     },
     {
       "t": "p",
@@ -1368,47 +1368,47 @@
     },
     {
       "t": "p",
-      "r": ["Lam drew ",{"b":"Abysshrine, the Atlantean Spirit"},". He activated Abysshrine’s effect and Tributed his ",{"b":"Mermail Abyssalacia"},". He grabbed ",{"b":"Icejade Ran Aegirine"}," with Abysshrine’s effect. He activated Ran Aegirine’s effect and discarded ",{"b":"Hexa Spirit of the Ice Barrier"},". LoCascio chained ",{"b":"There Can Be Only One"},"!"]
+      "r": [{"who":"Jason Lam","t":"Lam"}," drew ",{"b":"Abysshrine, the Atlantean Spirit"},". He activated Abysshrine’s effect and Tributed his ",{"b":"Mermail Abyssalacia"},". He grabbed ",{"b":"Icejade Ran Aegirine"}," with Abysshrine’s effect. He activated Ran Aegirine’s effect and discarded ",{"b":"Hexa Spirit of the Ice Barrier"},". LoCascio chained ",{"b":"There Can Be Only One"},"!"]
     },
     {
       "t": "p",
-      "r": ["“That’s pretty good!” Lam said, nodding at the powerful Trap Card’s effect. Unable to proceed with any of his plays through the powerful floodgates, Lam conceded the first Duel!"]
+      "r": ["“That’s pretty good!” ",{"who":"Jason Lam","t":"Lam"}," said, nodding at the powerful Trap Card’s effect. Unable to proceed with any of his plays through the powerful floodgates, ",{"who":"Jason Lam","t":"Lam"}," conceded the first Duel!"]
     },
     {
       "t": "p",
-      "r": ["Three floodgates was just too many for Lam! Kevin LoCascio takes Game 1, and play swiftly moved to the second Duel."]
+      "r": ["Three floodgates was just too many for ",{"who":"Jason Lam","t":"Lam"},"! Kevin LoCascio takes Game 1, and play swiftly moved to the second Duel."]
     },
     {
       "t": "p",
-      "r": ["Lam opted to go first in the second duel. He opened ",{"b":"Mermail Abyssgunde"},", ",{"b":"Mermail Abyssteus"},", ",{"b":"Gozen Match"},", ",{"b":"Super Polymerization"},", and ",{"b":"Mermail Shadow Squad"},". Lam started the duel by activating Abyssteus by discarding ",{"b":"Mermail Shadow Squad"},". He activated Abyssteus’ effect and added ",{"b":"Mermail Abyssocea"}," from his deck to his hand. He then activated Shadow Squad’s effect and Special Summoned ",{"b":"Neptabyss, the Atlantean Prince"},". Lam sent ",{"b":"Atlantean Dragoon"},"’s effect for Prince’s effect. Added ",{"b":"Abysshrine, the Atlantean Spirit"},", and then added ",{"b":"Moulinglacia the Elemental Lord"}," with ",{"b":"Atlantean Dragoons"},"’ effect."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," opted to go first in the second duel. He opened ",{"b":"Mermail Abyssgunde"},", ",{"b":"Mermail Abyssteus"},", ",{"b":"Gozen Match"},", ",{"b":"Super Polymerization"},", and ",{"b":"Mermail Shadow Squad"},". ",{"who":"Jason Lam","t":"Lam"}," started the duel by activating Abyssteus by discarding ",{"b":"Mermail Shadow Squad"},". He activated Abyssteus’ effect and added ",{"b":"Mermail Abyssocea"}," from his deck to his hand. He then activated Shadow Squad’s effect and Special Summoned ",{"b":"Neptabyss, the Atlantean Prince"},". ",{"who":"Jason Lam","t":"Lam"}," sent ",{"b":"Atlantean Dragoon"},"’s effect for Prince’s effect. Added ",{"b":"Abysshrine, the Atlantean Spirit"},", and then added ",{"b":"Moulinglacia the Elemental Lord"}," with ",{"b":"Atlantean Dragoons"},"’ effect."]
     },
     {
       "t": "p",
-      "r": ["Lam then Normal Summoned Abyssocea and activated her effect, targeting Abyssteus. He Special Summoned ",{"b":"Mermail Abysspike"}," and ",{"b":"Mermail Shadow Squad"}," from his deck and then sent Abyssteus to the GY. Lam activated ",{"b":"Abysshrine, the Atlantean Spirit"}," by tributing his Neptabyss on the field and added ",{"b":"Icejade Ran Aegirine"}," to his hand. He activated Neptabyss’ Graveyard effect and Special Summoned back ",{"b":"Atlantean Dragoons"},". Lam then Xyz Summoned ",{"b":"Bahamut Shark"}," by using Abysspike and Dragoons. He activated ",{"b":"Bahamut Shark"},"’s effect and detached ",{"b":"Atlantean Dragoons"}," to Special Summon ",{"b":"Toadally Awesome"},", then Dragoons netted him a copy of ",{"b":"Hexa Spirit of the Ice Barrier"},"."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," then Normal Summoned Abyssocea and activated her effect, targeting Abyssteus. He Special Summoned ",{"b":"Mermail Abysspike"}," and ",{"b":"Mermail Shadow Squad"}," from his deck and then sent Abyssteus to the GY. ",{"who":"Jason Lam","t":"Lam"}," activated ",{"b":"Abysshrine, the Atlantean Spirit"}," by tributing his Neptabyss on the field and added ",{"b":"Icejade Ran Aegirine"}," to his hand. He activated Neptabyss’ Graveyard effect and Special Summoned back ",{"b":"Atlantean Dragoons"},". ",{"who":"Jason Lam","t":"Lam"}," then Xyz Summoned ",{"b":"Bahamut Shark"}," by using Abysspike and Dragoons. He activated ",{"b":"Bahamut Shark"},"’s effect and detached ",{"b":"Atlantean Dragoons"}," to Special Summon ",{"b":"Toadally Awesome"},", then Dragoons netted him a copy of ",{"b":"Hexa Spirit of the Ice Barrier"},"."]
     },
     {
       "t": "p",
-      "r": ["With 5 WATER Monsters, Lam Special Summoned ",{"b":"Moulinglacia the Elemental Lord!"}," He discarded ",{"b":"Pot of Duality"}," and ",{"b":"Runick Flashing Fire"}," from LoCascio’s hand with Moulinglacia’s effect. He then linked Shadow Squad and ",{"b":"Bahamut Shark"}," away for ",{"b":"Marincess Coral Anenome"},". Lam activated Coral Anenome’s effect and Special Summoned back his Shadow Squad. He activated Shadow Squad’s effect and discarded Hexa to make all of his monsters Level 7. He Xyz Summoned ",{"b":"Mermail Abyssgaios"}," with Moulinglacia and Abyssocea, then, used Abyssgaios to make ",{"b":"Poseidra Abyss, the Atlantean Dragon Lord"},"! Lam linked away Poseidra and Coral Anenome for ",{"b":"Mermail King – Neptabyss"},"."]
+      "r": ["With 5 WATER Monsters, ",{"who":"Jason Lam","t":"Lam"}," Special Summoned ",{"b":"Moulinglacia the Elemental Lord!"}," He discarded ",{"b":"Pot of Duality"}," and ",{"b":"Runick Flashing Fire"}," from LoCascio’s hand with Moulinglacia’s effect. He then linked Shadow Squad and ",{"b":"Bahamut Shark"}," away for ",{"b":"Marincess Coral Anenome"},". ",{"who":"Jason Lam","t":"Lam"}," activated Coral Anenome’s effect and Special Summoned back his Shadow Squad. He activated Shadow Squad’s effect and discarded Hexa to make all of his monsters Level 7. He Xyz Summoned ",{"b":"Mermail Abyssgaios"}," with Moulinglacia and Abyssocea, then, used Abyssgaios to make ",{"b":"Poseidra Abyss, the Atlantean Dragon Lord"},"! ",{"who":"Jason Lam","t":"Lam"}," linked away Poseidra and Coral Anenome for ",{"b":"Mermail King – Neptabyss"},"."]
     },
     {
       "t": "p",
-      "r": ["Since Poseidra Abyss was sent to the Graveyard, Lam activated it and Special Summoned back ",{"b":"Abysshrine, the Atlantean Spirit"},", ",{"b":"Mermail Abyssocea"},", and ",{"b":"Hexa Spirit of the Ice Barrier"}," from his Graveyard. He then activated Mermail King’s effect and equipped ",{"b":"Abyss-Scale of the Mizuchi"}," from the Deck to his Mermail King."]
+      "r": ["Since Poseidra Abyss was sent to the Graveyard, ",{"who":"Jason Lam","t":"Lam"}," activated it and Special Summoned back ",{"b":"Abysshrine, the Atlantean Spirit"},", ",{"b":"Mermail Abyssocea"},", and ",{"b":"Hexa Spirit of the Ice Barrier"}," from his Graveyard. He then activated Mermail King’s effect and equipped ",{"b":"Abyss-Scale of the Mizuchi"}," from the Deck to his Mermail King."]
     },
     {
       "t": "p",
-      "r": ["Lam activated Hexa’s effect and sent ",{"b":"Mirror Mage of the Ice Barrier"}," to change its Level. He Xyz Summoned ",{"b":"LeVirtue Dragon"}," with Abyssocea and Abyssrine. Lam activated ",{"b":"LeVirtue Dragon"},"’s effect and added ",{"b":"Virtue Stream"}," to his hand. He activated LeVirtue Dragon’s effect and detached Abyssrhine to add Shadow Squad back to his hand."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," activated Hexa’s effect and sent ",{"b":"Mirror Mage of the Ice Barrier"}," to change its Level. He Xyz Summoned ",{"b":"LeVirtue Dragon"}," with Abyssocea and Abyssrine. ",{"who":"Jason Lam","t":"Lam"}," activated ",{"b":"LeVirtue Dragon"},"’s effect and added ",{"b":"Virtue Stream"}," to his hand. He activated LeVirtue Dragon’s effect and detached Abyssrhine to add Shadow Squad back to his hand."]
     },
     {
       "t": "p",
-      "r": ["Because Lam controlled an Ice Barrier Monster, he Special Summoned ",{"b":"Speaker for the Ice Barriers"},". Then, Synchro Summoned ",{"b":"Ravenous Crocodragon Archethys"}," with Hexa and Shadow Squad. He used Crocodragon’s effect and drew ",{"b":"Icejade Ran Aegirine"},", then Linked away Speaker and LeVirtue Dragon for ",{"b":"Mermail Abyssalacia"},". Lam then activated ",{"b":"Icejade Ran Aegirine"}," by discarding Abyssgunde. He Special Summoned an Icejade Token, he then Synchro Summoned ",{"b":"Icejade Gymir Aegirine"}," with his two Icejade monsters. He set 3 cards and then passed his turn!"]
+      "r": ["Because ",{"who":"Jason Lam","t":"Lam"}," controlled an Ice Barrier Monster, he Special Summoned ",{"b":"Speaker for the Ice Barriers"},". Then, Synchro Summoned ",{"b":"Ravenous Crocodragon Archethys"}," with Hexa and Shadow Squad. He used Crocodragon’s effect and drew ",{"b":"Icejade Ran Aegirine"},", then Linked away Speaker and LeVirtue Dragon for ",{"b":"Mermail Abyssalacia"},". ",{"who":"Jason Lam","t":"Lam"}," then activated ",{"b":"Icejade Ran Aegirine"}," by discarding Abyssgunde. He Special Summoned an Icejade Token, he then Synchro Summoned ",{"b":"Icejade Gymir Aegirine"}," with his two Icejade monsters. He set 3 cards and then passed his turn!"]
     },
     {
       "t": "p",
-      "r": ["An impressive board from Lam after playing uninterrupted for his first turn!"]
+      "r": ["An impressive board from ",{"who":"Jason Lam","t":"Lam"}," after playing uninterrupted for his first turn!"]
     },
     {
       "t": "p",
-      "r": ["LoCascio drew for his turn. Looked at Lam’s field, and then Tribute Summoned ",{"b":"The Winged Dragon of Ra – Sphere Mode"}," by using ",{"b":"Mermail King – Neptabyss"},", ",{"b":"Toadally Awesome"},", and ",{"b":"Icejade Gymir Aegirine"},"!"]
+      "r": ["LoCascio drew for his turn. Looked at ",{"who":"Jason Lam","t":"Lam"},"’s field, and then Tribute Summoned ",{"b":"The Winged Dragon of Ra – Sphere Mode"}," by using ",{"b":"Mermail King – Neptabyss"},", ",{"b":"Toadally Awesome"},", and ",{"b":"Icejade Gymir Aegirine"},"!"]
     },
     {
       "t": "p",
@@ -1416,15 +1416,15 @@
     },
     {
       "t": "p",
-      "r": ["LoCascio then activated ",{"b":"Pot of Duality"},", revealing ",{"b":"Runick Flashing Fire"},", ",{"b":"Solemn Judgment"},", and ",{"b":"Runick Destruction"},". He thought for a moment before adding ",{"b":"Runick Destruction"}," to his hand. LoCascio then Set 1 card and attempted to leave his Main Phase. During the End Phase, Lam activated ",{"b":"Mermail Abyssalacia"},"’s effect and sent Shadow Squad from his hand to the GY to add ",{"b":"Abysshrine, the Atlantean Spirit"},". He then activated Shadow Squad’s effect and Special Summoned ",{"b":"Neptabyss, the Atlantean Prince"}," from his Deck!"]
+      "r": ["LoCascio then activated ",{"b":"Pot of Duality"},", revealing ",{"b":"Runick Flashing Fire"},", ",{"b":"Solemn Judgment"},", and ",{"b":"Runick Destruction"},". He thought for a moment before adding ",{"b":"Runick Destruction"}," to his hand. LoCascio then Set 1 card and attempted to leave his Main Phase. During the End Phase, ",{"who":"Jason Lam","t":"Lam"}," activated ",{"b":"Mermail Abyssalacia"},"’s effect and sent Shadow Squad from his hand to the GY to add ",{"b":"Abysshrine, the Atlantean Spirit"},". He then activated Shadow Squad’s effect and Special Summoned ",{"b":"Neptabyss, the Atlantean Prince"}," from his Deck!"]
     },
     {
       "t": "p",
-      "r": ["Lam drew ",{"b":"Droll & Lock Bird"}," for his turn and went straight to his Main Phase. He activated Neptabyss’ effect by sending Atlantean Dragoons from his deck to the GY. He added Atlantean Heavy Infantry, then Atlantean Dragoons effect let him add Deep Sea Minstrel. After both cards were added to his hand, LoCascio activated ",{"b":"Grave of the Super Ancient Organism"},"."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," drew ",{"b":"Droll & Lock Bird"}," for his turn and went straight to his Main Phase. He activated Neptabyss’ effect by sending Atlantean Dragoons from his deck to the GY. He added Atlantean Heavy Infantry, then Atlantean Dragoons effect let him add Deep Sea Minstrel. After both cards were added to his hand, LoCascio activated ",{"b":"Grave of the Super Ancient Organism"},"."]
     },
     {
       "t": "p",
-      "r": ["Lam activated ",{"b":"Abysshrine, the Atlantean Spirit"}," by tributing his Atlantean Prince and added Mermail Abyssteus. He then activated Prince’s effect and Special Summoned back his ",{"b":"Atlantean Dragoons"},". Lam then activated and Special Summoned Abyssteus from his hand by discarding ",{"b":"Atlantean Heavy Infantry"}," from his hand. He activated Heavy Infantry and went to destroy LoCascio’s ",{"b":"Grave of the Super Ancient Organism"},"."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," activated ",{"b":"Abysshrine, the Atlantean Spirit"}," by tributing his Atlantean Prince and added Mermail Abyssteus. He then activated Prince’s effect and Special Summoned back his ",{"b":"Atlantean Dragoons"},". ",{"who":"Jason Lam","t":"Lam"}," then activated and Special Summoned Abyssteus from his hand by discarding ",{"b":"Atlantean Heavy Infantry"}," from his hand. He activated Heavy Infantry and went to destroy LoCascio’s ",{"b":"Grave of the Super Ancient Organism"},"."]
     },
     {
       "t": "p",
@@ -1432,31 +1432,31 @@
     },
     {
       "t": "p",
-      "r": ["Lam isn’t going down without a fight! We are on to a third Duel! LoCascio opted to go first."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," isn’t going down without a fight! We are on to a third Duel! LoCascio opted to go first."]
     },
     {
       "t": "p",
-      "r": ["LoCascio started off with ",{"b":"Runick Tip"},". He added ",{"b":"Runick Fountain"}," from his Deck to his hand and banished Lam’s ",{"b":"Mermail Abysspike"}," from his deck. He activated ",{"b":"Runick Fountain"},", then ",{"b":"Runick Smiting Storm"}," to Special Summon ",{"b":"Hugin the Runick Wings"},". LoCascio activated ",{"b":"Runick Fountain"}," as Chain Link 1, targeted Smiting Storm and Tip, then Chained Hugin discarding ",{"b":"Runick Golden Droplet"}," to get another Fountain. He drew 2 cards, then Set 1 card and passed his turn."]
+      "r": ["LoCascio started off with ",{"b":"Runick Tip"},". He added ",{"b":"Runick Fountain"}," from his Deck to his hand and banished ",{"who":"Jason Lam","t":"Lam"},"’s ",{"b":"Mermail Abysspike"}," from his deck. He activated ",{"b":"Runick Fountain"},", then ",{"b":"Runick Smiting Storm"}," to Special Summon ",{"b":"Hugin the Runick Wings"},". LoCascio activated ",{"b":"Runick Fountain"}," as Chain Link 1, targeted Smiting Storm and Tip, then Chained Hugin discarding ",{"b":"Runick Golden Droplet"}," to get another Fountain. He drew 2 cards, then Set 1 card and passed his turn."]
     },
     {
       "t": "p",
-      "r": ["Lam had 2 ",{"b":"Mermail Abyssteus"},", 2 ",{"b":"Atlantean Dragoons"},", and an ",{"b":"Abyss-Scale of the Mizuchi"},". He drew ",{"b":"Icejade Ran Aegirine"}," for his turn. He activated Abyssteus in his hand by discarding Dragoons. LoCascio chained ",{"b":"Ghost Sister & Spooky Dogwood"},"! Lam activated Abyssteus’ effect on the field and added ",{"b":"Mermail Abyssocea"},", then got ",{"b":"Atlantean Heavy Infantry"}," with Dragoons’ effect."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," had 2 ",{"b":"Mermail Abyssteus"},", 2 ",{"b":"Atlantean Dragoons"},", and an ",{"b":"Abyss-Scale of the Mizuchi"},". He drew ",{"b":"Icejade Ran Aegirine"}," for his turn. He activated Abyssteus in his hand by discarding Dragoons. LoCascio chained ",{"b":"Ghost Sister & Spooky Dogwood"},"! ",{"who":"Jason Lam","t":"Lam"}," activated Abyssteus’ effect on the field and added ",{"b":"Mermail Abyssocea"},", then got ",{"b":"Atlantean Heavy Infantry"}," with Dragoons’ effect."]
     },
     {
       "t": "p",
-      "r": ["Lam activated ",{"b":"Icejade Ran Aegirine"}," by discarding his Heavy Infantry. He Special Summoned Aegirine and a Token. He activated Infantry’s effect and tried to destroy ",{"b":"Runick Fountain"},", LoCascio banished his Hugin instead of letting his Fountain be destroyed. Lam then Synchro Summoned ",{"b":"Lancea, Ancestral Dragon of the Ice Mountain"},"!"]
+      "r": [{"who":"Jason Lam","t":"Lam"}," activated ",{"b":"Icejade Ran Aegirine"}," by discarding his Heavy Infantry. He Special Summoned Aegirine and a Token. He activated Infantry’s effect and tried to destroy ",{"b":"Runick Fountain"},", LoCascio banished his Hugin instead of letting his Fountain be destroyed. ",{"who":"Jason Lam","t":"Lam"}," then Synchro Summoned ",{"b":"Lancea, Ancestral Dragon of the Ice Mountain"},"!"]
     },
     {
       "t": "p",
-      "r": ["He Normal Summoned ",{"b":"Mermail Abyssocea"}," and LoCascio activated ",{"b":"There Can Be Only One"},". Lam sent Abyssocea to the Graveyard to meet ",{"b":"There Can Be Only One"},"’s requirements. He activated ",{"b":"Abyss-Scale of the Mizuchi"}," and tried to equip it to his Abyssteus. LoCascio chained ",{"b":"Runick Tip"}," and added a copy of ",{"b":"Runick Destruction"}," from his Deck. LoCascio then activated ",{"b":"Runick Destruction"},", but it was negated by Mizuchi. Then, LoCascio activated Fountain’s effect to put his 3 Runick Spells back and draw 3 cards."]
+      "r": ["He Normal Summoned ",{"b":"Mermail Abyssocea"}," and LoCascio activated ",{"b":"There Can Be Only One"},". ",{"who":"Jason Lam","t":"Lam"}," sent Abyssocea to the Graveyard to meet ",{"b":"There Can Be Only One"},"’s requirements. He activated ",{"b":"Abyss-Scale of the Mizuchi"}," and tried to equip it to his Abyssteus. LoCascio chained ",{"b":"Runick Tip"}," and added a copy of ",{"b":"Runick Destruction"}," from his Deck. LoCascio then activated ",{"b":"Runick Destruction"},", but it was negated by Mizuchi. Then, LoCascio activated Fountain’s effect to put his 3 Runick Spells back and draw 3 cards."]
     },
     {
       "t": "p",
-      "r": ["Lam attempted to attack directly with Abyssteus but LoCascio activated ",{"b":"Runick Freezing Curses"}," to Special Summon a Runick Monster. LoCascio Special Summoned ",{"b":"Geri the Runick Fangs"},", then Lam activated Lancea’s effect and Special Summoned ",{"b":"General Raiho of the Ice Barrier"}," from his deck."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," attempted to attack directly with Abyssteus but LoCascio activated ",{"b":"Runick Freezing Curses"}," to Special Summon a Runick Monster. LoCascio Special Summoned ",{"b":"Geri the Runick Fangs"},", then ",{"who":"Jason Lam","t":"Lam"}," activated Lancea’s effect and Special Summoned ",{"b":"General Raiho of the Ice Barrier"}," from his deck."]
     },
     {
       "t": "p",
-      "r": ["Abyssteus continued to attack Geri. Geri was destroyed and LoCascio activated its effect to destroy Lancea. Lam activated Lancea’s effect in the Graveyard and Special Summoned ",{"b":"Trishula, Dragon of the Ice Barrier"},"! Since it was treated as a Synchro Summon, Lam activated Trishula’s effect and banished 3 cards including the ",{"b":"Runick Fountain"}," on the field! Everything attacked directly and then Lam passed his turn."]
+      "r": ["Abyssteus continued to attack Geri. Geri was destroyed and LoCascio activated its effect to destroy Lancea. ",{"who":"Jason Lam","t":"Lam"}," activated Lancea’s effect in the Graveyard and Special Summoned ",{"b":"Trishula, Dragon of the Ice Barrier"},"! Since it was treated as a Synchro Summon, ",{"who":"Jason Lam","t":"Lam"}," activated Trishula’s effect and banished 3 cards including the ",{"b":"Runick Fountain"}," on the field! Everything attacked directly and then ",{"who":"Jason Lam","t":"Lam"}," passed his turn."]
     },
     {
       "t": "p",
@@ -1464,15 +1464,15 @@
     },
     {
       "t": "p",
-      "r": ["Lam drew ",{"b":"Triple Tactics Thrust"},", and in the Draw Phase LoCascio flipped ",{"b":"Rivalry of Warlords"},"."]
+      "r": [{"who":"Jason Lam","t":"Lam"}," drew ",{"b":"Triple Tactics Thrust"},", and in the Draw Phase LoCascio flipped ",{"b":"Rivalry of Warlords"},"."]
     },
     {
       "t": "p",
-      "r": ["Time was called in the Draw Phase! Thanks to ",{"b":"Ghost Sister & Spooky Dogwood"},"’s effect, LoCascio was at 14,500 LP to Lam’s 8000. With the match in time, LoCascio won the duel by having more LP than his opponent."]
+      "r": ["Time was called in the Draw Phase! Thanks to ",{"b":"Ghost Sister & Spooky Dogwood"},"’s effect, LoCascio was at 14,500 LP to ",{"who":"Jason Lam","t":"Lam"},"’s 8000. With the match in time, LoCascio won the duel by having more LP than his opponent."]
     },
     {
       "t": "p",
-      "r": ["A flurry of floodgates stopp Lam’s WATER monsters from securing the win, and LoCascio starts off 1-0 here at YCS Niagara Falls!"]
+      "r": ["A flurry of floodgates stopp ",{"who":"Jason Lam","t":"Lam"},"’s WATER monsters from securing the win, and LoCascio starts off 1-0 here at YCS Niagara Falls!"]
     }
   ],
   "https://yugiohblog.konami.com/2024/ycs/new-regional-qualifier-game-mat-7/": [

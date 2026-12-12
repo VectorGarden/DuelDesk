@@ -517,9 +517,6 @@
     {"e":"2019-ycs-quito-ecuador"},
     {"e":"2022-team-ycs-quito"}
   ],
-  "Hanko Hon Kau ): Chow": [
-    {"e":"2020-team-ycs-las-vegas"}
-  ],
   "David CA Arzate-Ochoa Jr.": [
     {"e":"2020-team-ycs-las-vegas"}
   ],
@@ -706,10 +703,10 @@
   "James Wolff": {
     "as": "James R. Wolff"
   },
-  "Ramon F.": {
-    "as": "Ramon Benito Flores"
-  },
   "Shane K.": {
     "as": "Shane Ketchum"
+  },
+  "Ramon F.": {
+    "as": "Ramon Benito Flores"
   }
 }
