@@ -421,8 +421,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Warren Jeffrey Roberts": [
     {"e":"2022-11-ycs-pasadena"}
@@ -667,11 +667,11 @@
   "Thomas Scott Rehse": [
     {"e":"na-ygoc-2022"}
   ],
-  "Darelle L.": {
-    "as": "Darelle Julius Lewis"
-  },
   "Andrew D.": {
     "as": "Andrew Dung Van Do"
+  },
+  "Darelle L.": {
+    "as": "Darelle Julius Lewis"
   },
   "Matthieu B.": {
     "as": "Matthieu Nicolas Bricard"

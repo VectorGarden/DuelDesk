@@ -556,6 +556,10 @@
   "Alejandro Salazar mejia": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"}
   ],
+  "Matthew Corban Masepohl": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Yeison De Jesus Correa Garcia": [
     {"e":"2026-ycs-cartagena-colombia"}
   ],
@@ -567,10 +571,6 @@
   ],
   "Alejandro Marcano": [
     {"e":"remote-duel-ycs-january-2024"}
-  ],
-  "Matthew Corban Masepohl": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Anderson S.": {
     "as": "Anderson Rocha da Silva"

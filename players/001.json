@@ -279,8 +279,8 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Raul de Jesus Canales Chavez": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico"},
@@ -602,8 +602,8 @@
   ],
   "Christopher Allen Howington": [
     {"e":"2025-12-rdycs-na"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Skyler Love Thao": [
     {"e":"2025-north-america-wcq"}
@@ -682,16 +682,16 @@
   "Hiromi Kudou": [
     {"e":"yu-gi-oh-world-championship-2013","cut":"Top 8"}
   ],
-  "Keegan S.": {
-    "as": "Keegan Dane Spotts"
-  },
   "Morley T.": {
     "as": "Morley Kim Taing"
   },
-  "Andrew W.": {
-    "as": "Andrew Robert Walch"
+  "Keegan S.": {
+    "as": "Keegan Dane Spotts"
   },
   "Ethan C.": {
     "as": "Ethan Scott Crowe"
+  },
+  "Andrew W.": {
+    "as": "Andrew Robert Walch"
   }
 }

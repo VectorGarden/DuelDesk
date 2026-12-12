@@ -323,6 +323,7 @@
     {"e":"2025-ycs-lima-peru"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-team-ycs-la-paz-bolivia"},
@@ -333,7 +334,6 @@
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024","cut":"Top 16"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"ycs-lima-peru-2023"}
   ],
   "Robert Edward Jordan": [
@@ -419,9 +419,9 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Samuel Michael Myers": [
     {"e":"2022-ycs-charlotte"},

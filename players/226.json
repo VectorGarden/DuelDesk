@@ -550,10 +550,10 @@
     {"e":"2025-central-america-wcq"},
     {"e":"2026-central-america-wcq"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
-    {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Cristopher Nehuen Moran Nahuys": [
     {"e":"2025-ycs-buenos-aires-argentina"},
@@ -609,11 +609,11 @@
   "Jose Juan Arias Coronado": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Sterling F.": {
-    "as": "Sterling Lathe Burke Flesner"
-  },
   "Aaron J.": {
     "as": "Aaron Xavier Jarrett"
+  },
+  "Sterling F.": {
+    "as": "Sterling Lathe Burke Flesner"
   },
   "Tyson D.": {
     "as": "Tyson Matthew Darn"

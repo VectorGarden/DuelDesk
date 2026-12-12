@@ -556,8 +556,8 @@
     {"e":"2024-ycs-indianapolis"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Emmanuel (PR)": [
     {"e":"2024-ycs-raleigh"}
@@ -614,10 +614,10 @@
   "James Ricotta": {
     "as": "James P. Ricotta"
   },
-  "Karan S.": {
-    "as": "Karan Sharma"
-  },
   "Colby N.": {
     "as": "Colby Man Tsun Ng"
+  },
+  "Karan S.": {
+    "as": "Karan Sharma"
   }
 }

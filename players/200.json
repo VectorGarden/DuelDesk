@@ -40,6 +40,7 @@
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-04-team-ycs-las-vegas"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-team-ycs-la-paz-bolivia"},
@@ -54,7 +55,6 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"ycs-lima-peru-2023"}
   ],
   "Anthony H. Pickett": [
@@ -111,6 +111,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-north-america-wcq","cut":"Top 4","deck":"Kewl Tune"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
@@ -118,8 +120,6 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Final","deck":"Kewl Tune"}
   ],
   "Tanner Jay Dionne": [

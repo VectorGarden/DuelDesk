@@ -498,10 +498,10 @@
   "Sebastian XZaviar Leonard Tucker": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
     {"e":"2025-03-team-ycs-las-vegas"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Erik P.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -605,8 +605,8 @@
   ],
   "Lucas Simao Carvalho Rodrigues Silva": [
     {"e":"2026-04-team-ycs-las-vegas"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Korey Deawnte Marqwell Glover": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"},

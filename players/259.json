@@ -59,8 +59,8 @@
     {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Joseph A. Flores": [
     {"e":"2013-yu-gi-oh-championship-series-san-diego-california"}
@@ -568,10 +568,10 @@
   "Ian E.": {
     "as": "Ian Gerald Engel"
   },
-  "Zach L.": {
-    "as": "Zach Mason Levin"
-  },
   "Julien K.": {
     "as": "Julien Leo Kehon"
+  },
+  "Zach L.": {
+    "as": "Zach Mason Levin"
   }
 }

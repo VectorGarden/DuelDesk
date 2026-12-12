@@ -83,9 +83,9 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "John Michael Williams": [
     {"e":"2014-ycs-toronto"},
@@ -252,8 +252,8 @@
     {"e":"2025-05-ycs-providence"},
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Monarch","cut":"Top 8"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"na-ygoc-2022"}
   ],
   "John Lee": [
     {"e":"2017-north-american-wcq"},
@@ -646,11 +646,11 @@
   "Marcos D.": {
     "as": "Marcos Damaceno"
   },
-  "Caulin B.": {
-    "as": "Caulin David Bradshaw"
-  },
   "Jet X.": {
     "as": "Jet Xiao"
+  },
+  "Caulin B.": {
+    "as": "Caulin David Bradshaw"
   },
   "Rocky V.": {
     "as": "Rocky V. Vo"

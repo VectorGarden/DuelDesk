@@ -484,6 +484,10 @@
   "Steven Eric Roncone": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
+  "Keven Jose Rivero": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Camila Isabel Alba": [
     {"e":"2026-south-america-dragon-duel-championship","f":"Dragon Duel","won":true,"cut":"Final"}
   ],
@@ -518,10 +522,6 @@
   ],
   "Fabian Ortiz Diaz": [
     {"e":"remote-duel-ycs-february-2025"}
-  ],
-  "Keven Jose Rivero": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Yuri S.": {
     "as": "Yuri Wilson dos Santos Souza"

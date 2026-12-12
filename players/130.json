@@ -520,8 +520,8 @@
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Luis Abraham Rosas Barajas": [
     {"e":"2024-10-cancun-mexico"}
@@ -614,7 +614,7 @@
   "Brian Assenov": [
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Victor Psy Sierra": [
     {"e":"2026-08-quebec","f":"Advanced"}
@@ -625,6 +625,10 @@
   ],
   "Noelle Rose Nogar": [
     {"e":"2026-north-america-genesys-championship","f":"Genesys"}
+  ],
+  "Srdjan Mihajlovic": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Jose Francisco Saker Vicent": [
     {"e":"2026-ycs-cartagena-colombia"}
@@ -638,15 +642,11 @@
   "Pablo Alonso Rivera Luna": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
-  "Srdjan Mihajlovic": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
-  "Daniel E.": {
-    "as": "Daniel Christopher Evans"
-  },
   "Henry O.": {
     "as": "Henry Olivarez"
+  },
+  "Daniel E.": {
+    "as": "Daniel Christopher Evans"
   },
   "Anthony H.": {
     "as": "Anthony Joseph Hubbs"

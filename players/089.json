@@ -272,10 +272,10 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"na-ygoc-2022"}
   ],
   "Jose Dedios Hernandez III": [
     {"e":"2019-north-america-wcq"},
@@ -462,7 +462,7 @@
   ],
   "Alexander Jesus Manrique Grimaldo": [
     {"e":"2023-north-america-remote-duel-ycs"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Tan Duc Pham": [
     {"e":"2023-north-america-wcq"},
@@ -630,10 +630,10 @@
   "Miguel L.": {
     "as": "Miguel Roberto Luyo"
   },
-  "Alan A.": {
-    "as": "Alan Yair Amurri"
-  },
   "Ezekiel R.": {
     "as": "Ezekiel James Rivera"
+  },
+  "Alan A.": {
+    "as": "Alan Yair Amurri"
   }
 }

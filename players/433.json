@@ -195,9 +195,9 @@
     {"e":"2022-january-remote-duel-ycs"},
     {"e":"2023-05-ycs-philadelphia"},
     {"e":"2025-12-rdycs-na"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Luciano Daniel Lossio": [
     {"e":"2017-south-american-wcq","f":"Dragon Duel","cut":"Top 4","deck":"True Draco Zoodiac"}
@@ -601,11 +601,15 @@
   ],
   "Bo Bae Ella Yu": [
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Bradley Louis Kovanda": [
     {"e":"2026-north-america-wcq"}
+  ],
+  "Erl Patrick Virtue": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Los Rubbes": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
@@ -623,20 +627,16 @@
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
-  "Erl Patrick Virtue": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
   "Matthew Adam Casiero": [
     {"e":"yu-gi-oh-world-championship-2016","deck":"Australia","cut":"Top 4"}
   ],
-  "Julius W.": {
-    "as": "Julius Wanjala Wandabwa"
+  "Keaton S.": {
+    "as": "Keaton Lawrence Serna"
   },
   "Nelson T.": {
     "as": "Nelson Tam"
   },
-  "Keaton S.": {
-    "as": "Keaton Lawrence Serna"
+  "Julius W.": {
+    "as": "Julius Wanjala Wandabwa"
   }
 }

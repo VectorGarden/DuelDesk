@@ -416,9 +416,9 @@
     {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"na-ygoc-2022"}
   ],
   "Victor Glauber Lopes Silva": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
@@ -699,10 +699,10 @@
   "Jayming M.": {
     "as": "Jayming Moua"
   },
-  "Elizabeth C.": {
-    "as": "Elizabeth Chantel Childers"
-  },
   "Josh V.": {
     "as": "Josh Vicente Villaflor"
+  },
+  "Elizabeth C.": {
+    "as": "Elizabeth Chantel Childers"
   }
 }

@@ -304,10 +304,10 @@
   "Benjamin Ricardo Ondarza Sandoval": [
     {"e":"2022-latin-america-remote-duel-ycs"},
     {"e":"2023-ycs-santa-cruz-de-la-sierra"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-team-ycs-la-paz-bolivia"},
-    {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Juan Bautista Burgos": [
     {"e":"2022-latin-america-remote-duel-ycs"},
@@ -494,8 +494,8 @@
   "Miguel Angel July Castaneda": [
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2025-12-rdycs-na"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Florian Pericat Pericat": [
     {"e":"2025-10-ycs-anaheim"}

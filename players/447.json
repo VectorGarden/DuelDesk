@@ -430,11 +430,11 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"na-ygoc-2022","cut":"Top 32","deck":"Adventurer Dragon Link"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"na-ygoc-2022","cut":"Top 32","deck":"Adventurer Dragon Link"}
   ],
   "Aljuran Michael Harris-Eafford": [
     {"e":"2019-north-america-wcq"},
@@ -521,9 +521,9 @@
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Jesus Israel Trejo Jimenez": [
     {"e":"2022-latin-america-remote-duel-ycs"},

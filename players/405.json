@@ -373,9 +373,9 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Bryan Alexis Pereyra": [
     {"e":"2022-ycs-charlotte"},
@@ -562,10 +562,10 @@
   "Josh G.": {
     "as": "Josh Makana Gala"
   },
-  "Benjamin L.": {
-    "as": "Benjamin Abraham Apawan Lahoy"
-  },
   "Jovanny C.": {
     "as": "Jovanny Velsain Castillo"
+  },
+  "Benjamin L.": {
+    "as": "Benjamin Abraham Apawan Lahoy"
   }
 }

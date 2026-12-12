@@ -491,8 +491,8 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Dracotail"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced","cut":"Top 4","deck":"Ars Magna Power Patron Artmage"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced","cut":"Top 4","deck":"Ars Magna Power Patron Artmage"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Perry Chen": [
     {"e":"2025-11-ycs-pittsburgh-pa"}

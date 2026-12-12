@@ -109,6 +109,8 @@
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-05-ycs-columbus","f":"Advanced","won":true,"cut":"Final","deck":"Branded Dracotail"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-team-ycs-la-paz-bolivia","won":true,"cut":"Final"},
     {"e":"2026-ycs-cartagena-colombia","cut":"Final"},
     {"e":"2026-ycs-houston","f":"Advanced"},
@@ -117,8 +119,6 @@
     {"e":"2026-ycs-orlando","f":"Genesys","cut":"Final","deck":"Magistus Fairy Tail"},
     {"e":"na-ygoc-2022"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"ycs-lima-peru-2023","cut":"Top 16"}
   ],
   "Nathan John Bitle": [
@@ -368,10 +368,10 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"na-ygoc-2022"}
   ],
   "Guillermo Jesus Aldana Terrazas": [
     {"e":"2018-09-200th-ycs-mexico-city-mexico","cut":"Top 64"},

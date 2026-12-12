@@ -371,10 +371,10 @@
     {"e":"2024-south-america-wcq"},
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
-    {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced","won":true,"cut":"Final"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced","won":true,"cut":"Final"}
   ],
   "Rodrigo Guedes De Souza": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -596,10 +596,10 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
-  "Richard T.": {
-    "as": "Richard Lee Tipton"
-  },
   "Bradley M.": {
     "as": "Bradley Wayne McLean"
+  },
+  "Richard T.": {
+    "as": "Richard Lee Tipton"
   }
 }

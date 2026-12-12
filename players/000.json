@@ -447,12 +447,12 @@
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-wcq"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
-    {"e":"remote-duel-ycs-january-2026","cut":"Top 8"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"remote-duel-ycs-january-2026","cut":"Top 8"}
   ],
   "Carlos Manuel Olivarria Rubalcava": [
     {"e":"2023-central-america-wcq"},

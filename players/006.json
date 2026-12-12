@@ -453,10 +453,10 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Artmage"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Jonathan Consignado Sabino": [
     {"e":"2025-03-team-ycs-las-vegas"}
@@ -508,6 +508,10 @@
   "Mattheo Alexander Robayo": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"}
   ],
+  "Robert Jiang": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Giovanni Ferreira Komel Spezzaferro": [
     {"e":"2026-south-america-genesys-championship","f":"Genesys"}
   ],
@@ -525,10 +529,6 @@
   ],
   "Fabio De Oliveira Ramos": [
     {"e":"remote-duel-ycs-january-2024"}
-  ],
-  "Robert Jiang": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "wins Vincent Paglia": [
     {"e":"wcs-2010","deck":"Blackwings"}

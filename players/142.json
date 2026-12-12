@@ -620,9 +620,9 @@
   ],
   "Joshua Nasen Dupre": [
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Cody James Calbreath Larson": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
@@ -630,14 +630,14 @@
   "Guilherme M.": {
     "as": "Guilherme Vital Machado"
   },
-  "Donovan N.": {
-    "as": "Donovan Ulysses Can Nguyen"
-  },
   "Mitchell B.": {
     "as": "Mitchell Than Bee Bartholomew"
   },
   "Marvin S.": {
     "as": "Marvin Sum"
+  },
+  "Donovan N.": {
+    "as": "Donovan Ulysses Can Nguyen"
   },
   "Oscar A.": {
     "as": "Oscar Roberto Aguilar"

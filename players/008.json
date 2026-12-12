@@ -50,11 +50,11 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"na-ygoc-2022"}
   ],
   "Colten M. McLaughlin": [
     {"e":"2013-north-american-wcq"}
@@ -532,11 +532,11 @@
   "Giovanny Eduardo Chunga Santos": [
     {"e":"2024-south-america-wcq"},
     {"e":"2025-ycs-lima-peru"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"remote-duel-ycs-january-2024"},
-    {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Paul David Strong": [
     {"e":"2024-ycs-indianapolis"},

@@ -558,9 +558,9 @@
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"na-ygoc-2022"}
   ],
   "Andy Jovany Hernandez": [
     {"e":"2024-12-ycs-anaheim"}
@@ -663,14 +663,14 @@
   "Kriss De la Cruz": {
     "as": "Kriss M. De la Cruz"
   },
-  "Mitchell M.": {
-    "as": "Mitchell Ryan Martin"
+  "Evan P.": {
+    "as": "Evan Ponce"
   },
   "Duncan B.": {
     "as": "Duncan Alexander Bruce"
   },
-  "Evan P.": {
-    "as": "Evan Ponce"
+  "Mitchell M.": {
+    "as": "Mitchell Ryan Martin"
   },
   "Mavrick B.": {
     "as": "Mavrick Michael Bartle"

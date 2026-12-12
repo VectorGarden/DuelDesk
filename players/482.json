@@ -482,6 +482,9 @@
   "Rodrigo Alejandro Moguel": [
     {"e":"2026-central-america-wcq"}
   ],
+  "Grevy Nicolas Rocha": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "La patrulla roja": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -495,19 +498,16 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
-  "Grevy Nicolas Rocha": [
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
   "Kenneth Leugim Sanchez Vega": [
     {"e":"ycs-lima-peru-2023"}
   ],
   "Trent M.": {
     "as": "Trent Jamison Miller"
   },
-  "Liborio B.": {
-    "as": "Liborio Bobby Barone"
-  },
   "Tyler V.": {
     "as": "Tyler James Vezina"
+  },
+  "Liborio B.": {
+    "as": "Liborio Bobby Barone"
   }
 }

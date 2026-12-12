@@ -534,9 +534,9 @@
     {"e":"2024-11-north-america-remote-duel-ycs"},
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Gerome Richard Antolin": [
     {"e":"2024-10-ycs-niagara-falls"}
@@ -644,11 +644,11 @@
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
     {"e":"2026-south-america-wcq"}
   ],
-  "Tristan A.": {
-    "as": "Tristan Bryce Aman"
-  },
   "Antonio S.": {
     "as": "Antonio Salgado"
+  },
+  "Tristan A.": {
+    "as": "Tristan Bryce Aman"
   },
   "Isaac A.": {
     "as": "Isaac Araiza"

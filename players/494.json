@@ -217,6 +217,8 @@
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-south-america-dragon-duel-championship","f":"Dragon Duel"},
     {"e":"2026-south-america-genesys-championship","f":"Genesys"},
     {"e":"2026-south-america-wcq"},
@@ -240,8 +242,6 @@
     {"e":"remote-duel-ycs-january-2026"},
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"uds-2016-elsalvador"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"ycs-lima-peru-2023"}
   ],
   "Jesus Alan Vera Morales": [
@@ -638,8 +638,8 @@
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Kevin Truong (NY)": [
     {"e":"2024-north-america-wcq"}

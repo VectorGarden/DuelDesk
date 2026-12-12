@@ -452,10 +452,10 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-houston","f":"Genesys"}
   ],
   "Luigui Daniel Caballero": [
     {"e":"2024-central-america-wcq"}
@@ -474,9 +474,9 @@
     {"e":"2025-ycs-buenos-aires-argentina","cut":"Top 16"},
     {"e":"2025-ycs-sao-paulo-brazil"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
   ],
   "Gabriel Martin Jara Estrella": [
     {"e":"2024-south-america-wcq"},
@@ -600,11 +600,11 @@
   "Cody E.": {
     "as": "Cody Thomas Evans"
   },
-  "Anmol S.": {
-    "as": "Anmol Ram Sharma"
-  },
   "Koby N.": {
     "as": "Koby Quang Huy Ngo"
+  },
+  "Anmol S.": {
+    "as": "Anmol Ram Sharma"
   },
   "Guillermo S.": {
     "as": "Guillermo Eder Sotelo"

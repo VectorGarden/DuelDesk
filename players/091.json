@@ -549,8 +549,8 @@
     {"e":"2023-north-america-wcq"},
     {"e":"2023-ycs-indianapolis"},
     {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Daniel David Pena": [
     {"e":"2023-250th-ycs-in-los-angeles"}
@@ -639,8 +639,8 @@
   "Daniel Joonmo Cha": [
     {"e":"2025-north-america-wcq"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Braden Sean Patey": [
     {"e":"2025-north-america-wcq"}

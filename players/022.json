@@ -387,8 +387,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Laurent Despatie": [
     {"e":"2022-ycs-niagara-falls"},
@@ -487,7 +487,7 @@
   ],
   "Roberto Isidro Ramirez Granados": [
     {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Alexander Sean Flynn": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -627,10 +627,10 @@
   "ADreAn B.": {
     "as": "ADreAn James Brings Him Back"
   },
-  "Deilys F.": {
-    "as": "Deilys Adrian Fornaris"
-  },
   "Daryl M.": {
     "as": "Daryl Kenichi Mihara"
+  },
+  "Deilys F.": {
+    "as": "Deilys Adrian Fornaris"
   }
 }

@@ -219,10 +219,10 @@
     {"e":"2026-02-300th-na","f":"Advanced","cut":"Top 8","deck":"@Ignister Maliss"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
-    {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Parker Polyte Brooks": [
     {"e":"2016-ycs-houston-texas"}

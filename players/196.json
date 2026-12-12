@@ -177,12 +177,12 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Dracotail"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys","won":true,"cut":"Final","deck":"Ashtra Angelechy"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys","won":true,"cut":"Final","deck":"Ashtra Angelechy"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Enzo Simono Salviati": [
     {"e":"2016-ycs-rio-de-janeiro"},
@@ -670,11 +670,11 @@
   "Cameron N.": {
     "as": "Cameron Taylor Neal"
   },
-  "Benito G.": {
-    "as": "Benito Enrique Garcia"
-  },
   "Kolton S.": {
     "as": "Kolton Allan Schroeder"
+  },
+  "Benito G.": {
+    "as": "Benito Enrique Garcia"
   },
   "Nathan K.": {
     "as": "Nathan Yongjin Kim"

@@ -63,9 +63,9 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq","cut":"Top 8","deck":"Kewl Tune"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys","cut":"Top 4","deck":"Angelechy Blitzclique"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys","cut":"Top 4","deck":"Angelechy Blitzclique"},
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Top 8","deck":"Kewl Tune"}
   ],
   "Alexander C. Flamer": [

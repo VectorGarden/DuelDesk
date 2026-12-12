@@ -379,10 +379,10 @@
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Regenesis Vanquish Soul"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Nikolas Jure Drazenovic": [
     {"e":"2023-ycs-vancouver"}
@@ -516,10 +516,10 @@
   "Alfonso R.": {
     "as": "Alfonso Rosales"
   },
-  "Miriam S.": {
-    "as": "Miriam Lillian Skapik"
-  },
   "Rashad J.": {
     "as": "Rashad Franklin Jones"
+  },
+  "Miriam S.": {
+    "as": "Miriam Lillian Skapik"
   }
 }

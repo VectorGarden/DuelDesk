@@ -197,6 +197,8 @@
     {"e":"2025-ycs-buenos-aires-argentina"},
     {"e":"2025-ycs-sao-paulo-brazil","cut":"Final"},
     {"e":"2026-04-team-ycs-las-vegas","deck":"K9 Vanquish Soul"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-team-ycs-la-paz-bolivia","cut":"Final"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
@@ -211,9 +213,7 @@
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024","won":true,"cut":"Final"},
     {"e":"remote-duel-ycs-january-2026"},
-    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 64"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"south-america-yu-gi-oh-tcg-championship-2022","cut":"Top 64"}
   ],
   "Steven Alphonso. Olivas": [
     {"e":"2017-ycs-atlanta"}
@@ -708,11 +708,11 @@
   "Marc Alan Durigon": [
     {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
-  "David W.": {
-    "as": "David Anthony Warren"
-  },
   "Azad D.": {
     "as": "Azad Deihim"
+  },
+  "David W.": {
+    "as": "David Anthony Warren"
   },
   "Amir W.": {
     "as": "Amir Wahab"

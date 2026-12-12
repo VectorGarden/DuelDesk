@@ -416,12 +416,12 @@
   ],
   "Lennard Joakim Klein": [
     {"e":"2023-250th-ycs-in-bogota-colombia"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced","won":true,"cut":"Final","deck":"Raise Moon"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced","cut":"Top 8","deck":"Angelechy"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced","won":true,"cut":"Final","deck":"Raise Moon"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "rRamon Torres Ramirez": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
@@ -536,10 +536,10 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Xinwei Liu": [
     {"e":"2026-02-300th-na","f":"Advanced"}

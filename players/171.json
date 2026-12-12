@@ -453,8 +453,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2025-ycs-vancouver"},
     {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Guilherme Caruso Torres": [
     {"e":"2022-ycs-rio-de-janeiro"},
@@ -613,6 +613,10 @@
   "Roberto Antonio Jimenez Bojorquez": [
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
+  "Usman Mannan": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Cesar Mauricio Monterroso Roque": [
     {"e":"2026-ycs-guatemala-city-guatemala"}
   ],
@@ -624,10 +628,6 @@
   ],
   "Jose Maria Quintanilla Gareca": [
     {"e":"remote-duel-ycs-january-2026"}
-  ],
-  "Usman Mannan": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Enrique B.": {
     "as": "Enrique Balvastro"

@@ -348,7 +348,7 @@
     {"e":"2023-team-ycs-las-vegas"},
     {"e":"2023-ycs-vancouver"},
     {"e":"2024-02-team-ycs-las-vegas-nv"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Judah Palluq Atagoyuk": [
     {"e":"2017-ycs-toronto"}
@@ -570,10 +570,10 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Sandesh Sukhram": [
     {"e":"2022-ycs-minneapolis"},

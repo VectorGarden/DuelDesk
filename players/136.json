@@ -509,6 +509,14 @@
   "Brandon Scott Hunt": [
     {"e":"2026-north-america-wcq"}
   ],
+  "Luis Alejandro Reyes Soria": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
+  "Joshua Zachary Smith": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Jean Carlos Vera Paredes": [
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
   ],
@@ -539,13 +547,5 @@
   ],
   "Luis Andres Olivares Pasten": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
-  ],
-  "Luis Alejandro Reyes Soria": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
-  "Joshua Zachary Smith": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ]
 }

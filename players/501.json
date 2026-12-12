@@ -418,9 +418,9 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Dracotail"},
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Daniel LeBron Moore": [
     {"e":"2023-north-america-wcq"}
@@ -436,8 +436,8 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Jacob Andrew Salazar": [
     {"e":"2023-ycs-indianapolis"}
@@ -598,13 +598,13 @@
   "Jesus F.": {
     "as": "Jesus Reyes July Flores"
   },
-  "Alberto A.": {
-    "as": "Alberto Juaquin Almanza"
+  "Cameron T.": {
+    "as": "Cameron DeWayne Trice"
   },
   "Aiden S.": {
     "as": "Aiden Christopher Springer"
   },
-  "Cameron T.": {
-    "as": "Cameron DeWayne Trice"
+  "Alberto A.": {
+    "as": "Alberto Juaquin Almanza"
   }
 }

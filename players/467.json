@@ -434,7 +434,7 @@
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Jonathan Alexander Rodriguez": [
     {"e":"2023-05-ycs-philadelphia"}
@@ -650,11 +650,11 @@
   "Anthony Ruiz": {
     "as": "Anthony G. Ruiz"
   },
-  "Manan B.": {
-    "as": "Manan Bhandari"
-  },
   "Jonathan F.": {
     "as": "Jonathan Howard Free"
+  },
+  "Manan B.": {
+    "as": "Manan Bhandari"
   },
   "Conor F.": {
     "as": "Conor Denis Foley"

@@ -264,8 +264,8 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Cameron David Smith": [
     {"e":"201711-san-diego-ca"},
@@ -391,10 +391,10 @@
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys","cut":"Top 8","deck":"Blitzclique Angelechy"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys","cut":"Top 8","deck":"Blitzclique Angelechy"}
+    {"e":"2026-ycs-houston","f":"Genesys"}
   ],
   "Colton Thomas Baker": [
     {"e":"2019-ycs-ft-worth"}
@@ -505,8 +505,8 @@
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Wilson Andres Villamil Duenas": [
     {"e":"2023-250th-ycs-in-bogota-colombia"}
@@ -585,12 +585,12 @@
     {"e":"2025-ycs-buenos-aires-argentina","cut":"Top 16"},
     {"e":"2025-ycs-lima-peru"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
-    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
   "Yongho Choi": [
     {"e":"2023-ycs-vancouver"},
@@ -754,10 +754,10 @@
   "Diego Alonso Pinto": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Corey B.": {
-    "as": "Corey Joseph Bown"
-  },
   "Ricardo Q.": {
     "as": "Ricardo Quintanilla"
+  },
+  "Corey B.": {
+    "as": "Corey Joseph Bown"
   }
 }

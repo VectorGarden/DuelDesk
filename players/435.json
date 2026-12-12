@@ -302,11 +302,11 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Fiendsmith Yummy"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys","cut":"Final","deck":"Ancient Fairy Angelechy"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys","cut":"Top 8","deck":"Ancient Fairy Angelechy"},
-    {"e":"vip-qualifier","f":"Genesys","cut":"Final","deck":"Ancient Fairy Angelechy"}
+    {"e":"2026-ycs-orlando","f":"Genesys","cut":"Top 8","deck":"Ancient Fairy Angelechy"}
   ],
   "Abraham Rivera Cruz": [
     {"e":"2019-north-america-wcq"},
@@ -374,12 +374,12 @@
     {"e":"2025-south-america-wcq"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"},
     {"e":"remote-duel-ycs-february-2025"},
-    {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Oscar Marfil Vera": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -573,11 +573,11 @@
   "Juan Diego Arce Velasquez": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Jesse W.": {
-    "as": "Jesse Miguel Wood"
-  },
   "Timothy A.": {
     "as": "Timothy Kelly Andrews"
+  },
+  "Jesse W.": {
+    "as": "Jesse Miguel Wood"
   },
   "Levi D.": {
     "as": "Levi James Dudley"

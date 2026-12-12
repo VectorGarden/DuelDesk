@@ -431,8 +431,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Jimmy Hernan Ortuno Flores": [
     {"e":"2022-ycs-rio-de-janeiro"}
@@ -561,11 +561,11 @@
   ],
   "Kimani Ojai Christie": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Brandon Stanley White": [
     {"e":"2026-08-quebec","f":"Advanced"}
@@ -582,16 +582,16 @@
   "Nathan Matthew Lahman": [
     {"e":"na-ygoc-2022"}
   ],
-  "Salvador N.": {
-    "as": "Salvador Angel September Navarro"
-  },
   "Ronald B.": {
     "as": "Ronald Steven Barrows"
   },
-  "Caleb B.": {
-    "as": "Caleb James Becker"
+  "Salvador N.": {
+    "as": "Salvador Angel September Navarro"
   },
   "Mikel L.": {
     "as": "Mikel DeAndre Luster"
+  },
+  "Caleb B.": {
+    "as": "Caleb James Becker"
   }
 }

@@ -621,6 +621,10 @@
   "Neeko Paul Vanzant": [
     {"e":"2026-north-america-wcq"}
   ],
+  "Curtis J. Reddigan": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "D-Fusion": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -633,10 +637,6 @@
   "Diego Fernando Rivas": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
-  ],
-  "Curtis J. Reddigan": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Yoshi M.": {
     "as": "Yoshi Joshua Miyagi"

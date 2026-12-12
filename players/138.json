@@ -169,11 +169,11 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Fiendsmith Yummy"},
     {"e":"2026-05-ycs-columbus","f":"Advanced","cut":"Top 8","deck":"Kewl Tune"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
     {"e":"2026-ycs-houston","f":"Genesys","won":true,"cut":"Final","deck":"Blitzclique"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"na-ygoc-2022"}
   ],
   "Brody Michael Allison": [
     {"e":"2015-north-american-wcq"},
@@ -686,10 +686,10 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
   ],
-  "Jeremiah S.": {
-    "as": "Jeremiah Marcus Springer"
-  },
   "Valan Z.": {
     "as": "Valan Joseph Zuccolillo"
+  },
+  "Jeremiah S.": {
+    "as": "Jeremiah Marcus Springer"
   }
 }

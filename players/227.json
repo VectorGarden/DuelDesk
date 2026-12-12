@@ -243,11 +243,11 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Silas Devon Contreras": [
     {"e":"2019-03-atlanta-ga"}
@@ -581,6 +581,10 @@
   "Cody Douglas Kalota": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"}
   ],
+  "Giordano Di Marzio": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Caio Lucci Schnor": [
     {"e":"2026-south-america-wcq"}
   ],
@@ -592,10 +596,6 @@
   ],
   "Leonardo Victor Andrade Donato": [
     {"e":"remote-duel-ycs-january-2024"}
-  ],
-  "Giordano Di Marzio": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Huawa X.": {
     "as": "Huawa Xiong"

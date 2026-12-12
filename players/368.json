@@ -605,7 +605,7 @@
   "Philip Parrotta Amos": [
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Toy White Forest"},
     {"e":"2026-05-ycs-columbus","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Gerardo Gomez Nunez": [
     {"e":"2026-02-300th-na"}
@@ -640,16 +640,16 @@
   "João A.": {
     "as": "João Vitor Abrahão"
   },
-  "Joo A.": {
-    "as": "Joo Ho Ahn"
-  },
   "Tyler M.": {
     "as": "Tyler Mackenzie Mocklin"
+  },
+  "Lyric B.": {
+    "as": "Lyric Bruner"
   },
   "Luca C.": {
     "as": "Luca Mathew Jin Soo Choi"
   },
-  "Lyric B.": {
-    "as": "Lyric Bruner"
+  "Joo A.": {
+    "as": "Joo Ho Ahn"
   }
 }

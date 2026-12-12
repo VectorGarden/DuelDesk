@@ -378,9 +378,9 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Christopher San Plumeau": [
     {"e":"2022-11-ycs-pasadena"}
@@ -580,6 +580,10 @@
   "Jesus Eduardo Longoria": [
     {"e":"2026-central-america-wcq"}
   ],
+  "Logan James Laight": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Elias Pacheco Jara": [
     {"e":"2026-south-america-wcq"}
   ],
@@ -598,10 +602,6 @@
   "Jose Daniel Vargas Chacon": [
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2026"}
-  ],
-  "Logan James Laight": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Alejandro Jose Rodriguez Loayza": [
     {"e":"ycs-lima-peru-2023"}

@@ -380,7 +380,7 @@
   "Adrien Dancause Hodgson": [
     {"e":"2023-ycs-vancouver"},
     {"e":"2025-ycs-vancouver"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Lane Lyndon Koenig": [
     {"e":"2023-ycs-vancouver"}
@@ -478,10 +478,10 @@
   ],
   "Kyle Joseph Lemperg": [
     {"e":"2026-08-quebec","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Dilan Leonardo Mendieta Barrios": [
     {"e":"2026-team-ycs-la-paz-bolivia"}

@@ -323,13 +323,13 @@
     {"e":"2024-south-america-wcq"},
     {"e":"2024-team-ycs-santiago-chile","cut":"Top 16"},
     {"e":"2025-ycs-lima-peru"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-south-america-wcq"},
     {"e":"2026-team-ycs-la-paz-bolivia"},
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-january-2024"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"ycs-lima-peru-2023"}
   ],
   "Jeremy Dakota Kreuscher": [
@@ -573,11 +573,11 @@
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
   ],
-  "Donald M.": {
-    "as": "Donald Eugene Miller"
-  },
   "Rafael J.": {
     "as": "Rafael Ausberto Jacinto"
+  },
+  "Donald M.": {
+    "as": "Donald Eugene Miller"
   },
   "Pansheng L.": {
     "as": "Pansheng Li"

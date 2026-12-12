@@ -458,8 +458,8 @@
     {"e":"2024-ycs-raleigh"},
     {"e":"2025-10-ycs-anaheim"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Qiyang Cai": [
     {"e":"2023-ycs-vancouver"}
@@ -562,11 +562,11 @@
   "Miguel Angel Mendez Zuleta": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Oscar P.": {
-    "as": "Oscar Palma"
-  },
   "Kristopher V.": {
     "as": "Kristopher Dante Vianello"
+  },
+  "Oscar P.": {
+    "as": "Oscar Palma"
   },
   "Joel H.": {
     "as": "Joel Isaac Hernandez"

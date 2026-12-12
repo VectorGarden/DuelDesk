@@ -173,9 +173,9 @@
     {"e":"2026-04-team-ycs-las-vegas","deck":"Branded Dracotail"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced","cut":"Final","deck":"Toons Angelechy"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced","cut":"Final","deck":"Toons Angelechy"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"na-ygoc-2022"}
   ],
   "Thomas Vasilis Camburako": [
     {"e":"2015-north-american-wcq"},

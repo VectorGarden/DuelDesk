@@ -167,7 +167,7 @@
     {"e":"2025-02-ycs-orlando"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Donovan Aubrey Hardy": [
     {"e":"2015-ycs-charleston"}
@@ -620,10 +620,10 @@
   "David Tarazona": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Hongji Y.": {
-    "as": "Hongji Yang"
-  },
   "Traviis M.": {
     "as": "Traviis Terrell Massengale"
+  },
+  "Hongji Y.": {
+    "as": "Hongji Yang"
   }
 }

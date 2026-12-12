@@ -607,10 +607,10 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "George Edward Burmester": [
     {"e":"2025-02-ycs-orlando"},
@@ -663,22 +663,22 @@
   "Valerio Rozza": [
     {"e":"yu-gi-oh-world-championship-2013"}
   ],
-  "Jeremiah J.": {
-    "as": "Jeremiah Buyco Jose"
-  },
   "Sam J.": {
     "as": "Sam Mingyan Jiang"
   },
-  "Noah O.": {
-    "as": "Noah James Ochs"
+  "Jeremiah J.": {
+    "as": "Jeremiah Buyco Jose"
   },
   "Sean M.": {
     "as": "Sean Michael McQuillan"
   },
-  "Pierry C.": {
-    "as": "Pierry Sebastien Cange"
+  "Noah O.": {
+    "as": "Noah James Ochs"
   },
   "Kasey C.": {
     "as": "Kasey Ryan Corneliusen"
+  },
+  "Pierry C.": {
+    "as": "Pierry Sebastien Cange"
   }
 }

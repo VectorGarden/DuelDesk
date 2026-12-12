@@ -489,8 +489,8 @@
   "Iordanis Michailidis": [
     {"e":"2023-north-america-remote-duel-ycs"},
     {"e":"2024-11-north-america-remote-duel-ycs"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Blake Patrick Whitney": [
     {"e":"2023-north-america-wcq"},
@@ -668,11 +668,11 @@
   "Josias Velazquez Velasco": [
     {"e":"wcq-2016-mexico"}
   ],
-  "Trevor R.": {
-    "as": "Trevor James Reid"
-  },
   "Jair G.": {
     "as": "Jair Alejandro Garcia"
+  },
+  "Trevor R.": {
+    "as": "Trevor James Reid"
   },
   "Asad F.": {
     "as": "Asad Farooq"

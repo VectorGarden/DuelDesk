@@ -524,6 +524,10 @@
   "Koua Vang": [
     {"e":"2026-north-america-wcq"}
   ],
+  "Jose Piceno Avila": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Lindon John Arrascaita Mancilla": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -536,10 +540,6 @@
   ],
   "Victor Armando Valenzuela": [
     {"e":"na-ygoc-2022"}
-  ],
-  "Jose Piceno Avila": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Stefano Memoli": [
     {"e":"wcs-2010","deck":"Infernity"}

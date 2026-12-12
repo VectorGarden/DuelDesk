@@ -104,10 +104,10 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Tyler Christian Ohlenforst": [
     {"e":"2015-ycs-charleston"},
@@ -647,6 +647,10 @@
   "Cesar Aguirre maya": [
     {"e":"2026-central-america-wcq"}
   ],
+  "Brandon Mahkai Sevilla": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Álvaro Jansser Silva": [
     {"e":"2026-south-america-wcq"}
   ],
@@ -659,10 +663,6 @@
   "Pedro David Cordero Baez": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Brandon Mahkai Sevilla": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
   "Kevin Leo Hinostroza Munoz": [
     {"e":"ycs-lima-peru-2023"}
   ],
@@ -672,20 +672,20 @@
   "Fabio S.": {
     "as": "Fabio Henrique Andrade Silva"
   },
+  "Russell C.": {
+    "as": "Russell Foster Chizek"
+  },
   "Daniel P.": {
     "as": "Daniel Palacios"
-  },
-  "Evan B.": {
-    "as": "Evan Matthew Burlaga"
   },
   "Bradd C.": {
     "as": "Bradd Richard Cyr"
   },
+  "Evan B.": {
+    "as": "Evan Matthew Burlaga"
+  },
   "Justin S.": {
     "as": "Justin Andrew Singh"
-  },
-  "Russell C.": {
-    "as": "Russell Foster Chizek"
   },
   "Alan D.": {
     "as": "Alan Evan Dale"

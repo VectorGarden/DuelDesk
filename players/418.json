@@ -277,11 +277,11 @@
     {"e":"2026-08-quebec","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"na-ygoc-2022"}
   ],
   "Tom Dhao Xiong": [
     {"e":"2019-ycs-chicago"}
@@ -513,11 +513,16 @@
   "Fernando Javier Martinez": [
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Leonardo Nieto Nieto": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"}
+  ],
+  "Jonathan Adam Mahran": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Romario Senen Lopez Ibarra": [
     {"e":"2026-ycs-cartagena-colombia"}
@@ -527,11 +532,6 @@
   ],
   "David Ryan Capuchino": [
     {"e":"2026-ycs-houston","f":"Genesys"}
-  ],
-  "Jonathan Adam Mahran": [
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Ethan Garret Belcher": [
     {"e":"na-ygoc-2022"}

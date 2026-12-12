@@ -626,6 +626,14 @@
   "Johan Deivid Guerrero Quintero": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"}
   ],
+  "Nathan Oh": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
+  "Casey Carlton Smith": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Genesys"}
+  ],
   "Shawn Michael Fuller": [
     {"e":"2026-ycs-houston","f":"Advanced"}
   ],
@@ -638,10 +646,6 @@
   "Nicholas Walters": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Casey Carlton Smith": [
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
   "Henry Gremillion": [
     {"e":"na-ygoc-2022"}
   ],
@@ -650,10 +654,6 @@
   ],
   "Jaime Alonso Tilleria Alvarez": [
     {"e":"south-america-yu-gi-oh-tcg-championship-2022"}
-  ],
-  "Nathan Oh": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "James Q.": {
     "as": "James Qian"

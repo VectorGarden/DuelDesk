@@ -248,8 +248,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Xarles Torrin Tompkins": [
     {"e":"2017-north-american-wcq"}
@@ -689,6 +689,10 @@
   "Marc Guerrero Santiago": [
     {"e":"2026-north-america-wcq"}
   ],
+  "Harvinder Singh Hahar": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Samuel Milton De La Cruz": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -734,18 +738,14 @@
   "Carlos Alberto Garnica Moscoso": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Harvinder Singh Hahar": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
   "wins Luk Chi Hang": [
     {"e":"wcs-2010","deck":"Quickdraw Dandywarrior"}
   ],
-  "Marlon S.": {
-    "as": "Marlon Elgardo Salazar"
-  },
   "Gabriel H.": {
     "as": "Gabriel Devonte Headley"
+  },
+  "Marlon S.": {
+    "as": "Marlon Elgardo Salazar"
   },
   "Jason B.": {
     "as": "Jason Willard Bai"

@@ -297,14 +297,14 @@
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-wcq"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
     {"e":"central-america-yu-gi-oh-tcg-championship-2022"},
     {"e":"remote-duel-ycs-january-2024","cut":"Final"},
-    {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Daniel Isaac Ahumada Amarizca": [
     {"e":"2019-ycs-guadalajara"}
@@ -461,10 +461,10 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys","cut":"Top 4","deck":"White Forest Blitzclique"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Genesys","cut":"Top 4","deck":"White Forest Blitzclique"}
+    {"e":"2026-ycs-orlando","f":"Genesys"}
   ],
   "Braden F. Burt": [
     {"e":"2024-11-north-america-remote-duel-ycs"}
@@ -565,6 +565,10 @@
   "Gilberto Medina Hernández": [
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"}
   ],
+  "Jonathan Andrew Fowler": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Yago Gunchorowski Gunchorowski": [
     {"e":"2026-south-america-wcq"}
   ],
@@ -574,10 +578,6 @@
   "Daniel Andres Guede Olivares": [
     {"e":"2026-ycs-santiago-chile-advance","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"}
-  ],
-  "Jonathan Andrew Fowler": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Alvaro Yuzo Saldana Gutierrez": [
     {"e":"ycs-lima-peru-2023"}

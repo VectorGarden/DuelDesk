@@ -619,8 +619,8 @@
   "Santiago Emilio Lopez Rodriguez": [
     {"e":"2026-02-300th-na"},
     {"e":"2026-central-america-dragon-duel-championship","f":"Dragon Duel","won":true,"cut":"Final"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Teo Eugene Montoya Jr.": [
     {"e":"2026-04-team-ycs-las-vegas"}
@@ -649,8 +649,8 @@
   "John Alexander Wilken": [
     {"e":"yu-gi-oh-world-championship-2016","f":"Dragon Duel","deck":"Canada","cut":"Top 8"}
   ],
-  "Andrew L.": {
-    "as": "Andrew Lam"
+  "Skyler S.": {
+    "as": "Skyler Weston Sprouse"
   },
   "Erkam Y.": {
     "as": "Erkam Omer Yilmaz"
@@ -658,8 +658,8 @@
   "Braxton H.": {
     "as": "Braxton Kendall Hodges"
   },
-  "Skyler S.": {
-    "as": "Skyler Weston Sprouse"
+  "Andrew L.": {
+    "as": "Andrew Lam"
   },
   "Triston M.": {
     "as": "Triston Michael Mendez"

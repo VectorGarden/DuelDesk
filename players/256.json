@@ -555,8 +555,8 @@
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Kai V.": [
     {"e":"2024-02-team-ycs-las-vegas-nv"}
@@ -674,11 +674,11 @@
   "Cielo Alban Merino": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Nicolas C.": {
-    "as": "Nicolas Fiore Colella"
-  },
   "Raymond G.": {
     "as": "Raymond Ignacio Gonzales"
+  },
+  "Nicolas C.": {
+    "as": "Nicolas Fiore Colella"
   },
   "Yandi R.": {
     "as": "Yandi Sebastian Rodriguez Rios"

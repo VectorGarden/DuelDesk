@@ -142,9 +142,9 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Andrey Gerardo Munoz Oviedo": [
     {"e":"2016-yu-gi-oh-championship-series-san-jose-costa-rica"}
@@ -492,8 +492,8 @@
   ],
   "Adam Damadzic": [
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Facundo Gabriel Aldana Mendoza": [
     {"e":"2026-team-ycs-la-paz-bolivia"}

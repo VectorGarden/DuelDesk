@@ -488,6 +488,10 @@
   "Jackson Lawrence Mattila": [
     {"e":"2026-north-america-wcq"}
   ],
+  "Amet Jassil Monegro Munoz": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Patricia Catalina Caceres Rencoret": [
     {"e":"2026-south-america-dragon-duel-championship","f":"Dragon Duel","cut":"Final"}
   ],
@@ -514,10 +518,6 @@
   ],
   "Vinicius Dos Santos Fernades": [
     {"e":"remote-duel-ycs-january-2026"}
-  ],
-  "Amet Jassil Monegro Munoz": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Nicholas Huynh": {
     "as": "Nicholas P. Huynh"

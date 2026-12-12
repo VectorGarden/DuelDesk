@@ -1,12 +1,12 @@
 {
   "event": "YCS Santiago",
-  "built": 69,
+  "built": 70,
   "location": "Santiago, Chile",
   "sample": false,
   "coverageBy": "Konami",
   "drawsPossible": false,
   "ongoing": false,
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "formats": [
     {
       "format": "Advanced",

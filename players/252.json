@@ -109,7 +109,7 @@
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Genesys"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys","won":true,"cut":"Final","deck":"Blitzclique"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Manuel Alejandro Castillo Geronimo": [
     {"e":"2014-wcq-ca"},
@@ -676,8 +676,8 @@
   ],
   "Ethan Zachary Caswell Wurst": [
     {"e":"2025-12-rdycs-na"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Ian Franco Ferretis Chavez": [
     {"e":"2025-ycs-mexico-city-mexico"}

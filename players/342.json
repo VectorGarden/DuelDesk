@@ -512,9 +512,9 @@
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq","cut":"Top 64","deck":"Bystial Fiendsmith Mitsurugi"},
     {"e":"2026-02-300th-na","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Korey Albert Winston": [
     {"e":"2023-ycs-indianapolis"}
@@ -596,9 +596,9 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Edward Abelian": [
     {"e":"2025-10-ycs-anaheim"}
@@ -647,17 +647,17 @@
   "Josh Kelly": [
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Final","deck":"Light and Darkness Ritual"}
   ],
-  "Etienne B.": {
-    "as": "Etienne Jose Bonin"
-  },
   "James E.": {
     "as": "James Robert Esquibel"
   },
-  "Dylan G.": {
-    "as": "Dylan Maxwell Graves"
+  "Etienne B.": {
+    "as": "Etienne Jose Bonin"
   },
   "Peter N.": {
     "as": "Peter Phuong Nguyen"
+  },
+  "Dylan G.": {
+    "as": "Dylan Maxwell Graves"
   },
   "Jared P.": {
     "as": "Jared Mikel Perez"

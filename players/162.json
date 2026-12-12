@@ -592,6 +592,10 @@
   "Rezeq Khader": [
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
+  "Xavier Leblanc": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Wilson David Vega Perez": [
     {"e":"2026-south-america-wcq"},
     {"e":"2026-ycs-cartagena-colombia"}
@@ -623,10 +627,6 @@
   ],
   "Chris M. Ruderschmidt": [
     {"e":"na-ygoc-2022"}
-  ],
-  "Xavier Leblanc": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Shogo Tanaka": [
     {"e":"wcs-2010","deck":"Frog Monarch"}

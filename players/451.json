@@ -220,10 +220,10 @@
     {"e":"2026-04-team-ycs-las-vegas"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"na-ygoc-2022"}
   ],
   "Shane Patrick McCartney": [
     {"e":"2016-ycs-providence-rhode-island"},
@@ -701,16 +701,16 @@
   "Douglas P.": {
     "as": "Douglas Felix Pretto"
   },
-  "Anthony J.": {
-    "as": "Anthony Isaiah Jones"
-  },
   "Taj A.": {
     "as": "Taj Eugene Allen"
   },
-  "Connor M.": {
-    "as": "Connor R. Maguire"
+  "Anthony J.": {
+    "as": "Anthony Isaiah Jones"
   },
   "Devon F.": {
     "as": "Devon Wayne Filos"
+  },
+  "Connor M.": {
+    "as": "Connor R. Maguire"
   }
 }

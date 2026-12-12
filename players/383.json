@@ -313,8 +313,8 @@
   "Zach Thomas LaVine": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
     {"e":"2024-ycs-indianapolis"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Marcus Taylor Brink": [
     {"e":"2022-02-north-america-remote-duel-ycs"},
@@ -502,6 +502,10 @@
   "Brent Allen Tingley": [
     {"e":"2026-05-ycs-columbus","f":"Genesys"}
   ],
+  "Keanu Kane Vargas": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Sebastian Valero Bruges": [
     {"e":"2026-ycs-cartagena-colombia"}
   ],
@@ -516,10 +520,6 @@
   ],
   "Marcelo Augusto Borges Vasques": [
     {"e":"remote-duel-ycs-february-2025"}
-  ],
-  "Keanu Kane Vargas": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Hugo Daniel Gutarra Sanabria": [
     {"e":"ycs-lima-peru-2023"}

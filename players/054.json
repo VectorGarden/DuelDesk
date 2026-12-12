@@ -391,8 +391,8 @@
   "Joseph Samuel McCall": [
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2025-12-rdycs-na"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Juwan Joshua Benjamin Nelson": [
     {"e":"2024-10-ycs-niagara-falls"}
@@ -481,13 +481,13 @@
   "Lucas D.": {
     "as": "Lucas Felipe Santos Daltro"
   },
-  "Jeffrey N.": {
-    "as": "Jeffrey Ngoc Nguyen"
-  },
   "Shawn A.": {
     "as": "Shawn Gregory Amirfar"
   },
   "Maximillian R.": {
     "as": "Maximillian John Edward Reynolds"
+  },
+  "Jeffrey N.": {
+    "as": "Jeffrey Ngoc Nguyen"
   }
 }

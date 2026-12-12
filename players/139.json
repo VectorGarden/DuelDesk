@@ -105,7 +105,7 @@
     {"e":"2022-ycs-niagara-falls"},
     {"e":"2024-10-ycs-niagara-falls"},
     {"e":"2025-12-rdycs-na"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Conner Noble Snow": [
     {"e":"2015-150th-ycs-in-columbus"},
@@ -141,8 +141,8 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Amanda Cole Hoeft": [
     {"e":"2015-150th-ycs-in-columbus"}
@@ -595,10 +595,10 @@
   "Nikhil Malekal": {
     "as": "Nikhil K. Malekal"
   },
-  "Nelson F.": {
-    "as": "Nelson Lolong Federipe"
-  },
   "Hyro B.": {
     "as": "Hyro de Guzman Banayad"
+  },
+  "Nelson F.": {
+    "as": "Nelson Lolong Federipe"
   }
 }

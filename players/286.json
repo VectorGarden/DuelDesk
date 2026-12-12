@@ -348,9 +348,9 @@
     {"e":"2024-ycs-indianapolis"},
     {"e":"2025-north-america-wcq"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"na-ygoc-2022"}
   ],
   "Matheus Coelho De Moura Ribeiro": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -558,11 +558,11 @@
   "Leonardo B.": {
     "as": "Leonardo Luan Barbosa Bitterncourt"
   },
-  "Bradul O.": {
-    "as": "Bradul Antonyo Ortiz"
-  },
   "Gauge B.": {
     "as": "Gauge Brand Baxter"
+  },
+  "Bradul O.": {
+    "as": "Bradul Antonyo Ortiz"
   },
   "Alexander A.": {
     "as": "Alexander Joshua Aviles"

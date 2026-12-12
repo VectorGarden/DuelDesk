@@ -586,8 +586,8 @@
     {"e":"2024-north-america-wcq"},
     {"e":"2025-north-america-wcq"},
     {"e":"2025-ycs-vancouver"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Cody Max Iglesias": [
     {"e":"2024-11-north-america-remote-duel-ycs"}

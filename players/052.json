@@ -245,7 +245,7 @@
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2025-03-team-ycs-las-vegas"},
     {"e":"2026-04-team-ycs-las-vegas"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Alvin Chak Kuen Ng": [
     {"e":"2015-ycs-tacoma"}
@@ -629,13 +629,13 @@
   "Haru D.": {
     "as": "Haru Domingues"
   },
-  "Bastian N.": {
-    "as": "Bastian Tristan Narro"
+  "Aviel G.": {
+    "as": "Aviel Getter"
   },
   "John T.": {
     "as": "John Piero Trujillo"
   },
-  "Aviel G.": {
-    "as": "Aviel Getter"
+  "Bastian N.": {
+    "as": "Bastian Tristan Narro"
   }
 }

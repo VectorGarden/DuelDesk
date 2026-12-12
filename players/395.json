@@ -325,8 +325,8 @@
     {"e":"2023-250th-ycs-in-los-angeles"},
     {"e":"2023-north-america-remote-duel-ycs"},
     {"e":"2024-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Vincent Raoul Villalpando": [
     {"e":"2022-11-ycs-pasadena"},
@@ -359,8 +359,8 @@
     {"e":"2025-north-america-wcq"},
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
     {"e":"2026-north-america-wcq"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"na-ygoc-2022"}
   ],
   "Martin Alejandro Nole Liendo": [
     {"e":"2022-latin-america-remote-duel-ycs"}
@@ -599,10 +599,10 @@
   "Edward Benny Soto Aybar": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Andy G.": {
-    "as": "Andy July Garcia"
-  },
   "Hector O.": {
     "as": "Hector Josue Orellana"
+  },
+  "Andy G.": {
+    "as": "Andy July Garcia"
   }
 }

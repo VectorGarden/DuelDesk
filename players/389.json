@@ -128,14 +128,14 @@
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-central-america-wcq","cut":"Top 8"},
     {"e":"2026-latin-america-genesys-remote-duel-ycs","f":"Advanced","cut":"Final"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-guatemala-city-guatemala"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"remote-duel-ycs-february-2025"},
     {"e":"remote-duel-ycs-january-2024"},
     {"e":"remote-duel-ycs-january-2026","cut":"Top 8"},
     {"e":"uds-2016-elsalvador","cut":"Top 8","deck":"Metalfoes"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"},
     {"e":"wcq-2016-mexico"}
   ],
   "Markeese Jaray Chappell": [
@@ -413,6 +413,8 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Genesys"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-cartagena-colombia"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"},
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Genesys"},
@@ -422,9 +424,7 @@
     {"e":"2026-ycs-santiago-chile-advance","f":"Genesys"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"2026-ycs-santiago-chile-genesys","f":"Genesys"},
-    {"e":"remote-duel-ycs-january-2026"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"remote-duel-ycs-january-2026"}
   ],
   "Grady Aaron Turner": [
     {"e":"2023-05-ycs-philadelphia"},
@@ -581,13 +581,13 @@
   "Daniel Saleme Vila": {
     "as": "Daniel I Saleme Vila"
   },
-  "Bradlly K.": {
-    "as": "Bradlly James Keierleber"
-  },
   "Stephen M.": {
     "as": "Stephen Neil Muldoon Marquez"
   },
   "Matthew M.": {
     "as": "Matthew Mace McKinney"
+  },
+  "Bradlly K.": {
+    "as": "Bradlly James Keierleber"
   }
 }

@@ -150,12 +150,12 @@
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
     {"e":"2026-08-quebec","f":"Advanced"},
     {"e":"2026-north-america-wcq"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Advanced"},
     {"e":"2026-ycs-orlando","f":"Genesys"},
-    {"e":"na-ygoc-2022"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"na-ygoc-2022"}
   ],
   "Osama Anis Oza": [
     {"e":"2016-north-american-wcq"},
@@ -513,8 +513,8 @@
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-12-rdycs-na"},
     {"e":"2025-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Felipe Antonio Murillo": [
     {"e":"2025-10-ycs-anaheim"}
@@ -582,19 +582,19 @@
   "Yuuki Shibata": [
     {"e":"yu-gi-oh-tcg-world-championship-2026","cut":"Top 8","deck":"Sky Striker"}
   ],
-  "Allen T.": {
-    "as": "Allen Tong"
-  },
   "Alex Y.": {
     "as": "Alex Jordan Yeager"
   },
   "Angel S.": {
     "as": "Angel Manuel Sixto"
   },
+  "Brian L.": {
+    "as": "Brian Patrick Lentini"
+  },
   "Blake R.": {
     "as": "Blake Andrew Root"
   },
-  "Brian L.": {
-    "as": "Brian Patrick Lentini"
+  "Allen T.": {
+    "as": "Allen Tong"
   }
 }

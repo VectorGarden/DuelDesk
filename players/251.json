@@ -488,9 +488,9 @@
     {"e":"2026-02-300th-na","f":"Advanced"},
     {"e":"2026-05-ycs-columbus","f":"Advanced","cut":"Top 8","deck":"Artmage"},
     {"e":"2026-north-america-wcq"},
-    {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-houston","f":"Advanced"}
   ],
   "Oliver James Armstrong": [
     {"e":"2024-10-ycs-niagara-falls"},
@@ -614,17 +614,17 @@
   "Arom Omar Bautista Polo": [
     {"e":"ycs-lima-peru-2023"}
   ],
-  "Carson A.": {
-    "as": "Carson Kennedy Arias"
+  "Jade G.": {
+    "as": "Jade Christian Garza"
   },
   "Derrick D.": {
     "as": "Derrick Duy Duong"
   },
+  "Carson A.": {
+    "as": "Carson Kennedy Arias"
+  },
   "Allen W.": {
     "as": "Allen Wong"
-  },
-  "Jade G.": {
-    "as": "Jade Christian Garza"
   },
   "Braden M.": {
     "as": "Braden Scott Mooney"

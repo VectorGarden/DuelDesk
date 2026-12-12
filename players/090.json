@@ -638,10 +638,10 @@
   ],
   "William John Lewis": [
     {"e":"2026-north-america-genesys-championship","f":"Genesys"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
     {"e":"2026-ycs-houston","f":"Advanced"},
-    {"e":"2026-ycs-houston","f":"Genesys"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-ycs-houston","f":"Genesys"}
   ],
   "McLaren Snow Nelson": [
     {"e":"2026-north-america-wcq"}

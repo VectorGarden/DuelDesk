@@ -497,8 +497,8 @@
     {"e":"2025-05-ycs-providence"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2025-north-america-wcq"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Austin Raines Thrasher": [
     {"e":"2025-05-ycs-providence"}
@@ -568,6 +568,13 @@
   "Miguel Ernesto Guadarrama": [
     {"e":"2026-central-america-wcq"}
   ],
+  "Gary David Thomas Jr.": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
+  "Samuel Perdomo Castro": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Miguel Angel Gonzalez Pena": [
     {"e":"2026-ycs-cartagena-colombia"}
   ],
@@ -580,23 +587,16 @@
   "Luis Fernando Gamez": [
     {"e":"remote-duel-ycs-january-2026"}
   ],
-  "Gary David Thomas Jr.": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
-  "Samuel Perdomo Castro": [
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
   "Ariel C.": {
     "as": "Ariel Trigoli Dias Canto"
   },
   "Isaac O.": {
     "as": "Isaac Ryan Olson"
   },
-  "Adam F.": {
-    "as": "Adam P. Faulk"
-  },
   "Travis U.": {
     "as": "Travis David Ulsh"
+  },
+  "Adam F.": {
+    "as": "Adam P. Faulk"
   }
 }

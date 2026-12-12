@@ -38,7 +38,7 @@
   "Kenneth Richard Bevens": [
     {"e":"2014-north-american-wcq","f":"Dragon Duel"},
     {"e":"2015-north-american-wcq","f":"Dragon Duel","cut":"Top 32"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Robert Dean Erwin III": [
     {"e":"2014-north-american-wcq","f":"Dragon Duel"}
@@ -527,9 +527,9 @@
     {"e":"2024-ycs-raleigh"},
     {"e":"2025-11-ycs-pittsburgh-pa"},
     {"e":"2026-05-ycs-columbus","f":"Advanced"},
-    {"e":"2026-ycs-orlando","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"},
+    {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
   "Glenn David Stadig": [
     {"e":"2024-ycs-raleigh"}
@@ -611,6 +611,10 @@
     {"e":"2026-ycs-santiago-chile-genesys","f":"Advanced"},
     {"e":"remote-duel-ycs-january-2026"}
   ],
+  "Jalen Duralle Pinkston": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Rander Felipe Miranda De Paula": [
     {"e":"2026-south-america-wcq"},
     {"e":"remote-duel-ycs-january-2026"}
@@ -618,10 +622,6 @@
   "Justin David Boykin": [
     {"e":"2026-ycs-houston","f":"Advanced"},
     {"e":"2026-ycs-houston","f":"Genesys"}
-  ],
-  "Jalen Duralle Pinkston": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Stephany Michell Alvarez Castro": [
     {"e":"ycs-lima-peru-2023"}

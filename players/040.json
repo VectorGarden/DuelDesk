@@ -581,6 +581,10 @@
   "Yi Jiang Hou": [
     {"e":"2026-08-quebec","f":"Advanced"}
   ],
+  "Renzo Wilson Sheng": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Anzu Prime": [
     {"e":"2026-team-ycs-la-paz-bolivia"}
   ],
@@ -594,10 +598,6 @@
   "Felix Manuel Paniagua": [
     {"e":"2026-ycs-orlando","f":"Advanced"}
   ],
-  "Renzo Wilson Sheng": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
   "Angelica Jaralillo Hernandez": [
     {"e":"ycs-lima-peru-2023"}
   ],
@@ -607,17 +607,17 @@
   "Josue Guillen": {
     "as": "Josue A Guillen"
   },
-  "Kody M.": {
-    "as": "Kody Masataka Manabe"
+  "Javier R.": {
+    "as": "Javier Ruiz"
   },
   "Qamar S.": {
     "as": "Qamar Abbas Stationwala"
   },
-  "Javier R.": {
-    "as": "Javier Ruiz"
-  },
   "Kamran A.": {
     "as": "Kamran Aghaseyedali"
+  },
+  "Kody M.": {
+    "as": "Kody Masataka Manabe"
   },
   "Emmanuel H.": {
     "as": "Emmanuel Eugene Hayes"

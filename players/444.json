@@ -457,7 +457,7 @@
     {"e":"2023-ycs-indianapolis"},
     {"e":"2023-ycs-richmond"},
     {"e":"2026-02-300th-na","f":"Genesys","deck":"Elfnote Kewl Tune"},
-    {"e":"vip-qualifier","f":"Genesys"}
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
   ],
   "Victor Santos Cardoso Rosa": [
     {"e":"2022-ycs-rio-de-janeiro"},
@@ -642,11 +642,11 @@
   "that doesn’t mean they’re out of the running yet. Chris Arantes a Duelist loses a Match": [
     {"e":"wcs-2010","deck":"Blackwings"}
   ],
-  "Emilio T.": {
-    "as": "Emilio Rafael Torres"
-  },
   "Timothy C.": {
     "as": "Timothy Ty Cha"
+  },
+  "Emilio T.": {
+    "as": "Emilio Rafael Torres"
   },
   "Samson N.": {
     "as": "Samson Nguyen"

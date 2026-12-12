@@ -643,6 +643,10 @@
   "Justin Philip ONeill": [
     {"e":"2026-north-america-wcq"}
   ],
+  "David Nan": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Xavier Sebastian Jacome": [
     {"e":"2026-ycs-guayaquil-ecuador-advance","f":"Advanced"}
   ],
@@ -658,21 +662,17 @@
   "Alexander James Morris": [
     {"e":"na-ygoc-2022"}
   ],
-  "David Nan": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
-  ],
   "Francisco Osorio": [
     {"e":"yu-gi-oh-tcg-world-championship-2024"}
   ],
   "Marshaun Lugo": {
     "as": "Marshaun J. Lugo"
   },
-  "Cortney M.": {
-    "as": "Cortney Jamaal David Mattson"
-  },
   "Esteban S.": {
     "as": "Esteban Andres Sanchez"
+  },
+  "Cortney M.": {
+    "as": "Cortney Jamaal David Mattson"
   },
   "Pathum M.": {
     "as": "Pathum Weerabandara Madigapola"

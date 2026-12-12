@@ -474,12 +474,12 @@
   "Bryan Alexander Hernandez Navarro": [
     {"e":"2026-north-america-wcq"}
   ],
+  "Finn Douglas Anders": [
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Advanced"},
+    {"e":"2026-north-and-latin-america-rdycs-genesys","f":"Genesys"}
+  ],
   "Wilber Ivan Perez Manjarres": [
     {"e":"2026-ycs-cartagena-colombia"}
-  ],
-  "Finn Douglas Anders": [
-    {"e":"vip-qualifier","f":"Advanced"},
-    {"e":"vip-qualifier","f":"Genesys"}
   ],
   "Jose Santiago": [
     {"e":"yu-gi-oh-tcg-world-championship-2024","cut":"Top 4","deck":"Fiendsmith Snake-Eye"}
@@ -493,13 +493,13 @@
   "Lucas J.": {
     "as": "Lucas James Johnson"
   },
-  "Ryan S.": {
-    "as": "Ryan Edward Soesbe"
+  "Andrew T.": {
+    "as": "Andrew Tien Thien Tran"
   },
   "Pierre B.": {
     "as": "Pierre Burgals"
   },
-  "Andrew T.": {
-    "as": "Andrew Tien Thien Tran"
+  "Ryan S.": {
+    "as": "Ryan Edward Soesbe"
   }
 }
